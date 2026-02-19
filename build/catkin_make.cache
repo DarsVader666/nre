@@ -1,0 +1,2 @@
+trajectory_generator
+-DCATKIN_DEVEL_PREFIX=/home/d1c/re/devel -DCMAKE_INSTALL_PREFIX=/home/d1c/re/install -G Unix Makefiles
