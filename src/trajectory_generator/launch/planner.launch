@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<launch>
+    <!-- ========== 参数 ========== -->
+    <arg name="fcu_url" default="udp://:14540@127.0.0.1:14557"/>
+    <arg name="gcs_url" default="" />
+    <arg name="tgt_system" default="1" />
+    <arg name="tgt_component" default="1" />
+    <arg name="use_nmpc" default="true"/>
+    
+    <!-- ========== 启动MAVROS ========== -->
+    <include file="$(find mavros)/launch/node.launch">
+        <arg name="pluginlists_yaml" 
+             value="$(find mavros)/launch/px4_pluginlists.yaml" />
+        <arg name="config_yaml" 
+             value="$(find mavros)/launch/px4_config.yaml" />
+        <arg name="fcu_url" value="$(arg fcu_url)" />
+        <arg name="gcs_url" value="$(arg gcs_url)" />
+        <arg name="tgt_system" value="$(arg tgt_system)" />
+        <arg name="tgt_component" value="$(arg tgt_component)" />
+    </include>
+    
+    <!-- ========== 加载航路点参数 ========== -->
+    <rosparam file="$(find trajectory_generator)/src/msgs/config.yaml" 
+              command="load"/>
+    
+    <!-- ========== 启动控制节点 ========== -->
+    <node pkg="trajectory_generator" 
+          type="offb_node" 
+          name="trajectory_controller" 
+          output="screen" 
+          required="true">
+        <param name="use_nmpc" value="$(arg use_nmpc)"/>
+    </node>
+    
+
+</launch>

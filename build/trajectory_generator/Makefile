@@ -78,16 +78,17 @@ list_install_components/fast: list_install_components
 
 .PHONY : list_install_components/fast
 
-# Special rule for the target rebuild_cache
-rebuild_cache:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Running CMake to regenerate build system..."
-	/usr/bin/cmake -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
-.PHONY : rebuild_cache
+# Special rule for the target install/local
+install/local: preinstall
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
+	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+.PHONY : install/local
 
-# Special rule for the target rebuild_cache
-rebuild_cache/fast: rebuild_cache
-
-.PHONY : rebuild_cache/fast
+# Special rule for the target install/local
+install/local/fast: preinstall/fast
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
+	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
+.PHONY : install/local/fast
 
 # Special rule for the target test
 test:
@@ -100,17 +101,16 @@ test/fast: test
 
 .PHONY : test/fast
 
-# Special rule for the target install/local
-install/local: preinstall
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
-	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
-.PHONY : install/local
+# Special rule for the target rebuild_cache
+rebuild_cache:
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Running CMake to regenerate build system..."
+	/usr/bin/cmake -S$(CMAKE_SOURCE_DIR) -B$(CMAKE_BINARY_DIR)
+.PHONY : rebuild_cache
 
-# Special rule for the target install/local
-install/local/fast: preinstall/fast
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --cyan "Installing only the local directory..."
-	/usr/bin/cmake -DCMAKE_INSTALL_LOCAL_ONLY=1 -P cmake_install.cmake
-.PHONY : install/local/fast
+# Special rule for the target rebuild_cache
+rebuild_cache/fast: rebuild_cache
+
+.PHONY : rebuild_cache/fast
 
 # Special rule for the target edit_cache
 edit_cache:
@@ -333,79 +333,19 @@ geographic_msgs_generate_messages_py/fast:
 .PHONY : geographic_msgs_generate_messages_py/fast
 
 # Convenience name for target.
-trajectory_generator/CMakeFiles/std_msgs_generate_messages_py.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/std_msgs_generate_messages_py.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/std_msgs_generate_messages_py.dir/rule
+trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule
 
 # Convenience name for target.
-std_msgs_generate_messages_py: trajectory_generator/CMakeFiles/std_msgs_generate_messages_py.dir/rule
+rosgraph_msgs_generate_messages_py: trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule
 
-.PHONY : std_msgs_generate_messages_py
+.PHONY : rosgraph_msgs_generate_messages_py
 
 # fast build rule for target.
-std_msgs_generate_messages_py/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/std_msgs_generate_messages_py.dir/build.make trajectory_generator/CMakeFiles/std_msgs_generate_messages_py.dir/build
-.PHONY : std_msgs_generate_messages_py/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/roscpp_generate_messages_eus.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/roscpp_generate_messages_eus.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/roscpp_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-roscpp_generate_messages_eus: trajectory_generator/CMakeFiles/roscpp_generate_messages_eus.dir/rule
-
-.PHONY : roscpp_generate_messages_eus
-
-# fast build rule for target.
-roscpp_generate_messages_eus/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/roscpp_generate_messages_eus.dir/build.make trajectory_generator/CMakeFiles/roscpp_generate_messages_eus.dir/build
-.PHONY : roscpp_generate_messages_eus/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-mavros_msgs_generate_messages_nodejs: trajectory_generator/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule
-
-.PHONY : mavros_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-mavros_msgs_generate_messages_nodejs/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build.make trajectory_generator/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build
-.PHONY : mavros_msgs_generate_messages_nodejs/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-uuid_msgs_generate_messages_cpp: trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule
-
-.PHONY : uuid_msgs_generate_messages_cpp
-
-# fast build rule for target.
-uuid_msgs_generate_messages_cpp/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/build.make trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/build
-.PHONY : uuid_msgs_generate_messages_cpp/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-std_msgs_generate_messages_lisp: trajectory_generator/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule
-
-.PHONY : std_msgs_generate_messages_lisp
-
-# fast build rule for target.
-std_msgs_generate_messages_lisp/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/std_msgs_generate_messages_lisp.dir/build.make trajectory_generator/CMakeFiles/std_msgs_generate_messages_lisp.dir/build
-.PHONY : std_msgs_generate_messages_lisp/fast
+rosgraph_msgs_generate_messages_py/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build.make trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build
+.PHONY : rosgraph_msgs_generate_messages_py/fast
 
 # Convenience name for target.
 trajectory_generator/CMakeFiles/roscpp_generate_messages_lisp.dir/rule:
@@ -423,21 +363,6 @@ roscpp_generate_messages_lisp/fast:
 .PHONY : roscpp_generate_messages_lisp/fast
 
 # Convenience name for target.
-trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-geometry_msgs_generate_messages_nodejs: trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule
-
-.PHONY : geometry_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-geometry_msgs_generate_messages_nodejs/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build.make trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build
-.PHONY : geometry_msgs_generate_messages_nodejs/fast
-
-# Convenience name for target.
 trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/rule:
 	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/rule
 .PHONY : trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_cpp.dir/rule
@@ -453,259 +378,19 @@ geometry_msgs_generate_messages_cpp/fast:
 .PHONY : geometry_msgs_generate_messages_cpp/fast
 
 # Convenience name for target.
-trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule
+trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule
 
 # Convenience name for target.
-rosgraph_msgs_generate_messages_py: trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/rule
+geometry_msgs_generate_messages_nodejs: trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/rule
 
-.PHONY : rosgraph_msgs_generate_messages_py
+.PHONY : geometry_msgs_generate_messages_nodejs
 
 # fast build rule for target.
-rosgraph_msgs_generate_messages_py/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build.make trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_py.dir/build
-.PHONY : rosgraph_msgs_generate_messages_py/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-geometry_msgs_generate_messages_lisp: trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule
-
-.PHONY : geometry_msgs_generate_messages_lisp
-
-# fast build rule for target.
-geometry_msgs_generate_messages_lisp/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build.make trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build
-.PHONY : geometry_msgs_generate_messages_lisp/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-roscpp_generate_messages_nodejs: trajectory_generator/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule
-
-.PHONY : roscpp_generate_messages_nodejs
-
-# fast build rule for target.
-roscpp_generate_messages_nodejs/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/roscpp_generate_messages_nodejs.dir/build.make trajectory_generator/CMakeFiles/roscpp_generate_messages_nodejs.dir/build
-.PHONY : roscpp_generate_messages_nodejs/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/ros_node.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/ros_node.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/ros_node.dir/rule
-
-# Convenience name for target.
-ros_node: trajectory_generator/CMakeFiles/ros_node.dir/rule
-
-.PHONY : ros_node
-
-# fast build rule for target.
-ros_node/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/ros_node.dir/build.make trajectory_generator/CMakeFiles/ros_node.dir/build
-.PHONY : ros_node/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule
-
-# Convenience name for target.
-uuid_msgs_generate_messages_lisp: trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule
-
-.PHONY : uuid_msgs_generate_messages_lisp
-
-# fast build rule for target.
-uuid_msgs_generate_messages_lisp/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/build.make trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/build
-.PHONY : uuid_msgs_generate_messages_lisp/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-rosgraph_msgs_generate_messages_cpp: trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule
-
-.PHONY : rosgraph_msgs_generate_messages_cpp
-
-# fast build rule for target.
-rosgraph_msgs_generate_messages_cpp/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build.make trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build
-.PHONY : rosgraph_msgs_generate_messages_cpp/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-std_msgs_generate_messages_cpp: trajectory_generator/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule
-
-.PHONY : std_msgs_generate_messages_cpp
-
-# fast build rule for target.
-std_msgs_generate_messages_cpp/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/std_msgs_generate_messages_cpp.dir/build.make trajectory_generator/CMakeFiles/std_msgs_generate_messages_cpp.dir/build
-.PHONY : std_msgs_generate_messages_cpp/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/nav_msgs_generate_messages_py.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/nav_msgs_generate_messages_py.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/nav_msgs_generate_messages_py.dir/rule
-
-# Convenience name for target.
-nav_msgs_generate_messages_py: trajectory_generator/CMakeFiles/nav_msgs_generate_messages_py.dir/rule
-
-.PHONY : nav_msgs_generate_messages_py
-
-# fast build rule for target.
-nav_msgs_generate_messages_py/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/nav_msgs_generate_messages_py.dir/build.make trajectory_generator/CMakeFiles/nav_msgs_generate_messages_py.dir/build
-.PHONY : nav_msgs_generate_messages_py/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
-
-# Convenience name for target.
-sensor_msgs_generate_messages_py: trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
-
-.PHONY : sensor_msgs_generate_messages_py
-
-# fast build rule for target.
-sensor_msgs_generate_messages_py/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_py.dir/build
-.PHONY : sensor_msgs_generate_messages_py/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
-
-# Convenience name for target.
-geometry_msgs_generate_messages_py: trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
-
-.PHONY : geometry_msgs_generate_messages_py
-
-# fast build rule for target.
-geometry_msgs_generate_messages_py/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_py.dir/build
-.PHONY : geometry_msgs_generate_messages_py/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-sensor_msgs_generate_messages_eus: trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
-
-.PHONY : sensor_msgs_generate_messages_eus
-
-# fast build rule for target.
-sensor_msgs_generate_messages_eus/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_eus.dir/build.make trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_eus.dir/build
-.PHONY : sensor_msgs_generate_messages_eus/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/roscpp_generate_messages_cpp.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/roscpp_generate_messages_cpp.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/roscpp_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-roscpp_generate_messages_cpp: trajectory_generator/CMakeFiles/roscpp_generate_messages_cpp.dir/rule
-
-.PHONY : roscpp_generate_messages_cpp
-
-# fast build rule for target.
-roscpp_generate_messages_cpp/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/roscpp_generate_messages_cpp.dir/build.make trajectory_generator/CMakeFiles/roscpp_generate_messages_cpp.dir/build
-.PHONY : roscpp_generate_messages_cpp/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule
-
-# Convenience name for target.
-std_msgs_generate_messages_nodejs: trajectory_generator/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule
-
-.PHONY : std_msgs_generate_messages_nodejs
-
-# fast build rule for target.
-std_msgs_generate_messages_nodejs/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build.make trajectory_generator/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build
-.PHONY : std_msgs_generate_messages_nodejs/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-geometry_msgs_generate_messages_eus: trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule
-
-.PHONY : geometry_msgs_generate_messages_eus
-
-# fast build rule for target.
-geometry_msgs_generate_messages_eus/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build.make trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build
-.PHONY : geometry_msgs_generate_messages_eus/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/roscpp_generate_messages_py.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/roscpp_generate_messages_py.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/roscpp_generate_messages_py.dir/rule
-
-# Convenience name for target.
-roscpp_generate_messages_py: trajectory_generator/CMakeFiles/roscpp_generate_messages_py.dir/rule
-
-.PHONY : roscpp_generate_messages_py
-
-# fast build rule for target.
-roscpp_generate_messages_py/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/roscpp_generate_messages_py.dir/build.make trajectory_generator/CMakeFiles/roscpp_generate_messages_py.dir/build
-.PHONY : roscpp_generate_messages_py/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/nav_msgs_generate_messages_cpp.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/nav_msgs_generate_messages_cpp.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/nav_msgs_generate_messages_cpp.dir/rule
-
-# Convenience name for target.
-nav_msgs_generate_messages_cpp: trajectory_generator/CMakeFiles/nav_msgs_generate_messages_cpp.dir/rule
-
-.PHONY : nav_msgs_generate_messages_cpp
-
-# fast build rule for target.
-nav_msgs_generate_messages_cpp/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/nav_msgs_generate_messages_cpp.dir/build.make trajectory_generator/CMakeFiles/nav_msgs_generate_messages_cpp.dir/build
-.PHONY : nav_msgs_generate_messages_cpp/fast
-
-# Convenience name for target.
-trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule:
-	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule
-.PHONY : trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule
-
-# Convenience name for target.
-rosgraph_msgs_generate_messages_eus: trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule
-
-.PHONY : rosgraph_msgs_generate_messages_eus
-
-# fast build rule for target.
-rosgraph_msgs_generate_messages_eus/fast:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build.make trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build
-.PHONY : rosgraph_msgs_generate_messages_eus/fast
+geometry_msgs_generate_messages_nodejs/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build.make trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_nodejs.dir/build
+.PHONY : geometry_msgs_generate_messages_nodejs/fast
 
 # Convenience name for target.
 trajectory_generator/CMakeFiles/actionlib_msgs_generate_messages_eus.dir/rule:
@@ -753,6 +438,156 @@ rosgraph_msgs_generate_messages_lisp/fast:
 .PHONY : rosgraph_msgs_generate_messages_lisp/fast
 
 # Convenience name for target.
+trajectory_generator/CMakeFiles/nav_msgs_generate_messages_cpp.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/nav_msgs_generate_messages_cpp.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/nav_msgs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+nav_msgs_generate_messages_cpp: trajectory_generator/CMakeFiles/nav_msgs_generate_messages_cpp.dir/rule
+
+.PHONY : nav_msgs_generate_messages_cpp
+
+# fast build rule for target.
+nav_msgs_generate_messages_cpp/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/nav_msgs_generate_messages_cpp.dir/build.make trajectory_generator/CMakeFiles/nav_msgs_generate_messages_cpp.dir/build
+.PHONY : nav_msgs_generate_messages_cpp/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+rosgraph_msgs_generate_messages_eus: trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/rule
+
+.PHONY : rosgraph_msgs_generate_messages_eus
+
+# fast build rule for target.
+rosgraph_msgs_generate_messages_eus/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build.make trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_eus.dir/build
+.PHONY : rosgraph_msgs_generate_messages_eus/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+std_msgs_generate_messages_cpp: trajectory_generator/CMakeFiles/std_msgs_generate_messages_cpp.dir/rule
+
+.PHONY : std_msgs_generate_messages_cpp
+
+# fast build rule for target.
+std_msgs_generate_messages_cpp/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/std_msgs_generate_messages_cpp.dir/build.make trajectory_generator/CMakeFiles/std_msgs_generate_messages_cpp.dir/build
+.PHONY : std_msgs_generate_messages_cpp/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+uuid_msgs_generate_messages_lisp: trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/rule
+
+.PHONY : uuid_msgs_generate_messages_lisp
+
+# fast build rule for target.
+uuid_msgs_generate_messages_lisp/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/build.make trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_lisp.dir/build
+.PHONY : uuid_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+rosgraph_msgs_generate_messages_cpp: trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/rule
+
+.PHONY : rosgraph_msgs_generate_messages_cpp
+
+# fast build rule for target.
+rosgraph_msgs_generate_messages_cpp/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build.make trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_cpp.dir/build
+.PHONY : rosgraph_msgs_generate_messages_cpp/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+roscpp_generate_messages_nodejs: trajectory_generator/CMakeFiles/roscpp_generate_messages_nodejs.dir/rule
+
+.PHONY : roscpp_generate_messages_nodejs
+
+# fast build rule for target.
+roscpp_generate_messages_nodejs/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/roscpp_generate_messages_nodejs.dir/build.make trajectory_generator/CMakeFiles/roscpp_generate_messages_nodejs.dir/build
+.PHONY : roscpp_generate_messages_nodejs/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+geometry_msgs_generate_messages_lisp: trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/rule
+
+.PHONY : geometry_msgs_generate_messages_lisp
+
+# fast build rule for target.
+geometry_msgs_generate_messages_lisp/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build.make trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_lisp.dir/build
+.PHONY : geometry_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/roscpp_generate_messages_py.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/roscpp_generate_messages_py.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/roscpp_generate_messages_py.dir/rule
+
+# Convenience name for target.
+roscpp_generate_messages_py: trajectory_generator/CMakeFiles/roscpp_generate_messages_py.dir/rule
+
+.PHONY : roscpp_generate_messages_py
+
+# fast build rule for target.
+roscpp_generate_messages_py/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/roscpp_generate_messages_py.dir/build.make trajectory_generator/CMakeFiles/roscpp_generate_messages_py.dir/build
+.PHONY : roscpp_generate_messages_py/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+uuid_msgs_generate_messages_cpp: trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/rule
+
+.PHONY : uuid_msgs_generate_messages_cpp
+
+# fast build rule for target.
+uuid_msgs_generate_messages_cpp/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/build.make trajectory_generator/CMakeFiles/uuid_msgs_generate_messages_cpp.dir/build
+.PHONY : uuid_msgs_generate_messages_cpp/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule
+
+# Convenience name for target.
+std_msgs_generate_messages_lisp: trajectory_generator/CMakeFiles/std_msgs_generate_messages_lisp.dir/rule
+
+.PHONY : std_msgs_generate_messages_lisp
+
+# fast build rule for target.
+std_msgs_generate_messages_lisp/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/std_msgs_generate_messages_lisp.dir/build.make trajectory_generator/CMakeFiles/std_msgs_generate_messages_lisp.dir/build
+.PHONY : std_msgs_generate_messages_lisp/fast
+
+# Convenience name for target.
 trajectory_generator/CMakeFiles/actionlib_msgs_generate_messages_py.dir/rule:
 	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/actionlib_msgs_generate_messages_py.dir/rule
 .PHONY : trajectory_generator/CMakeFiles/actionlib_msgs_generate_messages_py.dir/rule
@@ -781,6 +616,156 @@ rosgraph_msgs_generate_messages_nodejs: trajectory_generator/CMakeFiles/rosgraph
 rosgraph_msgs_generate_messages_nodejs/fast:
 	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/build.make trajectory_generator/CMakeFiles/rosgraph_msgs_generate_messages_nodejs.dir/build
 .PHONY : rosgraph_msgs_generate_messages_nodejs/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/roscpp_generate_messages_eus.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/roscpp_generate_messages_eus.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/roscpp_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+roscpp_generate_messages_eus: trajectory_generator/CMakeFiles/roscpp_generate_messages_eus.dir/rule
+
+.PHONY : roscpp_generate_messages_eus
+
+# fast build rule for target.
+roscpp_generate_messages_eus/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/roscpp_generate_messages_eus.dir/build.make trajectory_generator/CMakeFiles/roscpp_generate_messages_eus.dir/build
+.PHONY : roscpp_generate_messages_eus/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+sensor_msgs_generate_messages_eus: trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_eus.dir/rule
+
+.PHONY : sensor_msgs_generate_messages_eus
+
+# fast build rule for target.
+sensor_msgs_generate_messages_eus/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_eus.dir/build.make trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_eus.dir/build
+.PHONY : sensor_msgs_generate_messages_eus/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/roscpp_generate_messages_cpp.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/roscpp_generate_messages_cpp.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/roscpp_generate_messages_cpp.dir/rule
+
+# Convenience name for target.
+roscpp_generate_messages_cpp: trajectory_generator/CMakeFiles/roscpp_generate_messages_cpp.dir/rule
+
+.PHONY : roscpp_generate_messages_cpp
+
+# fast build rule for target.
+roscpp_generate_messages_cpp/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/roscpp_generate_messages_cpp.dir/build.make trajectory_generator/CMakeFiles/roscpp_generate_messages_cpp.dir/build
+.PHONY : roscpp_generate_messages_cpp/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/nav_msgs_generate_messages_py.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/nav_msgs_generate_messages_py.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/nav_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+nav_msgs_generate_messages_py: trajectory_generator/CMakeFiles/nav_msgs_generate_messages_py.dir/rule
+
+.PHONY : nav_msgs_generate_messages_py
+
+# fast build rule for target.
+nav_msgs_generate_messages_py/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/nav_msgs_generate_messages_py.dir/build.make trajectory_generator/CMakeFiles/nav_msgs_generate_messages_py.dir/build
+.PHONY : nav_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+sensor_msgs_generate_messages_py: trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_py.dir/rule
+
+.PHONY : sensor_msgs_generate_messages_py
+
+# fast build rule for target.
+sensor_msgs_generate_messages_py/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_py.dir/build.make trajectory_generator/CMakeFiles/sensor_msgs_generate_messages_py.dir/build
+.PHONY : sensor_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+geometry_msgs_generate_messages_py: trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_py.dir/rule
+
+.PHONY : geometry_msgs_generate_messages_py
+
+# fast build rule for target.
+geometry_msgs_generate_messages_py/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_py.dir/build.make trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_py.dir/build
+.PHONY : geometry_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+mavros_msgs_generate_messages_nodejs: trajectory_generator/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/rule
+
+.PHONY : mavros_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+mavros_msgs_generate_messages_nodejs/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build.make trajectory_generator/CMakeFiles/mavros_msgs_generate_messages_nodejs.dir/build
+.PHONY : mavros_msgs_generate_messages_nodejs/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/std_msgs_generate_messages_py.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/std_msgs_generate_messages_py.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/std_msgs_generate_messages_py.dir/rule
+
+# Convenience name for target.
+std_msgs_generate_messages_py: trajectory_generator/CMakeFiles/std_msgs_generate_messages_py.dir/rule
+
+.PHONY : std_msgs_generate_messages_py
+
+# fast build rule for target.
+std_msgs_generate_messages_py/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/std_msgs_generate_messages_py.dir/build.make trajectory_generator/CMakeFiles/std_msgs_generate_messages_py.dir/build
+.PHONY : std_msgs_generate_messages_py/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule
+
+# Convenience name for target.
+std_msgs_generate_messages_nodejs: trajectory_generator/CMakeFiles/std_msgs_generate_messages_nodejs.dir/rule
+
+.PHONY : std_msgs_generate_messages_nodejs
+
+# fast build rule for target.
+std_msgs_generate_messages_nodejs/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build.make trajectory_generator/CMakeFiles/std_msgs_generate_messages_nodejs.dir/build
+.PHONY : std_msgs_generate_messages_nodejs/fast
+
+# Convenience name for target.
+trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule:
+	cd /home/d1c/re/build && $(MAKE) -f CMakeFiles/Makefile2 trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule
+.PHONY : trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule
+
+# Convenience name for target.
+geometry_msgs_generate_messages_eus: trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_eus.dir/rule
+
+.PHONY : geometry_msgs_generate_messages_eus
+
+# fast build rule for target.
+geometry_msgs_generate_messages_eus/fast:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build.make trajectory_generator/CMakeFiles/geometry_msgs_generate_messages_eus.dir/build
+.PHONY : geometry_msgs_generate_messages_eus/fast
 
 # Convenience name for target.
 trajectory_generator/CMakeFiles/mavros_msgs_generate_messages_cpp.dir/rule:
@@ -947,6 +932,141 @@ geographic_msgs_generate_messages_nodejs/fast:
 	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/build.make trajectory_generator/CMakeFiles/geographic_msgs_generate_messages_nodejs.dir/build
 .PHONY : geographic_msgs_generate_messages_nodejs/fast
 
+c_generated_code/acados_sim_solver_quadrotor_nmpc.o: c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o
+
+.PHONY : c_generated_code/acados_sim_solver_quadrotor_nmpc.o
+
+# target to build an object file
+c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o
+.PHONY : c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o
+
+c_generated_code/acados_sim_solver_quadrotor_nmpc.i: c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i
+
+.PHONY : c_generated_code/acados_sim_solver_quadrotor_nmpc.i
+
+# target to preprocess a source file
+c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i
+.PHONY : c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i
+
+c_generated_code/acados_sim_solver_quadrotor_nmpc.s: c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s
+
+.PHONY : c_generated_code/acados_sim_solver_quadrotor_nmpc.s
+
+# target to generate assembly for a file
+c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s
+.PHONY : c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s
+
+c_generated_code/acados_solver_quadrotor_nmpc.o: c_generated_code/acados_solver_quadrotor_nmpc.c.o
+
+.PHONY : c_generated_code/acados_solver_quadrotor_nmpc.o
+
+# target to build an object file
+c_generated_code/acados_solver_quadrotor_nmpc.c.o:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o
+.PHONY : c_generated_code/acados_solver_quadrotor_nmpc.c.o
+
+c_generated_code/acados_solver_quadrotor_nmpc.i: c_generated_code/acados_solver_quadrotor_nmpc.c.i
+
+.PHONY : c_generated_code/acados_solver_quadrotor_nmpc.i
+
+# target to preprocess a source file
+c_generated_code/acados_solver_quadrotor_nmpc.c.i:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.i
+.PHONY : c_generated_code/acados_solver_quadrotor_nmpc.c.i
+
+c_generated_code/acados_solver_quadrotor_nmpc.s: c_generated_code/acados_solver_quadrotor_nmpc.c.s
+
+.PHONY : c_generated_code/acados_solver_quadrotor_nmpc.s
+
+# target to generate assembly for a file
+c_generated_code/acados_solver_quadrotor_nmpc.c.s:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.s
+.PHONY : c_generated_code/acados_solver_quadrotor_nmpc.c.s
+
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.o: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o
+
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.o
+
+# target to build an object file
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o
+
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.i: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i
+
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.i
+
+# target to preprocess a source file
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i
+
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.s: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s
+
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.s
+
+# target to generate assembly for a file
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s
+
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.o: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o
+
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.o
+
+# target to build an object file
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o
+
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.i: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i
+
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.i
+
+# target to preprocess a source file
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i
+
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.s: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s
+
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.s
+
+# target to generate assembly for a file
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s
+
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.o: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o
+
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.o
+
+# target to build an object file
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o
+
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.i: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i
+
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.i
+
+# target to preprocess a source file
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i
+
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.s: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s
+
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.s
+
+# target to generate assembly for a file
+c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s
+.PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s
+
 src/control.o: src/control.cpp.o
 
 .PHONY : src/control.o
@@ -974,32 +1094,32 @@ src/control.cpp.s:
 	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/src/control.cpp.s
 .PHONY : src/control.cpp.s
 
-src/main.o: src/main.cpp.o
+src/model_predictive_control.o: src/model_predictive_control.cpp.o
 
-.PHONY : src/main.o
+.PHONY : src/model_predictive_control.o
 
 # target to build an object file
-src/main.cpp.o:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/ros_node.dir/build.make trajectory_generator/CMakeFiles/ros_node.dir/src/main.cpp.o
-.PHONY : src/main.cpp.o
+src/model_predictive_control.cpp.o:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.o
+.PHONY : src/model_predictive_control.cpp.o
 
-src/main.i: src/main.cpp.i
+src/model_predictive_control.i: src/model_predictive_control.cpp.i
 
-.PHONY : src/main.i
+.PHONY : src/model_predictive_control.i
 
 # target to preprocess a source file
-src/main.cpp.i:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/ros_node.dir/build.make trajectory_generator/CMakeFiles/ros_node.dir/src/main.cpp.i
-.PHONY : src/main.cpp.i
+src/model_predictive_control.cpp.i:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.i
+.PHONY : src/model_predictive_control.cpp.i
 
-src/main.s: src/main.cpp.s
+src/model_predictive_control.s: src/model_predictive_control.cpp.s
 
-.PHONY : src/main.s
+.PHONY : src/model_predictive_control.s
 
 # target to generate assembly for a file
-src/main.cpp.s:
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/ros_node.dir/build.make trajectory_generator/CMakeFiles/ros_node.dir/src/main.cpp.s
-.PHONY : src/main.cpp.s
+src/model_predictive_control.cpp.s:
+	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.s
+.PHONY : src/model_predictive_control.cpp.s
 
 src/planner.o: src/planner.cpp.o
 
@@ -1008,7 +1128,6 @@ src/planner.o: src/planner.cpp.o
 # target to build an object file
 src/planner.cpp.o:
 	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/src/planner.cpp.o
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/ros_node.dir/build.make trajectory_generator/CMakeFiles/ros_node.dir/src/planner.cpp.o
 .PHONY : src/planner.cpp.o
 
 src/planner.i: src/planner.cpp.i
@@ -1018,7 +1137,6 @@ src/planner.i: src/planner.cpp.i
 # target to preprocess a source file
 src/planner.cpp.i:
 	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/src/planner.cpp.i
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/ros_node.dir/build.make trajectory_generator/CMakeFiles/ros_node.dir/src/planner.cpp.i
 .PHONY : src/planner.cpp.i
 
 src/planner.s: src/planner.cpp.s
@@ -1028,7 +1146,6 @@ src/planner.s: src/planner.cpp.s
 # target to generate assembly for a file
 src/planner.cpp.s:
 	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/src/planner.cpp.s
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/ros_node.dir/build.make trajectory_generator/CMakeFiles/ros_node.dir/src/planner.cpp.s
 .PHONY : src/planner.cpp.s
 
 src/trajectory_generator.o: src/trajectory_generator.cpp.o
@@ -1038,7 +1155,6 @@ src/trajectory_generator.o: src/trajectory_generator.cpp.o
 # target to build an object file
 src/trajectory_generator.cpp.o:
 	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/src/trajectory_generator.cpp.o
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/ros_node.dir/build.make trajectory_generator/CMakeFiles/ros_node.dir/src/trajectory_generator.cpp.o
 .PHONY : src/trajectory_generator.cpp.o
 
 src/trajectory_generator.i: src/trajectory_generator.cpp.i
@@ -1048,7 +1164,6 @@ src/trajectory_generator.i: src/trajectory_generator.cpp.i
 # target to preprocess a source file
 src/trajectory_generator.cpp.i:
 	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/src/trajectory_generator.cpp.i
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/ros_node.dir/build.make trajectory_generator/CMakeFiles/ros_node.dir/src/trajectory_generator.cpp.i
 .PHONY : src/trajectory_generator.cpp.i
 
 src/trajectory_generator.s: src/trajectory_generator.cpp.s
@@ -1058,7 +1173,6 @@ src/trajectory_generator.s: src/trajectory_generator.cpp.s
 # target to generate assembly for a file
 src/trajectory_generator.cpp.s:
 	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/offb_node.dir/build.make trajectory_generator/CMakeFiles/offb_node.dir/src/trajectory_generator.cpp.s
-	cd /home/d1c/re/build && $(MAKE) -f trajectory_generator/CMakeFiles/ros_node.dir/build.make trajectory_generator/CMakeFiles/ros_node.dir/src/trajectory_generator.cpp.s
 .PHONY : src/trajectory_generator.cpp.s
 
 # Help Target
@@ -1080,39 +1194,38 @@ help:
 	@echo "... uuid_msgs_generate_messages_nodejs"
 	@echo "... sensor_msgs_generate_messages_lisp"
 	@echo "... geographic_msgs_generate_messages_py"
-	@echo "... std_msgs_generate_messages_py"
-	@echo "... rebuild_cache"
-	@echo "... roscpp_generate_messages_eus"
-	@echo "... mavros_msgs_generate_messages_nodejs"
-	@echo "... uuid_msgs_generate_messages_cpp"
-	@echo "... std_msgs_generate_messages_lisp"
-	@echo "... roscpp_generate_messages_lisp"
-	@echo "... geometry_msgs_generate_messages_nodejs"
-	@echo "... geometry_msgs_generate_messages_cpp"
 	@echo "... rosgraph_msgs_generate_messages_py"
-	@echo "... geometry_msgs_generate_messages_lisp"
-	@echo "... roscpp_generate_messages_nodejs"
-	@echo "... test"
-	@echo "... ros_node"
-	@echo "... uuid_msgs_generate_messages_lisp"
-	@echo "... rosgraph_msgs_generate_messages_cpp"
-	@echo "... std_msgs_generate_messages_cpp"
-	@echo "... nav_msgs_generate_messages_py"
-	@echo "... sensor_msgs_generate_messages_py"
-	@echo "... geometry_msgs_generate_messages_py"
-	@echo "... sensor_msgs_generate_messages_eus"
-	@echo "... roscpp_generate_messages_cpp"
-	@echo "... std_msgs_generate_messages_nodejs"
-	@echo "... geometry_msgs_generate_messages_eus"
-	@echo "... roscpp_generate_messages_py"
-	@echo "... install/local"
-	@echo "... nav_msgs_generate_messages_cpp"
-	@echo "... rosgraph_msgs_generate_messages_eus"
+	@echo "... roscpp_generate_messages_lisp"
+	@echo "... geometry_msgs_generate_messages_cpp"
+	@echo "... geometry_msgs_generate_messages_nodejs"
 	@echo "... actionlib_msgs_generate_messages_eus"
 	@echo "... nav_msgs_generate_messages_nodejs"
 	@echo "... rosgraph_msgs_generate_messages_lisp"
+	@echo "... install/local"
+	@echo "... nav_msgs_generate_messages_cpp"
+	@echo "... rosgraph_msgs_generate_messages_eus"
+	@echo "... std_msgs_generate_messages_cpp"
+	@echo "... test"
+	@echo "... uuid_msgs_generate_messages_lisp"
+	@echo "... rosgraph_msgs_generate_messages_cpp"
+	@echo "... roscpp_generate_messages_nodejs"
+	@echo "... geometry_msgs_generate_messages_lisp"
+	@echo "... roscpp_generate_messages_py"
+	@echo "... uuid_msgs_generate_messages_cpp"
+	@echo "... std_msgs_generate_messages_lisp"
 	@echo "... actionlib_msgs_generate_messages_py"
 	@echo "... rosgraph_msgs_generate_messages_nodejs"
+	@echo "... rebuild_cache"
+	@echo "... roscpp_generate_messages_eus"
+	@echo "... sensor_msgs_generate_messages_eus"
+	@echo "... roscpp_generate_messages_cpp"
+	@echo "... nav_msgs_generate_messages_py"
+	@echo "... sensor_msgs_generate_messages_py"
+	@echo "... geometry_msgs_generate_messages_py"
+	@echo "... mavros_msgs_generate_messages_nodejs"
+	@echo "... std_msgs_generate_messages_py"
+	@echo "... std_msgs_generate_messages_nodejs"
+	@echo "... geometry_msgs_generate_messages_eus"
 	@echo "... mavros_msgs_generate_messages_cpp"
 	@echo "... mavros_msgs_generate_messages_eus"
 	@echo "... edit_cache"
@@ -1126,12 +1239,27 @@ help:
 	@echo "... sensor_msgs_generate_messages_cpp"
 	@echo "... geographic_msgs_generate_messages_lisp"
 	@echo "... geographic_msgs_generate_messages_nodejs"
+	@echo "... c_generated_code/acados_sim_solver_quadrotor_nmpc.o"
+	@echo "... c_generated_code/acados_sim_solver_quadrotor_nmpc.i"
+	@echo "... c_generated_code/acados_sim_solver_quadrotor_nmpc.s"
+	@echo "... c_generated_code/acados_solver_quadrotor_nmpc.o"
+	@echo "... c_generated_code/acados_solver_quadrotor_nmpc.i"
+	@echo "... c_generated_code/acados_solver_quadrotor_nmpc.s"
+	@echo "... c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.o"
+	@echo "... c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.i"
+	@echo "... c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.s"
+	@echo "... c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.o"
+	@echo "... c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.i"
+	@echo "... c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.s"
+	@echo "... c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.o"
+	@echo "... c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.i"
+	@echo "... c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.s"
 	@echo "... src/control.o"
 	@echo "... src/control.i"
 	@echo "... src/control.s"
-	@echo "... src/main.o"
-	@echo "... src/main.i"
-	@echo "... src/main.s"
+	@echo "... src/model_predictive_control.o"
+	@echo "... src/model_predictive_control.i"
+	@echo "... src/model_predictive_control.s"
 	@echo "... src/planner.o"
 	@echo "... src/planner.i"
 	@echo "... src/planner.s"

@@ -3,6 +3,6 @@ prefix=/home/d1c/re/install
 Name: trajectory_generator
 Description: Description of trajectory_generator
 Version: 0.0.0
-Cflags: 
-Libs: -L${prefix}/lib 
-Requires: 
+Cflags: -I${prefix}/include -I/usr/local/include/eigen3
+Libs: -L${prefix}/lib -ltrajectory_generator
+Requires: roscpp geometry_msgs mavros_msgs

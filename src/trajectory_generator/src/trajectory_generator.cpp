@@ -1,6 +1,6 @@
 /*
-*产生多项式矩阵
-*/
+ *产生多项式矩阵
+ */
 #include "trajectory_generator.h"
 #include <iostream>
 #include <cmath>
@@ -14,7 +14,8 @@ using namespace Eigen;
  * @param x
  * @return x!
  */
-int TrajectoryGeneratorTool::Factorial(int x) {
+int TrajectoryGeneratorTool::Factorial(int x)
+{
     int fac = 1;
     for (int i = x; i > 0; i--)
         fac = fac * i;
@@ -38,40 +39,40 @@ int TrajectoryGeneratorTool::Factorial(int x) {
  * 注意：给定起始点和终点的速度加速度，更高阶的导数设置为0
  */
 Eigen::MatrixXd TrajectoryGeneratorTool::SolveQPClosedForm(
-        int order,
-        const Eigen::MatrixXd &Path,
-        const Eigen::MatrixXd &Vel,
-        const Eigen::MatrixXd &Acc,
-        const Eigen::VectorXd &Time) 
+    int order,
+    const Eigen::MatrixXd &Path,
+    const Eigen::MatrixXd &Vel,
+    const Eigen::MatrixXd &Acc,
+    const Eigen::VectorXd &Time)
 {
 
-    const int p_order = 2 * order - 1;//多项式的最高次数 p^(p_order)t^(p_order) + ...
-    const int p_num1d = 2*order;//每一段轨迹的变量个数，对于五阶多项式为：p5, p4, ... p0
+    const int p_order = 2 * order - 1; // 多项式的最高次数 p^(p_order)t^(p_order) + ...
+    const int p_num1d = 2 * order;     // 每一段轨迹的变量个数，对于五阶多项式为：p5, p4, ... p0
 
     const int number_segments = Time.size();
-    //每一段都有x,y,z三个方向，每一段多项式的系数的个数有3*p_num1d
+    // 每一段都有x,y,z三个方向，每一段多项式的系数的个数有3*p_num1d
     MatrixXd PolyCoeff = MatrixXd::Zero(number_segments, 3 * p_num1d);
-    //整条轨迹在ｘ,y,z方向上共多少个未知系数
+    // 整条轨迹在ｘ,y,z方向上共多少个未知系数
     const int number_coefficients = p_num1d * number_segments;
     VectorXd Px(number_coefficients), Py(number_coefficients), Pz(number_coefficients);
 
-    const int M_block_rows = order * 2;    //行数
-    const int M_block_cols = p_num1d;     //列数
-    //M：转换矩阵，将系数向量转换为方程的微分量（A矩阵）
+    const int M_block_rows = order * 2; // 行数
+    const int M_block_cols = p_num1d;   // 列数
+    // M：转换矩阵，将系数向量转换为方程的微分量（A矩阵）
     MatrixXd M = MatrixXd::Zero(number_segments * M_block_rows, number_segments * M_block_cols);
-    for (int i = 0; i < number_segments; ++i) 
+    for (int i = 0; i < number_segments; ++i)
     {
         int row = i * M_block_rows, col = i * M_block_cols;
         MatrixXd sub_M = MatrixXd::Zero(M_block_rows, M_block_cols);
 
-        for (int j = 0; j < order; ++j)    //  0 ~ 3;
+        for (int j = 0; j < order; ++j) //  0 ~ 3;
         {
-            for (int k = 0; k < p_num1d; ++k)    //  0 ~ 5;
+            for (int k = 0; k < p_num1d; ++k) //  0 ~ 5;
             {
-                if (k < j)     //  col列 < row行 ,  都是 0 ；
+                if (k < j) //  col列 < row行 ,  都是 0 ；
                     continue;
 
-                sub_M(j, p_num1d - 1 - k) = Factorial(k) / Factorial(k - j) * pow(0, k - j);   //计算幂
+                sub_M(j, p_num1d - 1 - k) = Factorial(k) / Factorial(k - j) * pow(0, k - j); // 计算幂
                 sub_M(j + order, p_num1d - 1 - k) = Factorial(k) / Factorial(k - j) * pow(Time(i), k - j);
             }
         }
@@ -79,42 +80,42 @@ Eigen::MatrixXd TrajectoryGeneratorTool::SolveQPClosedForm(
         M.block(row, col, M_block_rows, M_block_cols) = sub_M;
     }
 
-    //构造选择矩阵C的过程非常复杂，但是只要多花点时间探索一些规律，举几个例子，应该是能写出来的!!
-    const int number_valid_variables = (number_segments + 1) * order;    // 有效约束个数  ，dm+dp;
-    const int number_fixed_variables = 2 * order + (number_segments - 1);     //固定约束的个数
-    //C_T：选择矩阵，用于分离未知量和已知量，0 和 1 组成的矩阵
+    // 构造选择矩阵C的过程非常复杂，但是只要多花点时间探索一些规律，举几个例子，应该是能写出来的!!
+    const int number_valid_variables = (number_segments + 1) * order;     // 有效约束个数  ，dm+dp;
+    const int number_fixed_variables = 2 * order + (number_segments - 1); // 固定约束的个数
+    // C_T：选择矩阵，用于分离未知量和已知量，0 和 1 组成的矩阵
 
-    MatrixXd C_T = MatrixXd::Zero(number_coefficients, number_valid_variables);  // number_coefficients = p_num1d * number_segments;   总的系数个数
-    for (int i = 0; i < number_coefficients; ++i) 
+    MatrixXd C_T = MatrixXd::Zero(number_coefficients, number_valid_variables); // number_coefficients = p_num1d * number_segments;   总的系数个数
+    for (int i = 0; i < number_coefficients; ++i)
     {
-        if (i < order)    //snap   ;  order = 4;   前4个
+        if (i < order) // snap   ;  order = 4;   前4个
         {
             C_T(i, i) = 1;
             continue;
         }
 
-        if (i >= number_coefficients - order)    //后4个
+        if (i >= number_coefficients - order) // 后4个
         {
             const int delta_index = i - (number_coefficients - order);
             C_T(i, number_fixed_variables - order + delta_index) = 1;
             continue;
         }
 
-        if ((i % order == 0) && (i / order % 2 == 1))   /// i 能4整除，并且是4的奇数倍；   i = 4 / 12 / 20 .......      ---->对应中间坐标点的末端位置信息
+        if ((i % order == 0) && (i / order % 2 == 1)) /// i 能4整除，并且是4的奇数倍；   i = 4 / 12 / 20 .......      ---->对应中间坐标点的末端位置信息
         {
             const int index = i / (2 * order) + order;
             C_T(i, index) = 1;
             continue;
         }
 
-        if ((i % order == 0) && (i / order % 2 == 0))     /// i是4的偶数倍；   i = 8 / 16 / 24 .......      ---->对应中间坐标点的初端位置信息
+        if ((i % order == 0) && (i / order % 2 == 0)) /// i是4的偶数倍；   i = 8 / 16 / 24 .......      ---->对应中间坐标点的初端位置信息
         {
             const int index = i / (2 * order) + order - 1;
             C_T(i, index) = 1;
             continue;
         }
 
-        if ((i % order != 0) && (i / order % 2 == 1))     // 不是 4 的倍数 ， 并且         i = 5 / 6 / 7 ; 13 / 14 / 15 ......中间段末尾的 v , a , jerk ;
+        if ((i % order != 0) && (i / order % 2 == 1)) // 不是 4 的倍数 ， 并且         i = 5 / 6 / 7 ; 13 / 14 / 15 ......中间段末尾的 v , a , jerk ;
         {
             const int temp_index_0 = i / (2 * order) * (2 * order) + order;
             const int temp_index_1 = i / (2 * order) * (order - 1) + i - temp_index_0 - 1;
@@ -122,7 +123,7 @@ Eigen::MatrixXd TrajectoryGeneratorTool::SolveQPClosedForm(
             continue;
         }
 
-        if ((i % order != 0) && (i / order % 2 == 0)) 
+        if ((i % order != 0) && (i / order % 2 == 0))
         {
             const int temp_index_0 = (i - order) / (2 * order) * (2 * order) + order;
             const int temp_index_1 = (i - order) / (2 * order) * (order - 1) + (i - order) - temp_index_0 - 1;
@@ -133,14 +134,14 @@ Eigen::MatrixXd TrajectoryGeneratorTool::SolveQPClosedForm(
 
     // Q：二项式的系数矩阵   ;     总的代价函数 J = (P_T)QP
     MatrixXd Q = MatrixXd::Zero(number_coefficients, number_coefficients);
-    for (int k = 0; k < number_segments; ++k) 
+    for (int k = 0; k < number_segments; ++k)
     {
         MatrixXd sub_Q = MatrixXd::Zero(p_num1d, p_num1d);
-        for (int i = 0; i <= p_order; ++i) 
+        for (int i = 0; i <= p_order; ++i)
         {
-            for (int l = 0; l <= p_order; ++l) 
+            for (int l = 0; l <= p_order; ++l)
             {
-                if (p_num1d - i <= order || p_num1d - l <= order)     //Q矩阵 最后order 行和最后 order 列 都为 0 ；
+                if (p_num1d - i <= order || p_num1d - l <= order) // Q矩阵 最后order 行和最后 order 列 都为 0 ；
                     continue;
 
                 sub_Q(i, l) = (Factorial(p_order - i) / Factorial(p_order - order - i)) *
@@ -154,51 +155,51 @@ Eigen::MatrixXd TrajectoryGeneratorTool::SolveQPClosedForm(
         Q.block(row, row, p_num1d, p_num1d) = sub_Q;
     }
 
-    MatrixXd R = C_T.transpose() * M.transpose().inverse() * Q * M.inverse() * C_T;        //       M 矩阵就是 A 矩阵；
+    MatrixXd R = C_T.transpose() * M.transpose().inverse() * Q * M.inverse() * C_T; //       M 矩阵就是 A 矩阵；
 
     // 把固定好的约束整理放到一个向量中；
-    for (int axis = 0; axis < 3; ++axis)    // 三个坐标轴
+    for (int axis = 0; axis < 3; ++axis) // 三个坐标轴
     {
         VectorXd d_selected = VectorXd::Zero(number_valid_variables);
-        for (int i = 0; i < number_coefficients; ++i) 
+        for (int i = 0; i < number_coefficients; ++i)
         {
-            if (i == 0) 
+            if (i == 0)
             {
                 d_selected(i) = Path(0, axis);
                 continue;
             }
 
-            if (i == 1 && order >= 2) 
+            if (i == 1 && order >= 2)
             {
                 d_selected(i) = Vel(0, axis);
                 continue;
             }
 
-            if (i == 2 && order >= 3) 
+            if (i == 2 && order >= 3)
             {
                 d_selected(i) = Acc(0, axis);
                 continue;
             }
 
-            if (i == number_coefficients - order + 2 && order >= 3) 
+            if (i == number_coefficients - order + 2 && order >= 3)
             {
                 d_selected(number_fixed_variables - order + 2) = Acc(1, axis);
                 continue;
             }
 
-            if (i == number_coefficients - order + 1 && order >= 2) 
+            if (i == number_coefficients - order + 1 && order >= 2)
             {
                 d_selected(number_fixed_variables - order + 1) = Vel(1, axis);
                 continue;
             }
 
-            if (i == number_coefficients - order) 
+            if (i == number_coefficients - order)
             {
                 d_selected(number_fixed_variables - order) = Path(number_segments, axis);
                 continue;
             }
 
-            if ((i % order == 0) && (i / order % 2 == 0)) 
+            if ((i % order == 0) && (i / order % 2 == 0))
             {
                 const int index = i / (2 * order) + order - 1;
                 d_selected(index) = Path(i / (2 * order), axis);
@@ -212,7 +213,8 @@ Eigen::MatrixXd TrajectoryGeneratorTool::SolveQPClosedForm(
         VectorXd d_F = d_selected.head(number_fixed_variables);
         MatrixXd R_FP = R.block(0, number_fixed_variables, number_fixed_variables,
                                 number_valid_variables - number_fixed_variables);
-
+        //double epsilon = 1e-10;
+        //R_PP += epsilon * MatrixXd::Identity(R_PP.rows(), R_PP.cols());
         MatrixXd d_optimal = -R_PP.inverse() * R_FP.transpose() * d_F;
 
         d_selected.tail(number_valid_variables - number_fixed_variables) = d_optimal;
@@ -228,33 +230,61 @@ Eigen::MatrixXd TrajectoryGeneratorTool::SolveQPClosedForm(
             Pz = M.inverse() * d;
     }
 
-    for (int i = 0; i < number_segments; ++i) 
+    for (int i = 0; i < number_segments; ++i)
     {
-        for (int j = 0; j < 3; ++j)     ///  0 ~ 2 ；三个坐标轴。
-        { 
-            if (j == 0) 
+        for (int j = 0; j < 3; ++j) ///  0 ~ 2 ；三个坐标轴。
+        {
+            if (j == 0)
             {
                 PolyCoeff.block(i, j * p_num1d, 1, p_num1d) =
-                        Px.block(p_num1d * i, 0, p_num1d, 1).transpose();
+                    Px.block(p_num1d * i, 0, p_num1d, 1).transpose();
                 continue;
             }
 
-            if (j == 1) 
+            if (j == 1)
             {
                 PolyCoeff.block(i, j * p_num1d, 1, p_num1d) =
-                        Py.block(p_num1d * i, 0, p_num1d, 1).transpose();
+                    Py.block(p_num1d * i, 0, p_num1d, 1).transpose();
                 continue;
             }
 
-            if (j == 2) {
+            if (j == 2)
+            {
                 PolyCoeff.block(i, j * p_num1d, 1, p_num1d) =
-                        Pz.block(p_num1d * i, 0, p_num1d, 1).transpose();
+                    Pz.block(p_num1d * i, 0, p_num1d, 1).transpose();
                 continue;
             }
         }
     }
     // std::cout << PolyCoeff<<std::endl;              // 打印参数矩阵
+    // ========== 新增：格式化打印系数矩阵 ==========
+    std::cout << "\n[Trajectory Generator] Polynomial Coefficients Computed:" << std::endl;
+    std::cout << "Segments: " << number_segments << ", Params per axis: " << p_num1d << std::endl;
+    
+    for (int i = 0; i < number_segments; ++i) 
+    {
+        std::cout << "--- Segment " << i << " ---" << std::endl;
+        
+        // 打印 X 轴系数
+        std::cout << "  X coeffs: ";
+        for (int k = 0; k < p_num1d; ++k) 
+            printf("%12.4e ", PolyCoeff(i, k));
+        std::cout << std::endl;
+
+        // 打印 Y 轴系数
+        std::cout << "  Y coeffs: ";
+        for (int k = 0; k < p_num1d; ++k) 
+            printf("%12.4e ", PolyCoeff(i, p_num1d + k));
+        std::cout << std::endl;
+
+        // 打印 Z 轴系数
+        std::cout << "  Z coeffs: ";
+        for (int k = 0; k < p_num1d; ++k) 
+            printf("%12.4e ", PolyCoeff(i, 2 * p_num1d + k));
+        std::cout << "\n" << std::endl;
+    }
+    // ===========================================
+
+  
     return PolyCoeff;
 }
-
-

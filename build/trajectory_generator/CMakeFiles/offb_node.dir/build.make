@@ -96,11 +96,95 @@ trajectory_generator/CMakeFiles/offb_node.dir/src/trajectory_generator.cpp.s: cm
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/offb_node.dir/src/trajectory_generator.cpp.s"
 	cd /home/d1c/re/build/trajectory_generator && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/d1c/re/src/trajectory_generator/src/trajectory_generator.cpp -o CMakeFiles/offb_node.dir/src/trajectory_generator.cpp.s
 
+trajectory_generator/CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.o: trajectory_generator/CMakeFiles/offb_node.dir/flags.make
+trajectory_generator/CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.o: /home/d1c/re/src/trajectory_generator/src/model_predictive_control.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/d1c/re/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object trajectory_generator/CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.o"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.o -c /home/d1c/re/src/trajectory_generator/src/model_predictive_control.cpp
+
+trajectory_generator/CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.i"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/d1c/re/src/trajectory_generator/src/model_predictive_control.cpp > CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.i
+
+trajectory_generator/CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.s"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/d1c/re/src/trajectory_generator/src/model_predictive_control.cpp -o CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.s
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o: trajectory_generator/CMakeFiles/offb_node.dir/flags.make
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o: /home/d1c/re/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/d1c/re/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o   -c /home/d1c/re/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/d1c/re/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c > CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/d1c/re/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c -o CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o: trajectory_generator/CMakeFiles/offb_node.dir/flags.make
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o: /home/d1c/re/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/d1c/re/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o   -c /home/d1c/re/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.i"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/d1c/re/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c > CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.i
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.s"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/d1c/re/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c -o CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.s
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o: trajectory_generator/CMakeFiles/offb_node.dir/flags.make
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o: /home/d1c/re/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/d1c/re/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o   -c /home/d1c/re/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/d1c/re/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c > CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/d1c/re/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c -o CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o: trajectory_generator/CMakeFiles/offb_node.dir/flags.make
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o: /home/d1c/re/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/d1c/re/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o   -c /home/d1c/re/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/d1c/re/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c > CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/d1c/re/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c -o CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o: trajectory_generator/CMakeFiles/offb_node.dir/flags.make
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o: /home/d1c/re/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/d1c/re/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -o CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o   -c /home/d1c/re/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/d1c/re/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c > CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i
+
+trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s"
+	cd /home/d1c/re/build/trajectory_generator && /usr/bin/cc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/d1c/re/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c -o CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s
+
 # Object files for target offb_node
 offb_node_OBJECTS = \
 "CMakeFiles/offb_node.dir/src/control.cpp.o" \
 "CMakeFiles/offb_node.dir/src/planner.cpp.o" \
-"CMakeFiles/offb_node.dir/src/trajectory_generator.cpp.o"
+"CMakeFiles/offb_node.dir/src/trajectory_generator.cpp.o" \
+"CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.o" \
+"CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o" \
+"CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o" \
+"CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o" \
+"CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o" \
+"CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o"
 
 # External object files for target offb_node
 offb_node_EXTERNAL_OBJECTS =
@@ -108,6 +192,12 @@ offb_node_EXTERNAL_OBJECTS =
 /home/d1c/re/devel/lib/trajectory_generator/offb_node: trajectory_generator/CMakeFiles/offb_node.dir/src/control.cpp.o
 /home/d1c/re/devel/lib/trajectory_generator/offb_node: trajectory_generator/CMakeFiles/offb_node.dir/src/planner.cpp.o
 /home/d1c/re/devel/lib/trajectory_generator/offb_node: trajectory_generator/CMakeFiles/offb_node.dir/src/trajectory_generator.cpp.o
+/home/d1c/re/devel/lib/trajectory_generator/offb_node: trajectory_generator/CMakeFiles/offb_node.dir/src/model_predictive_control.cpp.o
+/home/d1c/re/devel/lib/trajectory_generator/offb_node: trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o
+/home/d1c/re/devel/lib/trajectory_generator/offb_node: trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o
+/home/d1c/re/devel/lib/trajectory_generator/offb_node: trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o
+/home/d1c/re/devel/lib/trajectory_generator/offb_node: trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o
+/home/d1c/re/devel/lib/trajectory_generator/offb_node: trajectory_generator/CMakeFiles/offb_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o
 /home/d1c/re/devel/lib/trajectory_generator/offb_node: trajectory_generator/CMakeFiles/offb_node.dir/build.make
 /home/d1c/re/devel/lib/trajectory_generator/offb_node: /opt/ros/noetic/lib/libroscpp.so
 /home/d1c/re/devel/lib/trajectory_generator/offb_node: /usr/lib/x86_64-linux-gnu/libpthread.so
@@ -126,8 +216,11 @@ offb_node_EXTERNAL_OBJECTS =
 /home/d1c/re/devel/lib/trajectory_generator/offb_node: /usr/lib/x86_64-linux-gnu/libboost_system.so.1.71.0
 /home/d1c/re/devel/lib/trajectory_generator/offb_node: /usr/lib/x86_64-linux-gnu/libboost_thread.so.1.71.0
 /home/d1c/re/devel/lib/trajectory_generator/offb_node: /usr/lib/x86_64-linux-gnu/libconsole_bridge.so.0.4
+/home/d1c/re/devel/lib/trajectory_generator/offb_node: /home/d1c/acados/lib/libacados.so
+/home/d1c/re/devel/lib/trajectory_generator/offb_node: /home/d1c/acados/lib/libblasfeo.so
+/home/d1c/re/devel/lib/trajectory_generator/offb_node: /home/d1c/acados/lib/libhpipm.so
 /home/d1c/re/devel/lib/trajectory_generator/offb_node: trajectory_generator/CMakeFiles/offb_node.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/d1c/re/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable /home/d1c/re/devel/lib/trajectory_generator/offb_node"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/d1c/re/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable /home/d1c/re/devel/lib/trajectory_generator/offb_node"
 	cd /home/d1c/re/build/trajectory_generator && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/offb_node.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

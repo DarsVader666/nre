@@ -1,227 +1,89 @@
 cmake_minimum_required(VERSION 3.0.2)
 project(trajectory_generator)
 
-## Compile as C++11, supported in ROS Kinetic and newer
-# add_compile_options(-std=c++11)
+# 设置 C++ 标准（推荐方式）
+set(CMAKE_CXX_STANDARD 14)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-## Find catkin macros and libraries
-## if COMPONENTS list like find_package(catkin REQUIRED COMPONENTS xyz)
-## is used, also find other catkin packages
 find_package(catkin REQUIRED COMPONENTS
-  geometry_msgs
   roscpp
-  rospy
-  std_msgs
+  geometry_msgs
   mavros_msgs
   nav_msgs
+  sensor_msgs
+  std_msgs
 )
-# 1. 设置路径变量
-set(CASADI_PATH "/opt/casadi")
 
-# 2. 指定头文件搜索路径
-include_directories(${CASADI_PATH}/include)
+find_package(Eigen3 REQUIRED)
 
-# 3. 指定库文件搜索路径
-link_directories(${CASADI_PATH}/lib)
+# ========== acados 配置 ==========
+set(ACADOS_INSTALL_DIR "$ENV{HOME}/acados")  # 根据您的实际路径
 
-add_executable(nmpc_node main.cpp ModelPredictiveControl.cpp)
+# 包含 acados 头文件
+include_directories(
+  ${ACADOS_INSTALL_DIR}/include
+  ${ACADOS_INSTALL_DIR}/include/blasfeo/include
+  ${ACADOS_INSTALL_DIR}/include/hpipm/include
+  ${catkin_INCLUDE_DIRS}
+  ${EIGEN3_INCLUDE_DIR}
+)
 
-# 4. 链接 casadi 核心库
-target_link_libraries(nmpc_node casadi)
+# 添加 acados 库搜索路径
+link_directories(${ACADOS_INSTALL_DIR}/lib)
 
+# 生成的 C 代码路径
+set(ACADOS_GENERATED_DIR "${CMAKE_CURRENT_SOURCE_DIR}/c_generated_code")
+include_directories(${ACADOS_GENERATED_DIR})
 
+# 收集所有 acados 生成的源文件（递归所有子目录）
+file(GLOB_RECURSE ACADOS_GEN_SRCS
+    "${ACADOS_GENERATED_DIR}/*.c"
+)
+# 排除 main 文件（如果有）
+list(REMOVE_ITEM ACADOS_GEN_SRCS
+    "${ACADOS_GENERATED_DIR}/main_quadrotor_nmpc.c"
+    "${ACADOS_GENERATED_DIR}/main_sim_quadrotor_nmpc.c"
+)
+
+# 如果递归仍然没找到 quadrotor_model 下的文件，可以显式添加（可选）
+# file(GLOB ACADOS_MODEL_SRCS "${ACADOS_GENERATED_DIR}/quadrotor_model/*.c")
+# list(APPEND ACADOS_GEN_SRCS ${ACADOS_MODEL_SRCS})
+
+catkin_package(
+  INCLUDE_DIRS include
+  LIBRARIES ${PROJECT_NAME}
+  CATKIN_DEPENDS roscpp geometry_msgs mavros_msgs
+  DEPENDS EIGEN3
+)
 
 include_directories(
   include
-  ${catkin_INCLUDE_DIRS}
-)
-include_directories("${PROJECT_SOURCE_DIR}/include")
-add_executable(offb_node   src/control.cpp src/planner.cpp src/trajectory_generator.cpp)
-add_executable(ros_node   src/main.cpp src/planner.cpp src/trajectory_generator.cpp )
-target_link_libraries(ros_node   ${catkin_LIBRARIES} )
-target_link_libraries(offb_node ${catkin_LIBRARIES})
-## System dependencies are found with CMake's conventions
-# find_package(Boost REQUIRED COMPONENTS system)
-
-
-## Uncomment this if the package has a setup.py. This macro ensures
-## modules and global scripts declared therein get installed
-## See http://ros.org/doc/api/catkin/html/user_guide/setup_dot_py.html
-# catkin_python_setup()
-
-################################################
-## Declare ROS messages, services and actions ##
-################################################
-
-## To declare and build messages, services or actions from within this
-## package, follow these steps:
-## * Let MSG_DEP_SET be the set of packages whose message types you use in
-##   your messages/services/actions (e.g. std_msgs, actionlib_msgs, ...).
-## * In the file package.xml:
-##   * add a build_depend tag for "message_generation"
-##   * add a build_depend and a exec_depend tag for each package in MSG_DEP_SET
-##   * If MSG_DEP_SET isn't empty the following dependency has been pulled in
-##     but can be declared for certainty nonetheless:
-##     * add a exec_depend tag for "message_runtime"
-## * In this file (CMakeLists.txt):
-##   * add "message_generation" and every package in MSG_DEP_SET to
-##     find_package(catkin REQUIRED COMPONENTS ...)
-##   * add "message_runtime" and every package in MSG_DEP_SET to
-##     catkin_package(CATKIN_DEPENDS ...)
-##   * uncomment the add_*_files sections below as needed
-##     and list every .msg/.srv/.action file to be processed
-##   * uncomment the generate_messages entry below
-##   * add every package in MSG_DEP_SET to generate_messages(DEPENDENCIES ...)
-
-## Generate messages in the 'msg' folder
-# add_message_files(
-#   FILES
-#   Message1.msg
-#   Message2.msg
-# )
-
-## Generate services in the 'srv' folder
-# add_service_files(
-#   FILES
-#   Service1.srv
-#   Service2.srv
-# )
-
-## Generate actions in the 'action' folder
-# add_action_files(
-#   FILES
-#   Action1.action
-#   Action2.action
-# )
-
-## Generate added messages and services with any dependencies listed here
-# generate_messages(
-#   DEPENDENCIES
-#   geometry_msgs#   std_msgs
-# )
-
-################################################
-## Declare ROS dynamic reconfigure parameters ##
-################################################
-
-## To declare and build dynamic reconfigure parameters within this
-## package, follow these steps:
-## * In the file package.xml:
-##   * add a build_depend and a exec_depend tag for "dynamic_reconfigure"
-## * In this file (CMakeLists.txt):
-##   * add "dynamic_reconfigure" to
-##     find_package(catkin REQUIRED COMPONENTS ...)
-##   * uncomment the "generate_dynamic_reconfigure_options" section below
-##     and list every .cfg file to be processed
-
-## Generate dynamic reconfigure parameters in the 'cfg' folder
-# generate_dynamic_reconfigure_options(
-#   cfg/DynReconf1.cfg
-#   cfg/DynReconf2.cfg
-# )
-
-###################################
-## catkin specific configuration ##
-###################################
-## The catkin_package macro generates cmake config files for your package
-## Declare things to be passed to dependent projects
-## INCLUDE_DIRS: uncomment this if your package contains header files
-## LIBRARIES: libraries you create in this project that dependent projects also need
-## CATKIN_DEPENDS: catkin_packages dependent projects also need
-## DEPENDS: system dependencies of this project that dependent projects also need
-
-###########
-## Build ##
-###########
-
-## Specify additional locations of header files
-## Your package locations should be listed before other locations
-include_directories(
- include
-  ${catkin_INCLUDE_DIRS}
 )
 
-## Declare a C++ library
-# add_library(${PROJECT_NAME}
-#   src/${PROJECT_NAME}/trajectory_generator.cpp
-# )
+# ========== 构建可执行文件 ==========
+add_executable(offb_node
+  src/control.cpp
+  src/planner.cpp
+  src/trajectory_generator.cpp
+  src/model_predictive_control.cpp
+  ${ACADOS_GEN_SRCS}   # 注意变量名一致！
+)
 
-## Add cmake target dependencies of the library
-## as an example, code may need to be generated before libraries
-## either from message generation or dynamic reconfigure
-# add_dependencies(${PROJECT_NAME} ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
+# 查找 acados 库（避免路径冲突）
+find_library(ACADOS_LIB acados PATHS ${ACADOS_INSTALL_DIR}/lib NO_DEFAULT_PATH)
+find_library(BLASFEO_LIB blasfeo PATHS ${ACADOS_INSTALL_DIR}/lib NO_DEFAULT_PATH)
+find_library(HPIPM_LIB hpipm PATHS ${ACADOS_INSTALL_DIR}/lib NO_DEFAULT_PATH)
 
-## Declare a C++ executable
-## With catkin_make all packages are built within a single CMake context
-## The recommended prefix ensures that target names across packages don't collide
-# add_executable(${PROJECT_NAME}_node src/trajectory_generator_node.cpp)
+target_link_libraries(offb_node
+  ${catkin_LIBRARIES}
+  ${ACADOS_LIB}
+  ${BLASFEO_LIB}
+  ${HPIPM_LIB}
+  m  # 数学库
+)
 
-## Rename C++ executable without prefix
-## The above recommended prefix causes long target names, the following renames the
-## target back to the shorter version for ease of user use
-## e.g. "rosrun someones_pkg node" instead of "rosrun someones_pkg someones_pkg_node"
-# set_target_properties(${PROJECT_NAME}_node PROPERTIES OUTPUT_NAME node PREFIX "")
-
-## Add cmake target dependencies of the executable
-## same as for the library above
-# add_dependencies(${PROJECT_NAME}_node ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
-
-## Specify libraries to link a library or executable target against
-# target_link_libraries(${PROJECT_NAME}_node
-#   ${catkin_LIBRARIES}
-# )
-
-#############
-## Install ##
-#############
-
-# all install targets should use catkin DESTINATION variables
-# See http://ros.org/doc/api/catkin/html/adv_user_guide/variables.html
-
-## Mark executable scripts (Python etc.) for installation
-## in contrast to setup.py, you can choose the destination
-# catkin_install_python(PROGRAMS
-#   scripts/my_python_script
-#   DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
-# )
-
-## Mark executables for installation
-## See http://docs.ros.org/melodic/api/catkin/html/howto/format1/building_executables.html
-# install(TARGETS ${PROJECT_NAME}_node
-#   RUNTIME DESTINATION ${CATKIN_PACKAGE_BIN_DESTINATION}
-# )
-
-## Mark libraries for installation
-## See http://docs.ros.org/melodic/api/catkin/html/howto/format1/building_libraries.html
-# install(TARGETS ${PROJECT_NAME}
-#   ARCHIVE DESTINATION ${CATKIN_PACKAGE_LIB_DESTINATION}
-#   LIBRARY DESTINATION ${CATKIN_PACKAGE_LIB_DESTINATION}
-#   RUNTIME DESTINATION ${CATKIN_GLOBAL_BIN_DESTINATION}
-# )
-
-## Mark cpp header files for installation
-# install(DIRECTORY include/${PROJECT_NAME}/
-#   DESTINATION ${CATKIN_PACKAGE_INCLUDE_DESTINATION}
-#   FILES_MATCHING PATTERN "*.h"
-#   PATTERN ".svn" EXCLUDE
-# )
-
-## Mark other files for installation (e.g. launch and bag files, etc.)
-# install(FILES
-#   # myfile1
-#   # myfile2
-#   DESTINATION ${CATKIN_PACKAGE_SHARE_DESTINATION}
-# )
-
-#############
-## Testing ##
-#############
-
-## Add gtest based cpp test target and link libraries
-# catkin_add_gtest(${PROJECT_NAME}-test test/test_trajectory_generator.cpp)
-# if(TARGET ${PROJECT_NAME}-test)
-#   target_link_libraries(${PROJECT_NAME}-test ${PROJECT_NAME})
-# endif()
-
-## Add folders to be run by python nosetests
-# catkin_add_nosetests(test)
+# 添加依赖（可选）
+add_dependencies(offb_node
+  ${${PROJECT_NAME}_EXPORTED_TARGETS}
+  ${catkin_EXPORTED_TARGETS}
+)

@@ -145,3 +145,17 @@ nav_msgs::Path planner::trajectory_path(void)
     ROS_INFO("Trajectory path generated with %lu points", trajectory.poses.size());
     return trajectory;
 }
+Eigen::Vector3d planner::getVelPoly(Eigen::MatrixXd polyCoeff, int k, double t)
+{
+    Eigen::Vector3d vel = Eigen::Vector3d::Zero();
+    int poly_num = 2 * mode;
+    for (int dim = 0; dim < 3; dim++) {
+        Eigen::VectorXd coeff = polyCoeff.row(k).segment(dim * poly_num, poly_num);
+        double v = 0.0;
+        for (int i = 1; i < poly_num; i++) {
+            v += i * coeff(poly_num-1-i) * pow(t, i-1);
+        }
+        vel(dim) = v;
+    }
+    return vel;
+}
