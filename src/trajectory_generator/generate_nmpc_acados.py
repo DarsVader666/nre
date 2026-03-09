@@ -113,16 +113,16 @@ def create_ocp_solver():
     ocp.dims.N = N_horizon
     ocp.solver_options.tf = Tf
     
-    # ========== 3. 代价函数（线性最小二乘）==========
+    # ========== 3. 代价函数（线性最小二乘）==========00
     # 权重矩阵
-    Q_mat = np.diag([400.0,400.0, 400.0,  # 位置权重
-                     1.0, 1.0,  1.0,   # 速度权重
-                     0,  0,  0])  # 姿态权重
+    Q_mat = np.diag([135.0,110.0,100.0,  # 位置权重
+                     3, 2.0,  17.0,   # 速度权重
+                     0.5,  0.5,  0.5])  # 姿态权重
     
-    R_mat = np.diag([2,   # 推力权重
-                     15,  # roll rate权重
-                     15,  # pitch rate权重
-                     0.1])  # yaw rate权重
+    R_mat = np.diag([1.2,   # 推力权重
+                     6.3,  # roll rate权重
+                     6.3,  # pitch rate权重
+                     1.3])  # yaw rate权重
     
     Qe_mat = 2.0 * Q_mat  # 终端权重
     
@@ -158,7 +158,7 @@ def create_ocp_solver():
     T_min = T_max*0
     
     # 角速度约束
-    omega_max = 0.9  # rad/s
+    omega_max = 0.5  # rad/s
     
     ocp.constraints.lbu = np.array([T_min, -omega_max, -omega_max, -omega_max])
     ocp.constraints.ubu = np.array([T_max,  omega_max,  omega_max,  omega_max])

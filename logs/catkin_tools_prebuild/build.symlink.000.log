@@ -1,0 +1,13 @@
+Symlinking /home/d1c/re/devel/./env.sh
+Symlinking /home/d1c/re/devel/./_setup_util.py
+Symlinking /home/d1c/re/devel/./local_setup.fish
+Symlinking /home/d1c/re/devel/./local_setup.zsh
+Symlinking /home/d1c/re/devel/./local_setup.bash
+Symlinking /home/d1c/re/devel/./setup.bash
+Symlinking /home/d1c/re/devel/./local_setup.sh
+Symlinking /home/d1c/re/devel/./setup.zsh
+Symlinking /home/d1c/re/devel/./setup.fish
+Symlinking /home/d1c/re/devel/./setup.sh
+Symlinking /home/d1c/re/devel/lib/pkgconfig/catkin_tools_prebuild.pc
+Symlinking /home/d1c/re/devel/share/catkin_tools_prebuild/cmake/catkin_tools_prebuildConfig-version.cmake
+Symlinking /home/d1c/re/devel/share/catkin_tools_prebuild/cmake/catkin_tools_prebuildConfig.cmake

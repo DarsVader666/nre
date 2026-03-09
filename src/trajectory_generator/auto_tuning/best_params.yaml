@@ -1,9 +1,0 @@
-best_error: 1000.0
-params:
-  N_horizon: 15
-  Q_pos: 200
-  Q_vel: 100
-  R_omega: 20
-  R_thrust: 1
-  Tf: 0.6
-timestamp: '2026-03-03 21:07:30'

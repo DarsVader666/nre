@@ -404,6 +404,12 @@ tf2/LinearMath/Quaternion.h
 tf2/LinearMath/Matrix3x3.h
 -
 
+/home/d1c/re/src/trajectory_generator/src/model_predictive_control.cpp
+model_predictive_control.h
+/home/d1c/re/src/trajectory_generator/src/model_predictive_control.h
+iostream
+-
+
 /opt/ros/noetic/include/geometry_msgs/Point.h
 string
 -

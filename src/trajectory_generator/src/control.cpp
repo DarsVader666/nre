@@ -137,13 +137,10 @@ void control::px4_init(void)
         "/mavros/state", 10, state_cb);
 
     pose_sub = nh.subscribe<geometry_msgs::PoseStamped>(
-        "/mavros/local_position/pose", 10, pose_cb);
-
-    imu_sub = nh.subscribe<sensor_msgs::Imu>(
-        "/mavros/imu/data", 10, imu_cb);
+        "/mavros/local_position/pose", 1, pose_cb);
 
     vel_sub = nh.subscribe<geometry_msgs::TwistStamped>(
-        "/mavros/local_position/velocity_local", 10, vel_cb);
+        "/mavros/local_position/velocity_local", 1, vel_cb);
 
     local_pos_pub = nh.advertise<geometry_msgs::PoseStamped>(
         "/mavros/setpoint_position/local", 10);
@@ -168,6 +165,7 @@ void control::px4_init(void)
     target_pub = nh.advertise<geometry_msgs::PoseStamped>("/target_trajectory", 10);
     real_vel_pub = nh.advertise<geometry_msgs::TwistStamped>("/real_vel", 10);
     target_vel_pub = nh.advertise<geometry_msgs::TwistStamped>("/target_vel", 10);
+    pos_err_pub = nh.advertise<geometry_msgs::PointStamped>("/debug/pos_error", 10);
 
     ros::Rate rate(100.0);
     ROS_INFO("Waiting for FCU connection...");
@@ -235,16 +233,6 @@ void control::px4_follow_nmpc(void)
     ros::Duration(0.5).sleep(); // 等待消息稳定
 
     ros::Time now = ros::Time::now();
-    ros::Time pose_stamp = px4_pose.header.stamp;
-    ros::Time vel_stamp = px4_vel.header.stamp;
-
-    double delay_pose = (now - pose_stamp).toSec();
-    double delay_vel = (now - vel_stamp).toSec();
-
-    ROS_ERROR("时间戳延迟检测:");
-    ROS_ERROR("  ros::Time::now()  = %.6f", now.toSec());
-    ROS_ERROR("  px4_pose.stamp    = %.6f", pose_stamp.toSec());
-    ROS_ERROR("  延迟 = %.3f s = %.0f ms", delay_pose, delay_pose * 1000);
 
     if (plan_tra.poses.size() == 0)
     {
@@ -281,16 +269,20 @@ void control::px4_follow_nmpc(void)
     double total_time = planner_ptr_->time.sum();
     ROS_INFO("Total trajectory time: %.2f seconds", total_time);
 
-    
     int loop_count = 0;
 
-    ros::Time trajectory_start = px4_pose.header.stamp;  // 第一个状态的时间
+    ros::Time trajectory_start = ros::Time::now(); // 第一个状态的时间
+    Eigen::Vector3d current_pos, current_vel;
 
+    // 创建参考轨迹对象
+    ReferenceTrajectory ref_traj(20, 0.04);
+
+    // Eigen::Vector3d current_pos;
+    // Eigen::Vector3d current_vel;
 
     while (ros::ok())
     {
-        double time_elapsed = (px4_pose.header.stamp - trajectory_start).toSec()+0.5;
-
+        double time_elapsed = (ros::Time::now() - trajectory_start).toSec();
         // 检查是否完成
         if (time_elapsed >= total_time)
         {
@@ -305,28 +297,15 @@ void control::px4_follow_nmpc(void)
         pose.pose = px4_pose.pose;
         real_path.header.stamp = ros::Time::now();
         realpath_pub.publish(pose);
-
-        // ========== 获取当前状态 ==========
-        Eigen::Vector3d current_pos(
+        current_pos = Eigen::Vector3d(
             px4_pose.pose.position.x,
             px4_pose.pose.position.y,
             px4_pose.pose.position.z);
 
-        Eigen::Vector3d current_vel(
+        current_vel = Eigen::Vector3d(
             px4_vel.twist.linear.x,
             px4_vel.twist.linear.y,
             px4_vel.twist.linear.z);
-
-        // 发布当前速度
-        geometry_msgs::TwistStamped real_vel_msg;
-        real_vel_msg.header.stamp = ros::Time::now();
-        real_vel_msg.header.frame_id = "map";
-        real_vel_msg.twist.linear.x = current_vel(0);
-        real_vel_msg.twist.linear.y = current_vel(1);
-        real_vel_msg.twist.linear.z = current_vel(2);
-        // 如果有角速度目标，也填充 angular 字段
-        real_vel_pub.publish(real_vel_msg);
-
         // 欧拉角转换
         tf2::Quaternion q_tf(
             px4_pose.pose.orientation.x,
@@ -339,76 +318,115 @@ void control::px4_follow_nmpc(void)
         m.getRPY(roll, pitch, yaw);
         Eigen::Vector3d current_euler(roll, pitch, yaw);
 
-        // ========== 从planner获取目标状态（关键改进！）==========
-        // 找到当前时间对应的轨迹段
-        double accumulated_time = 0.0;
-        int segment = -1;
-        double local_time = 0.0;
-
-        for (int i = 0; i < planner_ptr_->time.size(); i++)
+        // ========== 🔥 准备未来20个轨迹点 ==========
+        for (int i = 0; i < 20; i++)
         {
-            if (time_elapsed <= accumulated_time + planner_ptr_->time(i))
+            // 计算未来时刻
+            double t_future = time_elapsed + i * 0.04;
+
+            // 查询轨迹
+            double accumulated_time = 0.0;
+            int segment = -1;
+            double local_time = 0.0;
+
+            for (int j = 0; j < planner_ptr_->time.size(); j++)
             {
-                segment = i;
-                local_time = time_elapsed - accumulated_time;
-                break;
+                if (t_future <= accumulated_time + planner_ptr_->time(j))
+                {
+                    segment = j;
+                    local_time = t_future - accumulated_time;
+                    break;
+                }
+                accumulated_time += planner_ptr_->time(j);
             }
-            accumulated_time += planner_ptr_->time(i);
+
+            if (segment == -1)
+            {
+                segment = planner_ptr_->time.size() - 1;
+                local_time = planner_ptr_->time(segment);
+            }
+
+            // 查询该时刻的状态
+            Eigen::Vector3d future_pos = planner_ptr_->getPosPoly(
+                planner_ptr_->poly_coeff, segment, local_time);
+
+            Eigen::Vector3d future_vel = planner_ptr_->getVelPoly(
+                planner_ptr_->poly_coeff, segment, local_time);
+
+            Eigen::Vector3d future_acc = planner_ptr_->getAccPoly(
+                planner_ptr_->poly_coeff, segment, local_time);
+
+            // 限幅
+            double max_acc = 5.0;
+            future_acc(0) = std::max(-max_acc, std::min(max_acc, future_acc(0)));
+            future_acc(1) = std::max(-max_acc, std::min(max_acc, future_acc(1)));
+            future_acc(2) = std::max(-max_acc, std::min(max_acc, future_acc(2)));
+
+            // 设置到参考轨迹
+            ref_traj.setPoint(i, future_pos, future_vel, future_acc);
         }
+        const TrajectoryPoint &ref_now = ref_traj.getPoint(0);
 
-        // 如果超出时间，使用最后一段
-        if (segment == -1)
-        {
-            segment = planner_ptr_->time.size() - 1;
-            local_time = planner_ptr_->time(segment);
-        }
+        geometry_msgs::PoseStamped target_pose_msg;
+        target_pose_msg.header.stamp = ros::Time::now();
+        target_pose_msg.header.frame_id = "map";
+        target_pose_msg.pose.position.x = ref_now.position.x();
+        target_pose_msg.pose.position.y = ref_now.position.y();
+        target_pose_msg.pose.position.z = ref_now.position.z();
+        target_pose_msg.pose.orientation.w = 1.0; // 目标姿态通常默认给1.0
 
-        // 从多项式直接计算位置和速度（解析解，无噪声！）
-        Eigen::Vector3d target_pos = planner_ptr_->getPosPoly(
-            planner_ptr_->poly_coeff, segment, local_time);
+        target_pub.publish(target_pose_msg);
 
-        Eigen::Vector3d target_poss = planner_ptr_->getPosPoly(
-            planner_ptr_->poly_coeff, segment, local_time-0.5);
-        
-        // ========== 发布目标轨迹点 ==========
-        geometry_msgs::PoseStamped target_msg;
-        target_msg.header.frame_id = "map";
-        target_msg.header.stamp = ros::Time::now(); // 使用当前时间戳
-        target_msg.pose.position.x = target_poss(0);
-        target_msg.pose.position.y = target_poss(1);
-        target_msg.pose.position.z = target_poss(2);
-        target_msg.pose.orientation.w = 1.0; // 默认姿态
-        target_pub.publish(target_msg);
+        // ========== 1. 发布当前实际速度 (Real Velocity) ==========
+        geometry_msgs::TwistStamped real_vel_msg;
+        real_vel_msg.header.stamp = ros::Time::now();
+        real_vel_msg.header.frame_id = "map";
+        // 直接从 px4_vel 消息中获取
+        real_vel_msg.twist.linear.x = px4_vel.twist.linear.x;
+        real_vel_msg.twist.linear.y = px4_vel.twist.linear.y;
+        real_vel_msg.twist.linear.z = px4_vel.twist.linear.z;
+        real_vel_pub.publish(real_vel_msg);
 
-        Eigen::Vector3d target_vel = planner_ptr_->getVelPoly(
-            planner_ptr_->poly_coeff, segment, local_time);
-        // ========== 发布目标速度 ==========
+        // ========== 2. 发布当前目标速度 (Target Velocity) ==========
+        // 从参考轨迹 ref_traj 的第 0 个点（当前时刻）获取解析速度
+
         geometry_msgs::TwistStamped target_vel_msg;
         target_vel_msg.header.stamp = ros::Time::now();
         target_vel_msg.header.frame_id = "map";
-        target_vel_msg.twist.linear.x = target_vel(0);
-        target_vel_msg.twist.linear.y = target_vel(1);
-        target_vel_msg.twist.linear.z = target_vel(2);
-        // 如果有角速度目标，也填充 angular 字段
+        target_vel_msg.twist.linear.x = ref_now.velocity.x();
+        target_vel_msg.twist.linear.y = ref_now.velocity.y();
+        target_vel_msg.twist.linear.z = ref_now.velocity.z();
         target_vel_pub.publish(target_vel_msg);
 
+        geometry_msgs::PointStamped err_msg;
+        err_msg.header.stamp = ros::Time::now();
+        err_msg.header.frame_id = "map";
+
+        // 计算误差：目标值 - 实际值
+        err_msg.point.x = ref_now.position.x() - px4_pose.pose.position.x;
+        err_msg.point.y = ref_now.position.y() - px4_pose.pose.position.y;
+        err_msg.point.z = ref_now.position.z() - px4_pose.pose.position.z;
+
+        pos_err_pub.publish(err_msg);
+        // ==========  将参考轨迹传给MPC ==========
+        mpc_->setReferenceTrajectory(ref_traj);
+
+        // ========== NMPC计算（接口简化了） ==========
         double thrust;
         Eigen::Vector3d angular_vel;
-        double max_v = 10.0; // 设置最大参考速度为 5.0 m/s
-        target_vel(0) = std::max(-max_v, std::min(max_v, target_vel(0)));
-        target_vel(1) = std::max(-max_v, std::min(max_v, target_vel(1)));
-        target_vel(2) = std::max(-max_v, std::min(max_v, target_vel(2)));
 
         try
         {
             mpc_->computeControl(
-                current_pos, current_vel, current_euler,
-                target_pos, target_vel, // 使用解析速度！
-                thrust, angular_vel);
+                current_pos,
+                current_vel,
+                current_euler,
+                thrust,
+                angular_vel);
         }
         catch (const std::exception &e)
         {
-            ROS_ERROR("NMPC computation failed: %s", e.what());
+            ROS_ERROR("NMPC failed: %s", e.what());
             thrust = mpc_->mass_ * mpc_->g_;
             angular_vel = Eigen::Vector3d::Zero();
         }
@@ -419,64 +437,30 @@ void control::px4_follow_nmpc(void)
         att_cmd.header.frame_id = "map";
         att_cmd.type_mask = mavros_msgs::AttitudeTarget::IGNORE_ATTITUDE;
 
-        // 推力归一化
-        // double max_thrust = mpc_->mass_ * mpc_->g_;
         double hover_thrust = mpc_->mass_ * mpc_->g_;
-        double max_thrust = hover_thrust / 0.5;
         double thrust_normalized = thrust / hover_thrust * 0.707;
         thrust_normalized = std::max(0.0, std::min(1.0, thrust_normalized));
-        // thrust_normalized = 0.707;
         att_cmd.thrust = thrust_normalized;
 
-        geometry_msgs::PointStamped debug_msg;
-        debug_msg.header.stamp = ros::Time::now();
-        debug_msg.point.x = thrust_normalized;                       // NMPC 发出的
-        debug_msg.point.y = current_fcu_thrust_;                     // FCU 回传的
-        debug_msg.point.z = thrust_normalized - current_fcu_thrust_; // 延迟/差值
-
-        fcu_debug_pub.publish(debug_msg);
-
-        // 角速度限幅
         double omega_limit = 2.0;
         att_cmd.body_rate.x = std::max(-omega_limit, std::min(omega_limit, angular_vel(0)));
         att_cmd.body_rate.y = std::max(-omega_limit, std::min(omega_limit, angular_vel(1)));
         att_cmd.body_rate.z = std::max(-omega_limit, std::min(omega_limit, angular_vel(2)));
 
-        att_cmd.orientation.x = px4_pose.pose.orientation.x;
-        att_cmd.orientation.y = px4_pose.pose.orientation.y;
-        att_cmd.orientation.z = px4_pose.pose.orientation.z;
-        att_cmd.orientation.w = px4_pose.pose.orientation.w;
-
+        att_cmd.orientation = px4_pose.pose.orientation;
         attitude_pub.publish(att_cmd);
 
-        
-        // ========== 详细日志 ==========
+        // ========== 日志输出 ==========
         if (loop_count % 10 == 0)
         {
-            Eigen::Vector3d pos_error = target_poss - current_pos;
-            Eigen::Vector3d vel_error = target_vel - current_vel;
+            const TrajectoryPoint &ref_now = ref_traj.getPoint(0);
+            Eigen::Vector3d pos_error = ref_now.position - current_pos;
 
             ROS_INFO("========================================");
-            ROS_INFO("Time: %.2f/%.2f s (%.0f%%) | Seg: %d | LocalT: %.2f",
-                     time_elapsed, total_time,
-                     100.0 * time_elapsed / total_time,
-                     segment, local_time);
-            ROS_INFO("PosErr: [%.3f,%.3f,%.3f] = %.3f m",
-                     pos_error(0), pos_error(1), pos_error(2),
-                     pos_error.norm());
-            ROS_INFO("VelErr: %.3f m/s", vel_error.norm());
-            ROS_INFO("Thrust: %.2f N (%.0f%%) | ω:[%.2f,%.2f,%.2f]",
-                     thrust, thrust_normalized * 100,
-                     angular_vel(0), angular_vel(1), angular_vel(2));
-            ROS_INFO("Current: P[%.2f,%.2f,%.2f] V[%.2f,%.2f,%.2f]",
-                     current_pos(0), current_pos(1), current_pos(2),
-                     current_vel(0), current_vel(1), current_vel(2));
-            ROS_INFO("Target:  P[%.2f,%.2f,%.2f] V[%.2f,%.2f,%.2f]",
-                     target_poss(0), target_poss(1), target_poss(2),
-                     target_vel(0), target_vel(1), target_vel(2));
-            ROS_INFO("Sent thrust: %.3f, FCU thrust: %.3f", thrust_normalized, current_fcu_thrust_);
+            ROS_INFO("Time: %.2f/%.2f s", time_elapsed, total_time);
+            ROS_INFO("PosErr: %.3f m", pos_error.norm());
+            ROS_INFO("Thrust: %.2f N (%.0f%%)", thrust, thrust_normalized * 100);
             ROS_INFO("========================================");
-
         }
 
         loop_count++;
@@ -573,7 +557,7 @@ void control::px4_control(void)
             ROS_INFO("  Starting mission in 2 seconds...     ");
             ROS_INFO("========================================");
 
-             ros::Duration(2.0).sleep();
+            ros::Duration(2.0).sleep();
             mission_started = true;
             break;
         }

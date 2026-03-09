@@ -40,6 +40,7 @@ private:
     ros::Publisher target_pub;     // 目标轨迹
     ros::Publisher real_vel_pub;   // 实际速度
     ros::Publisher target_vel_pub; // 目标速度
+    ros::Publisher pos_err_pub;
     // 在 class control 内部添加
     ros::Publisher fcu_debug_pub;
 

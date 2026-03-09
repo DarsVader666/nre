@@ -1,0 +1,10 @@
+error: 0.49855333333333335
+params:
+  N_horizon: 15
+  Q_pos: 700
+  Q_vel: 100
+  R_omega: 15
+  R_thrust: 2.0
+  Tf: 1.0
+timestamp: '2026-03-05T18:11:30.282611'
+trial: 2

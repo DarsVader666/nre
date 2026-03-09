@@ -159,3 +159,22 @@ Eigen::Vector3d planner::getVelPoly(Eigen::MatrixXd polyCoeff, int k, double t)
     }
     return vel;
 }
+// 在planner.cpp末尾添加
+Eigen::Vector3d planner::getAccPoly(Eigen::MatrixXd polyCoeff, int k, double t)
+{
+    Eigen::Vector3d acc = Eigen::Vector3d::Zero();
+    int poly_num = 2 * mode;
+    
+    for (int dim = 0; dim < 3; dim++) {
+        Eigen::VectorXd coeff = polyCoeff.row(k).segment(dim * poly_num, poly_num);
+        double a = 0.0;
+        
+        // 二阶导数：a(t) = 2*c2 + 6*c3*t + 12*c4*t^2 + ...
+        for (int i = 2; i < poly_num; i++) {
+            a += i * (i-1) * coeff(poly_num-1-i) * pow(t, i-2);
+        }
+        acc(dim) = a;
+    }
+    
+    return acc;
+}
