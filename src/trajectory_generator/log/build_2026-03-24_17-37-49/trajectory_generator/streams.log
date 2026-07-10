@@ -1,0 +1,30 @@
+[0.008s] Invoking command in '/home/d1c/ros2_ws/src/trajectory_generator/build/trajectory_generator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/src/trajectory_generator/build/trajectory_generator -- -j20 -l20
+[0.037s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.184s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.207s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.214s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.224s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.235s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.284s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.286s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.337s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.377s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.387s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.396s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.412s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.429s] -- Found px4_msgs: 2.0.1 (/home/d1c/ros2_ws/install/px4_msgs/share/px4_msgs/cmake)
+[0.440s] -- Found tf2: 0.36.19 (/opt/ros/jazzy/share/tf2/cmake)
+[0.443s] -- Found tf2_geometry_msgs: 0.36.19 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[0.447s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[0.448s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.593s] -- Configuring done (0.6s)
+[0.610s] -- Generating done (0.0s)
+[0.613s] -- Build files have been written to: /home/d1c/ros2_ws/src/trajectory_generator/build/trajectory_generator
+[0.665s] [ 10%] [32m[1mLinking CXX executable offboard_node[0m
+[1.210s] /usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':
+[1.210s] (.text+0x1b): undefined reference to `main'
+[1.301s] collect2: error: ld returned 1 exit status
+[1.304s] gmake[2]: *** [CMakeFiles/offboard_node.dir/build.make:360：offboard_node] 错误 1
+[1.304s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/offboard_node.dir/all] 错误 2
+[1.304s] gmake: *** [Makefile:146：all] 错误 2
+[1.306s] Invoked command in '/home/d1c/ros2_ws/src/trajectory_generator/build/trajectory_generator' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/src/trajectory_generator/build/trajectory_generator -- -j20 -l20

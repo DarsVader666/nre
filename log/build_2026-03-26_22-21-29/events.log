@@ -1,0 +1,170 @@
+[0.000000] (-) TimerEvent: {}
+[0.000302] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.000480] (trajectory_generator) JobQueued: {'identifier': 'trajectory_generator', 'dependencies': OrderedDict({'px4_msgs': '/home/d1c/ros2_ws/install/px4_msgs'})}
+[0.000502] (trajectory_generator) JobStarted: {'identifier': 'trajectory_generator'}
+[0.007044] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'cmake'}
+[0.007341] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'build'}
+[0.007723] (trajectory_generator) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/d1c/ros2_ws/build/trajectory_generator', '--', '-j20', '-l20'], 'cwd': '/home/d1c/ros2_ws/build/trajectory_generator', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'd1c', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/d1c/ros2_ws/install/px4_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/home/d1c/acados/lib', 'ACADOS_SOURCE_DIR': '/home/d1c/acados', 'HOME': '/home/d1c', 'OLDPWD': '/home/d1c/ros2_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'MANAGERPID': '2726', 'SYSTEMD_EXEC_PID': '3324', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4174', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/d1c/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'd1c', 'JOURNAL_STREAM': '9:15886', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'd1c', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/d1c/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin/', 'SESSION_MANAGER': 'local/IBN-5100:@/tmp/.ICE-unix/3188,unix/IBN-5100:/tmp/.ICE-unix/3188', 'INVOCATION_ID': 'f8213309589b48e5af0107383cf8b679', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/d1c/ros2_ws/install/trajectory_generator:/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:729a321a-1882-48c9-9acd-d7b7697cb5ac', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/d1c/ros2_ws/build/trajectory_generator', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.063109] (trajectory_generator) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding CXX object CMakeFiles/offboard_node.dir/src/control.cpp.o\x1b[0m\n'}
+[0.099735] (-) TimerEvent: {}
+[0.199971] (-) TimerEvent: {}
+[0.300259] (-) TimerEvent: {}
+[0.400503] (-) TimerEvent: {}
+[0.500743] (-) TimerEvent: {}
+[0.600990] (-) TimerEvent: {}
+[0.701245] (-) TimerEvent: {}
+[0.801477] (-) TimerEvent: {}
+[0.901726] (-) TimerEvent: {}
+[1.001973] (-) TimerEvent: {}
+[1.102212] (-) TimerEvent: {}
+[1.202444] (-) TimerEvent: {}
+[1.302709] (-) TimerEvent: {}
+[1.402952] (-) TimerEvent: {}
+[1.503196] (-) TimerEvent: {}
+[1.603454] (-) TimerEvent: {}
+[1.703731] (-) TimerEvent: {}
+[1.803995] (-) TimerEvent: {}
+[1.904251] (-) TimerEvent: {}
+[2.004521] (-) TimerEvent: {}
+[2.104771] (-) TimerEvent: {}
+[2.205052] (-) TimerEvent: {}
+[2.305300] (-) TimerEvent: {}
+[2.405525] (-) TimerEvent: {}
+[2.505804] (-) TimerEvent: {}
+[2.606122] (-) TimerEvent: {}
+[2.706408] (-) TimerEvent: {}
+[2.806644] (-) TimerEvent: {}
+[2.906877] (-) TimerEvent: {}
+[3.007107] (-) TimerEvent: {}
+[3.107361] (-) TimerEvent: {}
+[3.207669] (-) TimerEvent: {}
+[3.307951] (-) TimerEvent: {}
+[3.408272] (-) TimerEvent: {}
+[3.508524] (-) TimerEvent: {}
+[3.608823] (-) TimerEvent: {}
+[3.709123] (-) TimerEvent: {}
+[3.809451] (-) TimerEvent: {}
+[3.909764] (-) TimerEvent: {}
+[4.010044] (-) TimerEvent: {}
+[4.110344] (-) TimerEvent: {}
+[4.210629] (-) TimerEvent: {}
+[4.310927] (-) TimerEvent: {}
+[4.411257] (-) TimerEvent: {}
+[4.511537] (-) TimerEvent: {}
+[4.611883] (-) TimerEvent: {}
+[4.712243] (-) TimerEvent: {}
+[4.812551] (-) TimerEvent: {}
+[4.912904] (-) TimerEvent: {}
+[5.013199] (-) TimerEvent: {}
+[5.113550] (-) TimerEvent: {}
+[5.213901] (-) TimerEvent: {}
+[5.314240] (-) TimerEvent: {}
+[5.414565] (-) TimerEvent: {}
+[5.514840] (-) TimerEvent: {}
+[5.615134] (-) TimerEvent: {}
+[5.715533] (-) TimerEvent: {}
+[5.815859] (-) TimerEvent: {}
+[5.916205] (-) TimerEvent: {}
+[6.016483] (-) TimerEvent: {}
+[6.116789] (-) TimerEvent: {}
+[6.217096] (-) TimerEvent: {}
+[6.317371] (-) TimerEvent: {}
+[6.417652] (-) TimerEvent: {}
+[6.517952] (-) TimerEvent: {}
+[6.618211] (-) TimerEvent: {}
+[6.718456] (-) TimerEvent: {}
+[6.818753] (-) TimerEvent: {}
+[6.919106] (-) TimerEvent: {}
+[7.019403] (-) TimerEvent: {}
+[7.119659] (-) TimerEvent: {}
+[7.219973] (-) TimerEvent: {}
+[7.320297] (-) TimerEvent: {}
+[7.420518] (-) TimerEvent: {}
+[7.520791] (-) TimerEvent: {}
+[7.621047] (-) TimerEvent: {}
+[7.721287] (-) TimerEvent: {}
+[7.821568] (-) TimerEvent: {}
+[7.921846] (-) TimerEvent: {}
+[8.022122] (-) TimerEvent: {}
+[8.122368] (-) TimerEvent: {}
+[8.222652] (-) TimerEvent: {}
+[8.322910] (-) TimerEvent: {}
+[8.423165] (-) TimerEvent: {}
+[8.523399] (-) TimerEvent: {}
+[8.623696] (-) TimerEvent: {}
+[8.723984] (-) TimerEvent: {}
+[8.824310] (-) TimerEvent: {}
+[8.924522] (-) TimerEvent: {}
+[9.024817] (-) TimerEvent: {}
+[9.125133] (-) TimerEvent: {}
+[9.225457] (-) TimerEvent: {}
+[9.325777] (-) TimerEvent: {}
+[9.426089] (-) TimerEvent: {}
+[9.526423] (-) TimerEvent: {}
+[9.626764] (-) TimerEvent: {}
+[9.727006] (-) TimerEvent: {}
+[9.827284] (-) TimerEvent: {}
+[9.927524] (-) TimerEvent: {}
+[10.027745] (-) TimerEvent: {}
+[10.127990] (-) TimerEvent: {}
+[10.228265] (-) TimerEvent: {}
+[10.328502] (-) TimerEvent: {}
+[10.428737] (-) TimerEvent: {}
+[10.528956] (-) TimerEvent: {}
+[10.629187] (-) TimerEvent: {}
+[10.729419] (-) TimerEvent: {}
+[10.829666] (-) TimerEvent: {}
+[10.929899] (-) TimerEvent: {}
+[11.030132] (-) TimerEvent: {}
+[11.130376] (-) TimerEvent: {}
+[11.230696] (-) TimerEvent: {}
+[11.331019] (-) TimerEvent: {}
+[11.431274] (-) TimerEvent: {}
+[11.531508] (-) TimerEvent: {}
+[11.631756] (-) TimerEvent: {}
+[11.674443] (trajectory_generator) StdoutLine: {'line': b'[ 18%] \x1b[32m\x1b[1mLinking CXX executable offboard_node\x1b[0m\n'}
+[11.731848] (-) TimerEvent: {}
+[11.832142] (-) TimerEvent: {}
+[11.932399] (-) TimerEvent: {}
+[12.032678] (-) TimerEvent: {}
+[12.132937] (-) TimerEvent: {}
+[12.233198] (-) TimerEvent: {}
+[12.333465] (-) TimerEvent: {}
+[12.401023] (trajectory_generator) StdoutLine: {'line': b'[100%] Built target offboard_node\n'}
+[12.408845] (trajectory_generator) CommandEnded: {'returncode': 0}
+[12.409281] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'install'}
+[12.416290] (trajectory_generator) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/d1c/ros2_ws/build/trajectory_generator'], 'cwd': '/home/d1c/ros2_ws/build/trajectory_generator', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'd1c', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/d1c/ros2_ws/install/px4_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/home/d1c/acados/lib', 'ACADOS_SOURCE_DIR': '/home/d1c/acados', 'HOME': '/home/d1c', 'OLDPWD': '/home/d1c/ros2_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'MANAGERPID': '2726', 'SYSTEMD_EXEC_PID': '3324', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4174', 'GNOME_KEYRING_CONTROL': '/run/user/1000/keyring', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/d1c/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'd1c', 'JOURNAL_STREAM': '9:15886', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.SettingsDaemon.MediaKeys.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'd1c', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/d1c/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin/', 'SESSION_MANAGER': 'local/IBN-5100:@/tmp/.ICE-unix/3188,unix/IBN-5100:/tmp/.ICE-unix/3188', 'INVOCATION_ID': 'f8213309589b48e5af0107383cf8b679', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/d1c/ros2_ws/install/trajectory_generator:/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:729a321a-1882-48c9-9acd-d7b7697cb5ac', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/d1c/ros2_ws/build/trajectory_generator', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[12.422254] (trajectory_generator) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.422737] (trajectory_generator) StdoutLine: {'line': b'-- Installing: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/offboard_node\n'}
+[12.433519] (-) TimerEvent: {}
+[12.436801] (trajectory_generator) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/offboard_node" to ""\n'}
+[12.436955] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include\n'}
+[12.437004] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator\n'}
+[12.437048] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/control.h\n'}
+[12.437091] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/model_predictive_control.h\n'}
+[12.437133] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/trajectory_generator.h\n'}
+[12.437189] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/planner.h\n'}
+[12.437258] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch\n'}
+[12.437299] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/planner.launch.py\n'}
+[12.437345] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//config\n'}
+[12.437385] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//config/config.yaml\n'}
+[12.437425] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/package_run_dependencies/trajectory_generator\n'}
+[12.437482] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/parent_prefix_path/trajectory_generator\n'}
+[12.437519] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/ament_prefix_path.sh\n'}
+[12.437554] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/ament_prefix_path.dsv\n'}
+[12.437590] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/path.sh\n'}
+[12.437628] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/path.dsv\n'}
+[12.437664] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.bash\n'}
+[12.437700] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.sh\n'}
+[12.437737] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.zsh\n'}
+[12.437774] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.dsv\n'}
+[12.437810] (trajectory_generator) StdoutLine: {'line': b'-- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.dsv\n'}
+[12.437845] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/packages/trajectory_generator\n'}
+[12.437883] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[12.437919] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[12.437956] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/trajectory_generatorConfig.cmake\n'}
+[12.437992] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/trajectory_generatorConfig-version.cmake\n'}
+[12.438029] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.xml\n'}
+[12.438617] (trajectory_generator) CommandEnded: {'returncode': 0}
+[12.447712] (trajectory_generator) JobEnded: {'identifier': 'trajectory_generator', 'rc': 0}
+[12.448404] (-) EventReactorShutdown: {}

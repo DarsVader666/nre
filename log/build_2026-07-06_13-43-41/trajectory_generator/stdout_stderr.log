@@ -1,0 +1,4 @@
+[  9%] [32mBuilding CXX object CMakeFiles/offboard_node.dir/src/control.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/offboard_node.dir/src/main.cpp.o[0m
+[ 27%] [32m[1mLinking CXX executable offboard_node[0m
+[100%] Built target offboard_node

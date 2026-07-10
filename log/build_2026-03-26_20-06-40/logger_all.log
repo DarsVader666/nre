@@ -1,0 +1,152 @@
+[0.060s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'trajectory_generator']
+[0.061s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=20, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['trajectory_generator'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7cda7982d4f0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7cda797f6d80>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7cda797f6d80>>)
+[0.082s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.082s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.082s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.082s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.082s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.082s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.083s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/d1c/ros2_ws'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.083s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore_ament_install'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_pkg']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_pkg'
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_meta']
+[0.098s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_meta'
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ros']
+[0.099s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ros'
+[0.100s] DEBUG:colcon.colcon_core.package_identification:Package 'src/px4_msgs' with type 'ros.ament_cmake' and name 'px4_msgs'
+[0.100s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extensions ['ignore', 'ignore_ament_install']
+[0.100s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extension 'ignore'
+[0.100s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extension 'ignore_ament_install'
+[0.100s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extensions ['colcon_pkg']
+[0.100s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extension 'colcon_pkg'
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extensions ['colcon_meta']
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extension 'colcon_meta'
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extensions ['ros']
+[0.101s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extension 'ros'
+[0.101s] DEBUG:colcon.colcon_core.package_identification:Package 'src/trajectory_generator' with type 'ros.ament_cmake' and name 'trajectory_generator'
+[0.101s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.101s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.101s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.101s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.101s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.112s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'px4_msgs' in 'src/px4_msgs'
+[0.112s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.112s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.113s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/d1c/ros2_ws/install
+[0.113s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 328 installed packages in /opt/ros/jazzy
+[0.114s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.136s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'cmake_args' from command line to 'None'
+[0.136s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'cmake_target' from command line to 'None'
+[0.136s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.136s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'cmake_clean_cache' from command line to 'False'
+[0.136s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'cmake_clean_first' from command line to 'False'
+[0.136s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'cmake_force_configure' from command line to 'False'
+[0.136s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'ament_cmake_args' from command line to 'None'
+[0.136s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'catkin_cmake_args' from command line to 'None'
+[0.136s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.136s] DEBUG:colcon.colcon_core.verb:Building package 'trajectory_generator' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/d1c/ros2_ws/build/trajectory_generator', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/d1c/ros2_ws/install/trajectory_generator', 'merge_install': False, 'path': '/home/d1c/ros2_ws/src/trajectory_generator', 'symlink_install': False, 'test_result_base': None}
+[0.136s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.138s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.138s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/d1c/ros2_ws/src/trajectory_generator' with build type 'ament_cmake'
+[0.138s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/d1c/ros2_ws/src/trajectory_generator'
+[0.139s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.139s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.139s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.147s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/d1c/ros2_ws/build/trajectory_generator': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/build/trajectory_generator -- -j20 -l20
+[12.839s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/d1c/ros2_ws/build/trajectory_generator' returned '0': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/build/trajectory_generator -- -j20 -l20
+[12.847s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/d1c/ros2_ws/build/trajectory_generator': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/d1c/ros2_ws/build/trajectory_generator
+[12.868s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(trajectory_generator)
+[12.868s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/d1c/ros2_ws/build/trajectory_generator' returned '0': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/d1c/ros2_ws/build/trajectory_generator
+[12.870s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator' for CMake module files
+[12.870s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator' for CMake config files
+[12.871s] Level 1:colcon.colcon_core.shell:create_environment_hook('trajectory_generator', 'cmake_prefix_path')
+[12.871s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/hook/cmake_prefix_path.ps1'
+[12.871s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/hook/cmake_prefix_path.dsv'
+[12.872s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/hook/cmake_prefix_path.sh'
+[12.872s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/lib'
+[12.872s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/bin'
+[12.872s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/lib/pkgconfig/trajectory_generator.pc'
+[12.873s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/lib/python3.12/site-packages'
+[12.873s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/bin'
+[12.873s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.ps1'
+[12.873s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.dsv'
+[12.874s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.sh'
+[12.874s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.bash'
+[12.875s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.zsh'
+[12.875s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/d1c/ros2_ws/install/trajectory_generator/share/colcon-core/packages/trajectory_generator)
+[12.875s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(trajectory_generator)
+[12.875s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator' for CMake module files
+[12.876s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator' for CMake config files
+[12.876s] Level 1:colcon.colcon_core.shell:create_environment_hook('trajectory_generator', 'cmake_prefix_path')
+[12.876s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/hook/cmake_prefix_path.ps1'
+[12.876s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/hook/cmake_prefix_path.dsv'
+[12.876s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/hook/cmake_prefix_path.sh'
+[12.877s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/lib'
+[12.877s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/bin'
+[12.877s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/lib/pkgconfig/trajectory_generator.pc'
+[12.877s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/lib/python3.12/site-packages'
+[12.877s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/bin'
+[12.877s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.ps1'
+[12.878s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.dsv'
+[12.878s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.sh'
+[12.878s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.bash'
+[12.878s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.zsh'
+[12.879s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/d1c/ros2_ws/install/trajectory_generator/share/colcon-core/packages/trajectory_generator)
+[12.879s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[12.879s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[12.879s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[12.879s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[12.883s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[12.883s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[12.883s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[12.894s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[12.894s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/d1c/ros2_ws/install/local_setup.ps1'
+[12.894s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/d1c/ros2_ws/install/_local_setup_util_ps1.py'
+[12.895s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/d1c/ros2_ws/install/setup.ps1'
+[12.896s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/d1c/ros2_ws/install/local_setup.sh'
+[12.896s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/d1c/ros2_ws/install/_local_setup_util_sh.py'
+[12.896s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/d1c/ros2_ws/install/setup.sh'
+[12.897s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/d1c/ros2_ws/install/local_setup.bash'
+[12.897s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/d1c/ros2_ws/install/setup.bash'
+[12.898s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/d1c/ros2_ws/install/local_setup.zsh'
+[12.898s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/d1c/ros2_ws/install/setup.zsh'

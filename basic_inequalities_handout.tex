@@ -1,0 +1,441 @@
+\documentclass[12pt,a4paper]{ctexart}
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\title{高一《基本不等式》知识点讲义}
+\author{}
+\date{}
+
+\newtheorem*{remark}{提醒}
+
+\begin{document}
+\maketitle
+
+\section{这份讲义讲什么}
+
+这份讲义面向\textbf{刚中考完的初三学生}，目标不是堆结论，而是把高一常见的几个不等式讲清楚：
+\begin{enumerate}[label=\arabic*.]
+    \item 平方非负不等式；
+    \item 基本不等式（也叫均值不等式的一部分）；
+    \item 四个常见平均数之间的不等式关系；
+    \item 柯西不等式的二元形式。
+\end{enumerate}
+
+你会发现：它们不是四条孤零零的公式，而是\textbf{一层一层推出来的}。
+
+\section{先讲最根本的一条：平方非负}
+
+\subsection{结论}
+对任意实数 $a,b$，都有
+\[
+(a-b)^2 \ge 0.
+\]
+
+这是因为任何实数的平方都不会小于 $0$。
+
+\subsection{展开后的形式}
+把左边展开：
+\[
+(a-b)^2=a^2-2ab+b^2 \ge 0.
+\]
+于是得到
+\[
+a^2+b^2 \ge 2ab.
+\]
+
+这就是第一条非常重要的不等式。
+
+\subsection{什么时候取等号}
+当且仅当
+\[
+a-b=0 \quad \Longleftrightarrow \quad a=b
+\]
+时，等号成立。
+
+\subsection{它为什么重要}
+因为后面的很多不等式，都是从它变出来的。
+
+\section{第二条：基本不等式}
+
+\subsection{标准形式}
+若 $a>0,b>0$，则
+\[
+\frac{a+b}{2}\ge \sqrt{ab}.
+\]
+
+这条不等式叫做\textbf{基本不等式}，也常写成
+\[
+a+b\ge 2\sqrt{ab}.
+\]
+
+\subsection{推导}
+从上一节的
+\[
+a^2+b^2\ge 2ab
+\]
+出发。
+
+注意到
+\[
+(a-b)^2\ge 0
+\]
+也可以换一种更贴近基本不等式的写法：
+\[
+(\sqrt{a}-\sqrt{b})^2\ge 0 \qquad (a>0,b>0).
+\]
+
+展开得
+\[
+a-2\sqrt{ab}+b\ge 0.
+\]
+整理得
+\[
+a+b\ge 2\sqrt{ab}.
+\]
+两边同时除以 $2$，得到
+\[
+\frac{a+b}{2}\ge \sqrt{ab}.
+\]
+
+\subsection{什么时候取等号}
+当且仅当
+\[
+\sqrt{a}=\sqrt{b}
+\]
+即
+\[
+a=b
+\]
+时取等号。
+
+\subsection{它在题里常怎么用}
+\begin{enumerate}[label=\arabic*.]
+    \item \textbf{求最小值：} 看到“和定积最大”或“积定和最小”时，往往用它。
+    \item \textbf{凑常数：} 比如已知 $x+y=6$，就能得到
+    \[
+    xy\le \left(\frac{x+y}{2}\right)^2=9.
+    \]
+    \item \textbf{判断相等时机：} 题目常常会问“什么时候最值能取到”，答案通常是“当两个量相等时”。
+\end{enumerate}
+
+\section{第三条：四个平均数之间的关系}
+
+\subsection{四个平均数的定义}
+设 $a,b>0$，定义：
+\begin{align*}
+\text{算术平均数 }&A=\frac{a+b}{2},\\
+\text{几何平均数 }&G=\sqrt{ab},\\
+\text{调和平均数 }&H=\frac{2ab}{a+b},\\
+\text{平方平均数 }&Q=\sqrt{\frac{a^2+b^2}{2}}.
+\end{align*}
+
+\subsection{最终关系}
+这四个平均数满足
+\[
+Q\ge A\ge G\ge H.
+\]
+
+这就是高一很常见的“四个重要平均不等式关系”。
+
+\subsection{第一步：证明 $A\ge G$}
+这就是基本不等式：
+\[
+\frac{a+b}{2}\ge \sqrt{ab}.
+\]
+所以
+\[
+A\ge G.
+\]
+
+\subsection{第二步：证明 $Q\ge A$}
+由平方非负不等式
+\[
+(a-b)^2\ge 0
+\]
+得
+\[
+a^2-2ab+b^2\ge 0.
+\]
+于是
+\[
+a^2+b^2\ge 2ab.
+\]
+
+再看
+\[
+(a+b)^2=a^2+2ab+b^2.
+\]
+因为 $a^2+b^2\ge 2ab$，所以
+\[
+a^2+2ab+b^2\le 2a^2+2b^2.
+\]
+即
+\[
+(a+b)^2\le 2(a^2+b^2).
+\]
+
+两边同除以 $4$：
+\[
+\left(\frac{a+b}{2}\right)^2\le \frac{a^2+b^2}{2}.
+\]
+两边开方（因为都大于 $0$）：
+\[
+\frac{a+b}{2}\le \sqrt{\frac{a^2+b^2}{2}}.
+\]
+即
+\[
+A\le Q.
+\]
+所以
+\[
+Q\ge A.
+\]
+
+\subsection{第三步：证明 $G\ge H$}
+要证
+\[
+\sqrt{ab}\ge \frac{2ab}{a+b}.
+\]
+
+因为 $a,b>0$，所以两边都大于 $0$。两边同时乘 $a+b$，得
+\[
+(a+b)\sqrt{ab}\ge 2ab.
+\]
+再除以 $\sqrt{ab}>0$，得
+\[
+a+b\ge 2\sqrt{ab}.
+\]
+
+这正是基本不等式，所以成立。于是
+\[
+G\ge H.
+\]
+
+\subsection{所以完整链条是}
+\[
+Q\ge A\ge G\ge H.
+\]
+
+\subsection{什么时候四个都相等}
+当且仅当
+\[
+a=b
+\]
+时，
+\[
+Q=A=G=H.
+\]
+
+\section{第四条：柯西不等式（先学二元版）}
+
+\subsection{结论}
+对任意实数 $a,b,c,d$，有
+\[
+(a^2+b^2)(c^2+d^2)\ge (ac+bd)^2.
+\]
+
+这叫做\textbf{柯西不等式}的二元形式。
+
+\subsection{推导}
+考虑下面这个恒成立的不等式：
+\[
+(ad-bc)^2\ge 0.
+\]
+展开：
+\[
+a^2d^2-2abcd+b^2c^2\ge 0.
+\]
+移项整理：
+\[
+a^2d^2+b^2c^2\ge 2abcd.
+\]
+
+现在展开
+\[
+(a^2+b^2)(c^2+d^2)
+\]
+得到
+\[
+a^2c^2+a^2d^2+b^2c^2+b^2d^2.
+\]
+
+由
+\[
+a^2d^2+b^2c^2\ge 2abcd
+\]
+可知
+\[
+a^2c^2+a^2d^2+b^2c^2+b^2d^2
+\ge
+a^2c^2+2abcd+b^2d^2.
+\]
+右边正好是
+\[
+(ac+bd)^2.
+\]
+
+所以
+\[
+(a^2+b^2)(c^2+d^2)\ge (ac+bd)^2.
+\]
+
+\subsection{什么时候取等号}
+当且仅当
+\[
+ad-bc=0
+\]
+即
+\[
+ad=bc
+\]
+时取等号。
+
+\subsection{它有什么用}
+它常用来：
+\begin{enumerate}[label=\arabic*.]
+    \item 证明代数式有界；
+    \item 处理两个和式相乘；
+    \item 给分式、根式估界；
+    \item 把“看起来很乱”的式子压成平方。
+\end{enumerate}
+
+\section{四个重要不等式之间的关系图}
+
+\[
+\boxed{(a-b)^2\ge 0}
+\]
+是最根的出发点。
+
+由它可以推出
+\[
+\boxed{a^2+b^2\ge 2ab}
+\]
+和
+\[
+\boxed{\frac{a+b}{2}\ge \sqrt{ab}}.
+\]
+
+再由基本不等式，可以推出
+\[
+\boxed{Q\ge A\ge G\ge H}.
+\]
+
+而柯西不等式虽然看起来更复杂，但它本质上仍然离不开“平方非负”这个想法，因为它也是从
+\[
+(ad-bc)^2\ge 0
+\]
+推出来的。
+
+所以可以把四个重要不等式的关系理解为：
+\[
+\text{平方非负} \Longrightarrow \text{基本不等式} \Longrightarrow \text{平均数链}
+\]
+同时
+\[
+\text{平方非负} \Longrightarrow \text{柯西不等式}.
+\]
+
+\section{做题时怎么判断该用哪个}
+
+\subsection{看到“和与积”}
+优先想基本不等式
+\[
+\frac{a+b}{2}\ge \sqrt{ab}.
+\]
+
+\subsection{看到“两个平方的和”}
+优先想
+\[
+a^2+b^2\ge 2ab.
+\]
+
+\subsection{看到“平均数谁大谁小”}
+优先想
+\[
+Q\ge A\ge G\ge H.
+\]
+
+\subsection{看到“两个括号相乘”或者“像内积一样的结构”}
+优先想柯西不等式
+\[
+(a^2+b^2)(c^2+d^2)\ge (ac+bd)^2.
+\]
+
+\section{两个典型例题}
+
+\subsection*{例1}
+已知 $x>0$，求
+\[
+x+\frac{1}{x}
+\]
+的最小值。
+
+\subsubsection*{解}
+由基本不等式
+\[
+x+\frac{1}{x}\ge 2\sqrt{x\cdot \frac{1}{x}}=2.
+\]
+所以最小值是
+\[
+2.
+\]
+当且仅当
+\[
+x=\frac{1}{x}
+\]
+即
+\[
+x=1
+\]
+时取到最小值。
+
+\subsection*{例2}
+求证：
+\[
+(a^2+b^2)(1+1)\ge (a+b)^2.
+\]
+
+\subsubsection*{解}
+把它看成柯西不等式：
+\[
+(a^2+b^2)(1^2+1^2)\ge (a\cdot 1+b\cdot 1)^2.
+\]
+于是
+\[
+2(a^2+b^2)\ge (a+b)^2.
+\]
+证毕。
+
+\section{最后总结}
+
+\begin{enumerate}[label=\arabic*.]
+    \item 最基础的是：
+    \[
+    (a-b)^2\ge 0.
+    \]
+    \item 由它可以推出：
+    \[
+    a^2+b^2\ge 2ab.
+    \]
+    \item 再进一步得到基本不等式：
+    \[
+    \frac{a+b}{2}\ge \sqrt{ab}\qquad (a,b>0).
+    \]
+    \item 四个平均数满足：
+    \[
+    Q\ge A\ge G\ge H.
+    \]
+    \item 柯西不等式二元形式为：
+    \[
+    (a^2+b^2)(c^2+d^2)\ge (ac+bd)^2.
+    \]
+\end{enumerate}
+
+\begin{remark}
+高一刚开始学不等式时，最重要的不是“见题秒会”，而是先养成一个习惯：\textbf{看到不等式，先想能不能从平方非负出发。}很多结论的根都在这里。
+\end{remark}
+
+\end{document}

@@ -1,0 +1,195 @@
+[0.006s] Invoking command in '/home/d1c/ros2_ws/build/trajectory_generator': AMENT_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/d1c/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/d1c/ros2_ws/src/trajectory_generator -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/d1c/ros2_ws/install/trajectory_generator
+[0.015s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.107s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.160s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.180s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.186s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.193s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.202s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.243s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.244s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.285s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.324s] -- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.332s] -- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.341s] -- Found nav_msgs: 5.3.7 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.358s] -- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.373s] -- Found px4_msgs: 2.0.1 (/home/d1c/ros2_ws/install/px4_msgs/share/px4_msgs/cmake)
+[0.391s] -- Found tf2: 0.36.20 (/opt/ros/jazzy/share/tf2/cmake)
+[0.396s] -- Found tf2_geometry_msgs: 0.36.20 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[0.411s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[0.412s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.412s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.588s] -- Configuring done (0.6s)
+[0.603s] -- Generating done (0.0s)
+[0.607s] -- Build files have been written to: /home/d1c/ros2_ws/build/trajectory_generator
+[0.614s] Invoked command in '/home/d1c/ros2_ws/build/trajectory_generator' returned '0': AMENT_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/d1c/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/d1c/ros2_ws/src/trajectory_generator -DPython3_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/d1c/ros2_ws/install/trajectory_generator
+[0.615s] Invoking command in '/home/d1c/ros2_ws/build/trajectory_generator': AMENT_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/d1c/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/d1c/ros2_ws/build/trajectory_generator -- -j20 -l20
+[0.655s] [  6%] Building C object CMakeFiles/offboard_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o
+[0.655s] [ 33%] Building CXX object CMakeFiles/offboard_node.dir/src/planner.cpp.o
+[0.655s] [ 33%] Building CXX object CMakeFiles/xingying_transform_node.dir/src/xingying_transform_node.cpp.o
+[0.655s] [ 33%] Building CXX object CMakeFiles/offboard_node.dir/src/trajectory_generator.cpp.o
+[0.655s] [ 33%] Building CXX object CMakeFiles/offboard_node.dir/src/model_predictive_control.cpp.o
+[0.655s] [ 46%] Building CXX object CMakeFiles/offboard_node.dir/src/main.cpp.o
+[0.655s] [ 46%] Building C object CMakeFiles/offboard_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o
+[0.655s] [ 53%] Building C object CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o
+[0.655s] [ 60%] Building C object CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o
+[0.656s] [ 66%] Building C object CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o
+[0.660s] [ 73%] Building CXX object CMakeFiles/offboard_node.dir/src/control.cpp.o
+[0.661s] [ 80%] Building CXX object CMakeFiles/flight_tui_node.dir/src/flight_tui_node.cpp.o
+[0.678s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c: In function ‘quadrotor_nmpc_expl_ode_fun_f0’:
+[0.678s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:57:78: warning: unused parameter ‘iw’ [-Wunused-parameter]
+[0.678s]    57 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {
+[0.678s]       |                                                                              ^
+[0.678s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:57:95: warning: unused parameter ‘w’ [-Wunused-parameter]
+[0.678s]    57 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {
+[0.678s]       |                                                                                               ^
+[0.678s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:57:102: warning: unused parameter ‘mem’ [-Wunused-parameter]
+[0.678s]    57 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {
+[0.679s]       |                                                                                                  ~~~~^~~
+[0.679s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c: In function ‘quadrotor_nmpc_expl_ode_fun_init_mem’:
+[0.679s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:126:67: warning: unused parameter ‘mem’ [-Wunused-parameter]
+[0.679s]   126 | CASADI_SYMBOL_EXPORT int quadrotor_nmpc_expl_ode_fun_init_mem(int mem) {
+[0.679s]       |                                                               ~~~~^~~
+[0.679s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c: In function ‘quadrotor_nmpc_expl_ode_fun_free_mem’:
+[0.679s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:130:68: warning: unused parameter ‘mem’ [-Wunused-parameter]
+[0.679s]   130 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_ode_fun_free_mem(int mem) {
+[0.679s]       |                                                                ~~~~^~~
+[0.679s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c: In function ‘quadrotor_nmpc_expl_ode_fun_release’:
+[0.679s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:137:67: warning: unused parameter ‘mem’ [-Wunused-parameter]
+[0.679s]   137 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_ode_fun_release(int mem) {
+[0.679s]       |                                                               ~~~~^~~
+[0.679s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c: In function ‘quadrotor_nmpc_expl_vde_adj_f0’:
+[0.679s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:62:78: warning: unused parameter ‘iw’ [-Wunused-parameter]
+[0.679s]    62 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {
+[0.679s]       |                                                                              ^
+[0.679s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:62:95: warning: unused parameter ‘w’ [-Wunused-parameter]
+[0.679s]    62 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {
+[0.679s]       |                                                                                               ^
+[0.679s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:62:102: warning: unused parameter ‘mem’ [-Wunused-parameter]
+[0.679s]    62 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {
+[0.680s]       |                                                                                                  ~~~~^~~
+[0.680s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c: In function ‘quadrotor_nmpc_expl_vde_adj_init_mem’:
+[0.680s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:205:67: warning: unused parameter ‘mem’ [-Wunused-parameter]
+[0.680s]   205 | CASADI_SYMBOL_EXPORT int quadrotor_nmpc_expl_vde_adj_init_mem(int mem) {
+[0.680s]       |                                                               ~~~~^~~
+[0.680s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c: In function ‘quadrotor_nmpc_expl_vde_adj_free_mem’:
+[0.680s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:209:68: warning: unused parameter ‘mem’ [-Wunused-parameter]
+[0.680s]   209 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_vde_adj_free_mem(int mem) {
+[0.680s]       |                                                                ~~~~^~~
+[0.680s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c: In function ‘quadrotor_nmpc_expl_vde_adj_release’:
+[0.680s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:216:67: warning: unused parameter ‘mem’ [-Wunused-parameter]
+[0.680s]   216 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_vde_adj_release(int mem) {
+[0.680s]       |                                                               ~~~~^~~
+[0.683s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c: In function ‘quadrotor_nmpc_expl_vde_forw_f0’:
+[0.683s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:64:78: warning: unused parameter ‘iw’ [-Wunused-parameter]
+[0.683s]    64 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {
+[0.683s]       |                                                                              ^
+[0.683s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:64:95: warning: unused parameter ‘w’ [-Wunused-parameter]
+[0.683s]    64 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {
+[0.683s]       |                                                                                               ^
+[0.683s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:64:102: warning: unused parameter ‘mem’ [-Wunused-parameter]
+[0.683s]    64 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {
+[0.683s]       |                                                                                                  ~~~~^~~
+[0.684s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c: In function ‘quadrotor_nmpc_expl_vde_forw_init_mem’:
+[0.684s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:1074:68: warning: unused parameter ‘mem’ [-Wunused-parameter]
+[0.684s]  1074 | CASADI_SYMBOL_EXPORT int quadrotor_nmpc_expl_vde_forw_init_mem(int mem) {
+[0.684s]       |                                                                ~~~~^~~
+[0.684s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c: In function ‘quadrotor_nmpc_expl_vde_forw_free_mem’:
+[0.684s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:1078:69: warning: unused parameter ‘mem’ [-Wunused-parameter]
+[0.684s]  1078 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_vde_forw_free_mem(int mem) {
+[0.684s]       |                                                                 ~~~~^~~
+[0.684s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c: In function ‘quadrotor_nmpc_expl_vde_forw_release’:
+[0.684s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:1085:68: warning: unused parameter ‘mem’ [-Wunused-parameter]
+[0.684s]  1085 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_vde_forw_release(int mem) {
+[0.684s]       |                                                                ~~~~^~~
+[0.692s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:279:2: warning: ISO C does not allow extra ‘;’ outside of a function [-Wpedantic]
+[0.692s]   279 | };
+[0.692s]       |  ^
+[0.692s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:284:2: warning: ISO C does not allow extra ‘;’ outside of a function [-Wpedantic]
+[0.692s]   284 | };
+[0.692s]       |  ^
+[0.692s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:289:2: warning: ISO C does not allow extra ‘;’ outside of a function [-Wpedantic]
+[0.692s]   289 | };
+[0.692s]       |  ^
+[0.692s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:294:2: warning: ISO C does not allow extra ‘;’ outside of a function [-Wpedantic]
+[0.692s]   294 | };
+[0.692s]       |  ^
+[0.693s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:299:2: warning: ISO C does not allow extra ‘;’ outside of a function [-Wpedantic]
+[0.693s]   299 | };
+[0.693s]       |  ^
+[0.693s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:304:2: warning: ISO C does not allow extra ‘;’ outside of a function [-Wpedantic]
+[0.693s]   304 | };
+[0.693s]       |  ^
+[0.693s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:309:2: warning: ISO C does not allow extra ‘;’ outside of a function [-Wpedantic]
+[0.693s]   309 | };
+[0.693s]       |  ^
+[0.694s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c: In function ‘quadrotor_nmpc_acados_create_set_default_parameters’:
+[0.694s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:376:89: warning: unused parameter ‘capsule’ [-Wunused-parameter]
+[0.694s]   376 | void quadrotor_nmpc_acados_create_set_default_parameters(quadrotor_nmpc_solver_capsule* capsule)
+[0.694s]       |                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+[0.695s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c: In function ‘quadrotor_nmpc_acados_setup_nlp_in’:
+[0.695s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:395:9: warning: unused variable ‘tmp_int’ [-Wunused-variable]
+[0.695s]   395 |     int tmp_int = 0;
+[0.695s]       |         ^~~~~~~
+[0.696s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c: In function ‘quadrotor_nmpc_acados_create_set_opts’:
+[0.696s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:844:9: warning: unused variable ‘ext_cost_num_hess’ [-Wunused-variable]
+[0.696s]   844 |     int ext_cost_num_hess = 0;
+[0.696s]       |         ^~~~~~~~~~~~~~~~~
+[0.696s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c: In function ‘quadrotor_nmpc_acados_set_p_global_and_precompute_dependencies’:
+[0.697s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:1037:99: warning: unused parameter ‘capsule’ [-Wunused-parameter]
+[0.697s]  1037 | int quadrotor_nmpc_acados_set_p_global_and_precompute_dependencies(quadrotor_nmpc_solver_capsule* capsule, double* data, int data_len)
+[0.697s]       |                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+[0.697s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:1037:116: warning: unused parameter ‘data’ [-Wunused-parameter]
+[0.697s]  1037 | int quadrotor_nmpc_acados_set_p_global_and_precompute_dependencies(quadrotor_nmpc_solver_capsule* capsule, double* data, int data_len)
+[0.697s]       |                                                                                                            ~~~~~~~~^~~~
+[0.697s] /home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:1037:126: warning: unused parameter ‘data_len’ [-Wunused-parameter]
+[0.697s]  1037 | int quadrotor_nmpc_acados_set_p_global_and_precompute_dependencies(quadrotor_nmpc_solver_capsule* capsule, double* data, int data_len)
+[0.697s]       |                                                                                                                          ~~~~^~~~~~~~
+[9.698s] [ 86%] Linking CXX executable flight_tui_node
+[10.023s] [ 86%] Built target flight_tui_node
+[11.833s] [ 93%] Linking CXX executable xingying_transform_node
+[12.190s] [ 93%] Built target xingying_transform_node
+[17.834s] [100%] Linking CXX executable offboard_node
+[18.688s] [100%] Built target offboard_node
+[18.697s] Invoked command in '/home/d1c/ros2_ws/build/trajectory_generator' returned '0': AMENT_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/d1c/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/d1c/ros2_ws/build/trajectory_generator -- -j20 -l20
+[18.697s] Invoking command in '/home/d1c/ros2_ws/build/trajectory_generator': AMENT_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/d1c/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/d1c/ros2_ws/build/trajectory_generator
+[18.702s] -- Install configuration: ""
+[18.702s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/offboard_node
+[18.715s] -- Set non-toolchain portion of runtime path of "/home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/offboard_node" to ""
+[18.715s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/xingying_transform_node
+[18.721s] -- Set non-toolchain portion of runtime path of "/home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/xingying_transform_node" to ""
+[18.721s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/flight_tui_node
+[18.726s] -- Set non-toolchain portion of runtime path of "/home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/flight_tui_node" to ""
+[18.726s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/include
+[18.726s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator
+[18.726s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/control.h
+[18.726s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/model_predictive_control.h
+[18.726s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/trajectory_generator.h
+[18.726s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/planner.h
+[18.726s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch
+[18.726s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/planner.launch.py
+[18.726s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/__pycache__
+[18.727s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/__pycache__/planner.launch.cpython-312.pyc
+[18.727s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/__pycache__/xingying_bag.launch.cpython-313.pyc
+[18.727s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/__pycache__/planner.launch.cpython-313.pyc
+[18.727s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/xingying_bag.launch.py
+[18.727s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//config
+[18.728s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//config/config.yaml
+[18.728s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/package_run_dependencies/trajectory_generator
+[18.728s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/parent_prefix_path/trajectory_generator
+[18.728s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/ament_prefix_path.sh
+[18.728s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/ament_prefix_path.dsv
+[18.728s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/path.sh
+[18.729s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/path.dsv
+[18.729s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.bash
+[18.729s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.sh
+[18.729s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.zsh
+[18.729s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.dsv
+[18.730s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.dsv
+[18.730s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/packages/trajectory_generator
+[18.730s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/ament_cmake_export_include_directories-extras.cmake
+[18.730s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/ament_cmake_export_dependencies-extras.cmake
+[18.730s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/trajectory_generatorConfig.cmake
+[18.730s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/trajectory_generatorConfig-version.cmake
+[18.730s] -- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.xml
+[18.731s] Invoked command in '/home/d1c/ros2_ws/build/trajectory_generator' returned '0': AMENT_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/d1c/ros2_ws/install/px4_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/d1c/ros2_ws/build/trajectory_generator

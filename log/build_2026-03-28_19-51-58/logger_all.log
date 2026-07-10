@@ -1,0 +1,567 @@
+[0.072s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'trajectory_generator']
+[0.072s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=20, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['trajectory_generator'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x73875a44d8e0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x73875a416a80>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x73875a416a80>>)
+[0.104s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.104s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.104s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.104s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.104s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.104s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.104s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/d1c/ros2_ws'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.104s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['ignore', 'ignore_ament_install']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'ignore'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'ignore_ament_install'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['colcon_pkg']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'colcon_pkg'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['colcon_meta']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'colcon_meta'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['ros']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'ros'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['cmake', 'python']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'cmake'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'python'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extensions ['python_setup_py']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs) by extension 'python_setup_py'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extensions ['ignore', 'ignore_ament_install']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extension 'ignore'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extension 'ignore_ament_install'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extensions ['colcon_pkg']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extension 'colcon_pkg'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extensions ['colcon_meta']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extension 'colcon_meta'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extensions ['ros']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extension 'ros'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extensions ['cmake', 'python']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extension 'cmake'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extension 'python'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extensions ['python_setup_py']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_183930) by extension 'python_setup_py'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extensions ['ignore', 'ignore_ament_install']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extension 'ignore'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extension 'ignore_ament_install'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extensions ['colcon_pkg']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extension 'colcon_pkg'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extensions ['colcon_meta']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extension 'colcon_meta'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extensions ['ros']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extension 'ros'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extensions ['cmake', 'python']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extension 'cmake'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extension 'python'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extensions ['python_setup_py']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193553) by extension 'python_setup_py'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extensions ['ignore', 'ignore_ament_install']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extension 'ignore'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extension 'ignore_ament_install'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extensions ['colcon_pkg']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extension 'colcon_pkg'
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extensions ['colcon_meta']
+[0.122s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extension 'colcon_meta'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extensions ['ros']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extension 'ros'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extensions ['cmake', 'python']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extension 'cmake'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extension 'python'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extensions ['python_setup_py']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193714) by extension 'python_setup_py'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extensions ['ignore', 'ignore_ament_install']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extension 'ignore'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extension 'ignore_ament_install'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extensions ['colcon_pkg']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extension 'colcon_pkg'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extensions ['colcon_meta']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extension 'colcon_meta'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extensions ['ros']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extension 'ros'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extensions ['cmake', 'python']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extension 'cmake'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extension 'python'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extensions ['python_setup_py']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_193733) by extension 'python_setup_py'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extensions ['ignore', 'ignore_ament_install']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extension 'ignore'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extension 'ignore_ament_install'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extensions ['colcon_pkg']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extension 'colcon_pkg'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extensions ['colcon_meta']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extension 'colcon_meta'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extensions ['ros']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extension 'ros'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extensions ['cmake', 'python']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extension 'cmake'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extension 'python'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extensions ['python_setup_py']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194005) by extension 'python_setup_py'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extensions ['ignore', 'ignore_ament_install']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extension 'ignore'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extension 'ignore_ament_install'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extensions ['colcon_pkg']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extension 'colcon_pkg'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extensions ['colcon_meta']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extension 'colcon_meta'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extensions ['ros']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extension 'ros'
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extensions ['cmake', 'python']
+[0.123s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extension 'cmake'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extension 'python'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extensions ['python_setup_py']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194331) by extension 'python_setup_py'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extensions ['ignore', 'ignore_ament_install']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extension 'ignore'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extension 'ignore_ament_install'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extensions ['colcon_pkg']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extension 'colcon_pkg'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extensions ['colcon_meta']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extension 'colcon_meta'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extensions ['ros']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extension 'ros'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extensions ['cmake', 'python']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extension 'cmake'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extension 'python'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extensions ['python_setup_py']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194707) by extension 'python_setup_py'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extensions ['ignore', 'ignore_ament_install']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extension 'ignore'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extension 'ignore_ament_install'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extensions ['colcon_pkg']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extension 'colcon_pkg'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extensions ['colcon_meta']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extension 'colcon_meta'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extensions ['ros']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extension 'ros'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extensions ['cmake', 'python']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extension 'cmake'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extension 'python'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extensions ['python_setup_py']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_194808) by extension 'python_setup_py'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extensions ['ignore', 'ignore_ament_install']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extension 'ignore'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extension 'ignore_ament_install'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extensions ['colcon_pkg']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extension 'colcon_pkg'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extensions ['colcon_meta']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extension 'colcon_meta'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extensions ['ros']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extension 'ros'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extensions ['cmake', 'python']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extension 'cmake'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extension 'python'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extensions ['python_setup_py']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/mpc_test_20260328_195030) by extension 'python_setup_py'
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extensions ['ignore', 'ignore_ament_install']
+[0.124s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extension 'ignore'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extension 'ignore_ament_install'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extensions ['colcon_pkg']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extension 'colcon_pkg'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extensions ['colcon_meta']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extension 'colcon_meta'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extensions ['ros']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extension 'ros'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extensions ['cmake', 'python']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extension 'cmake'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extension 'python'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extensions ['python_setup_py']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_06) by extension 'python_setup_py'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extensions ['ignore', 'ignore_ament_install']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extension 'ignore'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extension 'ignore_ament_install'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extensions ['colcon_pkg']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extension 'colcon_pkg'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extensions ['colcon_meta']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extension 'colcon_meta'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extensions ['ros']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extension 'ros'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extensions ['cmake', 'python']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extension 'cmake'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extension 'python'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extensions ['python_setup_py']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_01_32) by extension 'python_setup_py'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extensions ['ignore', 'ignore_ament_install']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extension 'ignore'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extension 'ignore_ament_install'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extensions ['colcon_pkg']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extension 'colcon_pkg'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extensions ['colcon_meta']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extension 'colcon_meta'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extensions ['ros']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extension 'ros'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extensions ['cmake', 'python']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extension 'cmake'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extension 'python'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extensions ['python_setup_py']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_08_50) by extension 'python_setup_py'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extensions ['ignore', 'ignore_ament_install']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extension 'ignore'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extension 'ignore_ament_install'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extensions ['colcon_pkg']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extension 'colcon_pkg'
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extensions ['colcon_meta']
+[0.125s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extension 'colcon_meta'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extensions ['ros']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extension 'ros'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extensions ['cmake', 'python']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extension 'cmake'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extension 'python'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extensions ['python_setup_py']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-13_10_11) by extension 'python_setup_py'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extensions ['ignore', 'ignore_ament_install']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extension 'ignore'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extension 'ignore_ament_install'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extensions ['colcon_pkg']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extension 'colcon_pkg'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extensions ['colcon_meta']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extension 'colcon_meta'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extensions ['ros']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extension 'ros'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extensions ['cmake', 'python']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extension 'cmake'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extension 'python'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extensions ['python_setup_py']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_37_23) by extension 'python_setup_py'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extensions ['ignore', 'ignore_ament_install']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extension 'ignore'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extension 'ignore_ament_install'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extensions ['colcon_pkg']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extension 'colcon_pkg'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extensions ['colcon_meta']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extension 'colcon_meta'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extensions ['ros']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extension 'ros'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extensions ['cmake', 'python']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extension 'cmake'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extension 'python'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extensions ['python_setup_py']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_41_28) by extension 'python_setup_py'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extensions ['ignore', 'ignore_ament_install']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extension 'ignore'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extension 'ignore_ament_install'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extensions ['colcon_pkg']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extension 'colcon_pkg'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extensions ['colcon_meta']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extension 'colcon_meta'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extensions ['ros']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extension 'ros'
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extensions ['cmake', 'python']
+[0.126s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extension 'cmake'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extension 'python'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extensions ['python_setup_py']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_47_15) by extension 'python_setup_py'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extension 'ignore_ament_install'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extensions ['colcon_pkg']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extension 'colcon_pkg'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extensions ['colcon_meta']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extension 'colcon_meta'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extensions ['ros']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extension 'ros'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extensions ['cmake', 'python']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extension 'cmake'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extension 'python'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extensions ['python_setup_py']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_52_10) by extension 'python_setup_py'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extension 'ignore_ament_install'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extensions ['colcon_pkg']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extension 'colcon_pkg'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extensions ['colcon_meta']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extension 'colcon_meta'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extensions ['ros']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extension 'ros'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extensions ['cmake', 'python']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extension 'cmake'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extension 'python'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extensions ['python_setup_py']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_27-15_58_41) by extension 'python_setup_py'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extension 'ignore_ament_install'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extensions ['colcon_pkg']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extension 'colcon_pkg'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extensions ['colcon_meta']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extension 'colcon_meta'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extensions ['ros']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extension 'ros'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extensions ['cmake', 'python']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extension 'cmake'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extension 'python'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extensions ['python_setup_py']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_37_36) by extension 'python_setup_py'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extension 'ignore'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extension 'ignore_ament_install'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extensions ['colcon_pkg']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extension 'colcon_pkg'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extensions ['colcon_meta']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extension 'colcon_meta'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extensions ['ros']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extension 'ros'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extensions ['cmake', 'python']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extension 'cmake'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extension 'python'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extensions ['python_setup_py']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-18_39_44) by extension 'python_setup_py'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extensions ['ignore', 'ignore_ament_install']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extension 'ignore'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extension 'ignore_ament_install'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extensions ['colcon_pkg']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extension 'colcon_pkg'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extensions ['colcon_meta']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extension 'colcon_meta'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extensions ['ros']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extension 'ros'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extensions ['cmake', 'python']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extension 'cmake'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extension 'python'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extensions ['python_setup_py']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_36_01) by extension 'python_setup_py'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extensions ['ignore', 'ignore_ament_install']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extension 'ignore'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extension 'ignore_ament_install'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extensions ['colcon_pkg']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extension 'colcon_pkg'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extensions ['colcon_meta']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extension 'colcon_meta'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extensions ['ros']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extension 'ros'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extensions ['cmake', 'python']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extension 'cmake'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extension 'python'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extensions ['python_setup_py']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_37_34) by extension 'python_setup_py'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extensions ['ignore', 'ignore_ament_install']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extension 'ignore'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extension 'ignore_ament_install'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extensions ['colcon_pkg']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extension 'colcon_pkg'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extensions ['colcon_meta']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extension 'colcon_meta'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extensions ['ros']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extension 'ros'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extensions ['cmake', 'python']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extension 'cmake'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extension 'python'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extensions ['python_setup_py']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_40_06) by extension 'python_setup_py'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extensions ['ignore', 'ignore_ament_install']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extension 'ignore'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extension 'ignore_ament_install'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extensions ['colcon_pkg']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extension 'colcon_pkg'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extensions ['colcon_meta']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extension 'colcon_meta'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extensions ['ros']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extension 'ros'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extensions ['cmake', 'python']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extension 'cmake'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extension 'python'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extensions ['python_setup_py']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_43_34) by extension 'python_setup_py'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extensions ['ignore', 'ignore_ament_install']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extension 'ignore'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extension 'ignore_ament_install'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extensions ['colcon_pkg']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extension 'colcon_pkg'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extensions ['colcon_meta']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extension 'colcon_meta'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extensions ['ros']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extension 'ros'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extensions ['cmake', 'python']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extension 'cmake'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extension 'python'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extensions ['python_setup_py']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_47_59) by extension 'python_setup_py'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extensions ['ignore', 'ignore_ament_install']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extension 'ignore'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extension 'ignore_ament_install'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extensions ['colcon_pkg']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extension 'colcon_pkg'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extensions ['colcon_meta']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extension 'colcon_meta'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extensions ['ros']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extension 'ros'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extensions ['cmake', 'python']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extension 'cmake'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extension 'python'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extensions ['python_setup_py']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06) by extension 'python_setup_py'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extensions ['ignore', 'ignore_ament_install']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extension 'ignore'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extension 'ignore_ament_install'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extensions ['colcon_pkg']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extension 'colcon_pkg'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extensions ['colcon_meta']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extension 'colcon_meta'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extensions ['ros']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extension 'ros'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extensions ['cmake', 'python']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extension 'cmake'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extension 'python'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extensions ['python_setup_py']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_48_06/New Folder) by extension 'python_setup_py'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extensions ['ignore', 'ignore_ament_install']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extension 'ignore'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extension 'ignore_ament_install'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extensions ['colcon_pkg']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extension 'colcon_pkg'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extensions ['colcon_meta']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extension 'colcon_meta'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extensions ['ros']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extension 'ros'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extensions ['cmake', 'python']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extension 'cmake'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extension 'python'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extensions ['python_setup_py']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(logs/rosbag2_2026_03_28-19_50_32) by extension 'python_setup_py'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore_ament_install'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_pkg']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_pkg'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_meta']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_meta'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ros']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ros'
+[0.133s] DEBUG:colcon.colcon_core.package_identification:Package 'src/px4_msgs' with type 'ros.ament_cmake' and name 'px4_msgs'
+[0.133s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extensions ['ignore', 'ignore_ament_install']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extension 'ignore'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extension 'ignore_ament_install'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extensions ['colcon_pkg']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extension 'colcon_pkg'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extensions ['colcon_meta']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extension 'colcon_meta'
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extensions ['ros']
+[0.134s] Level 1:colcon.colcon_core.package_identification:_identify(src/trajectory_generator) by extension 'ros'
+[0.134s] DEBUG:colcon.colcon_core.package_identification:Package 'src/trajectory_generator' with type 'ros.ament_cmake' and name 'trajectory_generator'
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.134s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.147s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'px4_msgs' in 'src/px4_msgs'
+[0.148s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.148s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.149s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/d1c/ros2_ws/install
+[0.150s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 328 installed packages in /opt/ros/jazzy
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.195s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'cmake_args' from command line to 'None'
+[0.195s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'cmake_target' from command line to 'None'
+[0.195s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.195s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'cmake_clean_cache' from command line to 'False'
+[0.195s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'cmake_clean_first' from command line to 'False'
+[0.195s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'cmake_force_configure' from command line to 'False'
+[0.195s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'ament_cmake_args' from command line to 'None'
+[0.195s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'catkin_cmake_args' from command line to 'None'
+[0.195s] Level 5:colcon.colcon_core.verb:set package 'trajectory_generator' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.195s] DEBUG:colcon.colcon_core.verb:Building package 'trajectory_generator' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/d1c/ros2_ws/build/trajectory_generator', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/d1c/ros2_ws/install/trajectory_generator', 'merge_install': False, 'path': '/home/d1c/ros2_ws/src/trajectory_generator', 'symlink_install': False, 'test_result_base': None}
+[0.195s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.196s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.196s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/d1c/ros2_ws/src/trajectory_generator' with build type 'ament_cmake'
+[0.196s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/d1c/ros2_ws/src/trajectory_generator'
+[0.198s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.198s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.198s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.208s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/d1c/ros2_ws/build/trajectory_generator': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/build/trajectory_generator -- -j20 -l20
+[12.225s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/d1c/ros2_ws/build/trajectory_generator' returned '0': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/build/trajectory_generator -- -j20 -l20
+[12.231s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/d1c/ros2_ws/build/trajectory_generator': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/d1c/ros2_ws/build/trajectory_generator
+[12.250s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(trajectory_generator)
+[12.251s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/d1c/ros2_ws/build/trajectory_generator' returned '0': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/d1c/ros2_ws/build/trajectory_generator
+[12.252s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator' for CMake module files
+[12.252s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator' for CMake config files
+[12.252s] Level 1:colcon.colcon_core.shell:create_environment_hook('trajectory_generator', 'cmake_prefix_path')
+[12.252s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/hook/cmake_prefix_path.ps1'
+[12.253s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/hook/cmake_prefix_path.dsv'
+[12.253s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/hook/cmake_prefix_path.sh'
+[12.253s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/lib'
+[12.253s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/bin'
+[12.254s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/lib/pkgconfig/trajectory_generator.pc'
+[12.254s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/lib/python3.12/site-packages'
+[12.254s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/bin'
+[12.254s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.ps1'
+[12.254s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.dsv'
+[12.255s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.sh'
+[12.255s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.bash'
+[12.255s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.zsh'
+[12.256s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/d1c/ros2_ws/install/trajectory_generator/share/colcon-core/packages/trajectory_generator)
+[12.256s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(trajectory_generator)
+[12.256s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator' for CMake module files
+[12.256s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator' for CMake config files
+[12.256s] Level 1:colcon.colcon_core.shell:create_environment_hook('trajectory_generator', 'cmake_prefix_path')
+[12.256s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/hook/cmake_prefix_path.ps1'
+[12.257s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/hook/cmake_prefix_path.dsv'
+[12.257s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/hook/cmake_prefix_path.sh'
+[12.257s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/lib'
+[12.257s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/bin'
+[12.257s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/lib/pkgconfig/trajectory_generator.pc'
+[12.257s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/lib/python3.12/site-packages'
+[12.257s] Level 1:colcon.colcon_core.environment:checking '/home/d1c/ros2_ws/install/trajectory_generator/bin'
+[12.257s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.ps1'
+[12.258s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.dsv'
+[12.258s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.sh'
+[12.258s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.bash'
+[12.258s] INFO:colcon.colcon_core.shell:Creating package script '/home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.zsh'
+[12.258s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/d1c/ros2_ws/install/trajectory_generator/share/colcon-core/packages/trajectory_generator)
+[12.259s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[12.259s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[12.259s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[12.259s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[12.263s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[12.263s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[12.263s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[12.271s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[12.272s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/d1c/ros2_ws/install/local_setup.ps1'
+[12.272s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/d1c/ros2_ws/install/_local_setup_util_ps1.py'
+[12.273s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/d1c/ros2_ws/install/setup.ps1'
+[12.273s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/d1c/ros2_ws/install/local_setup.sh'
+[12.273s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/d1c/ros2_ws/install/_local_setup_util_sh.py'
+[12.274s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/d1c/ros2_ws/install/setup.sh'
+[12.274s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/d1c/ros2_ws/install/local_setup.bash'
+[12.274s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/d1c/ros2_ws/install/setup.bash'
+[12.275s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/d1c/ros2_ws/install/local_setup.zsh'
+[12.275s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/d1c/ros2_ws/install/setup.zsh'

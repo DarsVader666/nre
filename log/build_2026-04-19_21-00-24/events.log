@@ -1,0 +1,4 @@
+[0.000000] (-) TimerEvent: {}
+[0.000180] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.000230] (-) JobUnselected: {'identifier': 'trajectory_generator'}
+[0.000259] (-) EventReactorShutdown: {}

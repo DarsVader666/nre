@@ -1,0 +1,105 @@
+[0.000000] (-) TimerEvent: {}
+[0.000104] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.000153] (trajectory_generator) JobQueued: {'identifier': 'trajectory_generator', 'dependencies': OrderedDict({'px4_msgs': '/home/d1c/ros2_ws/install/px4_msgs'})}
+[0.000191] (trajectory_generator) JobStarted: {'identifier': 'trajectory_generator'}
+[0.012641] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'cmake'}
+[0.014052] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'build'}
+[0.014106] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': "build target 'flight_tui_node'"}
+[0.014131] (trajectory_generator) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/d1c/ros2_ws/build/trajectory_generator', '--target', 'flight_tui_node', '--', '-j20', '-l20'], 'cwd': '/home/d1c/ros2_ws/build/trajectory_generator', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/d1c', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CONDA_PROMPT_MODIFIER': '(base)', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'd1c', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'codex_vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'DEBUG': 'release', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/d1c/ros2_ws/install/px4_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/home/d1c/acados/lib', 'ACADOS_SOURCE_DIR': '/home/d1c/acados', 'HOME': '/home/d1c', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/d1c/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-b554ff20-1.11-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'OPENAI_API_KEY': 'sk-yaYMCcAB7XKqUsAI3zz6TxOG9jONKtAVJC0nw3WPUDKBohn8', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'MANAGERPID': '3043', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3439', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', '_CONDA_ROOT': '/home/d1c/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4280', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'd1c', 'ROUTER_API_KEY': 'sk-GGwgR8k3yt4PXJFumWMMbKsnjVELj77ULnddeQLxZ10DDlCl', 'JOURNAL_STREAM': '9:25566', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'RUST_LOG': 'warn', 'USERNAME': 'd1c', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/home/d1c/.local/bin:/home/d1c/.local/bin:/home/d1c/.codex/tmp/arg0/codex-arg0CDyW8S:/home/d1c/.local/bin:/home/d1c/miniconda3/bin:/home/d1c/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/d1c/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin:/home/d1c/.vscode/extensions/openai.chatgpt-26.616.51431-linux-x64/bin/linux-x86_64', 'SESSION_MANAGER': 'local/IBN-5100:@/tmp/.ICE-unix/3402,unix/IBN-5100:/tmp/.ICE-unix/3402', 'INVOCATION_ID': '68c3fe510fde4238a68482d27b688426', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/d1c/miniconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CODEX_THREAD_ID': '019ebe9b-0fd5-7132-8538-7fc1a3265805', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/d1c/ros2_ws/build/trajectory_generator', 'LC_ALL': 'C.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'VSCODE_CODE_CACHE_PATH': '/home/d1c/.config/Code/CachedData/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/d1c/miniconda3', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '4280'}), 'shell': False}
+[0.099007] (-) TimerEvent: {}
+[0.123078] (trajectory_generator) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/flight_tui_node.dir/src/flight_tui_node.cpp.o\n'}
+[0.199197] (-) TimerEvent: {}
+[0.299519] (-) TimerEvent: {}
+[0.399781] (-) TimerEvent: {}
+[0.500048] (-) TimerEvent: {}
+[0.600291] (-) TimerEvent: {}
+[0.700558] (-) TimerEvent: {}
+[0.800788] (-) TimerEvent: {}
+[0.901026] (-) TimerEvent: {}
+[1.001265] (-) TimerEvent: {}
+[1.101508] (-) TimerEvent: {}
+[1.201727] (-) TimerEvent: {}
+[1.301934] (-) TimerEvent: {}
+[1.402167] (-) TimerEvent: {}
+[1.502559] (-) TimerEvent: {}
+[1.602850] (-) TimerEvent: {}
+[1.703261] (-) TimerEvent: {}
+[1.803531] (-) TimerEvent: {}
+[1.903800] (-) TimerEvent: {}
+[2.004030] (-) TimerEvent: {}
+[2.104268] (-) TimerEvent: {}
+[2.204506] (-) TimerEvent: {}
+[2.304732] (-) TimerEvent: {}
+[2.405069] (-) TimerEvent: {}
+[2.505294] (-) TimerEvent: {}
+[2.605565] (-) TimerEvent: {}
+[2.705820] (-) TimerEvent: {}
+[2.806045] (-) TimerEvent: {}
+[2.906262] (-) TimerEvent: {}
+[3.006620] (-) TimerEvent: {}
+[3.106842] (-) TimerEvent: {}
+[3.207087] (-) TimerEvent: {}
+[3.307330] (-) TimerEvent: {}
+[3.407553] (-) TimerEvent: {}
+[3.507828] (-) TimerEvent: {}
+[3.608090] (-) TimerEvent: {}
+[3.708304] (-) TimerEvent: {}
+[3.808555] (-) TimerEvent: {}
+[3.908794] (-) TimerEvent: {}
+[4.009024] (-) TimerEvent: {}
+[4.109240] (-) TimerEvent: {}
+[4.209473] (-) TimerEvent: {}
+[4.309867] (-) TimerEvent: {}
+[4.410084] (-) TimerEvent: {}
+[4.510378] (-) TimerEvent: {}
+[4.610602] (-) TimerEvent: {}
+[4.710808] (-) TimerEvent: {}
+[4.811028] (-) TimerEvent: {}
+[4.911263] (-) TimerEvent: {}
+[5.011515] (-) TimerEvent: {}
+[5.111738] (-) TimerEvent: {}
+[5.212003] (-) TimerEvent: {}
+[5.312384] (-) TimerEvent: {}
+[5.412665] (-) TimerEvent: {}
+[5.512894] (-) TimerEvent: {}
+[5.613142] (-) TimerEvent: {}
+[5.713353] (-) TimerEvent: {}
+[5.813682] (-) TimerEvent: {}
+[5.913918] (-) TimerEvent: {}
+[6.014294] (-) TimerEvent: {}
+[6.114648] (-) TimerEvent: {}
+[6.214899] (-) TimerEvent: {}
+[6.315180] (-) TimerEvent: {}
+[6.415428] (-) TimerEvent: {}
+[6.515679] (-) TimerEvent: {}
+[6.615895] (-) TimerEvent: {}
+[6.716148] (-) TimerEvent: {}
+[6.816344] (-) TimerEvent: {}
+[6.916716] (-) TimerEvent: {}
+[7.017053] (-) TimerEvent: {}
+[7.117427] (-) TimerEvent: {}
+[7.217666] (-) TimerEvent: {}
+[7.317947] (-) TimerEvent: {}
+[7.418246] (-) TimerEvent: {}
+[7.518536] (-) TimerEvent: {}
+[7.618821] (-) TimerEvent: {}
+[7.719164] (-) TimerEvent: {}
+[7.819410] (-) TimerEvent: {}
+[7.919651] (-) TimerEvent: {}
+[8.019906] (-) TimerEvent: {}
+[8.120202] (-) TimerEvent: {}
+[8.220468] (-) TimerEvent: {}
+[8.320695] (-) TimerEvent: {}
+[8.420949] (-) TimerEvent: {}
+[8.521166] (-) TimerEvent: {}
+[8.621445] (-) TimerEvent: {}
+[8.720970] (trajectory_generator) StdoutLine: {'line': b'[100%] Linking CXX executable flight_tui_node\n'}
+[8.721489] (-) TimerEvent: {}
+[8.821610] (-) TimerEvent: {}
+[8.921884] (-) TimerEvent: {}
+[9.022094] (-) TimerEvent: {}
+[9.122399] (-) TimerEvent: {}
+[9.161617] (trajectory_generator) StdoutLine: {'line': b'[100%] Built target flight_tui_node\n'}
+[9.176695] (trajectory_generator) CommandEnded: {'returncode': 0}
+[9.201257] (trajectory_generator) JobEnded: {'identifier': 'trajectory_generator', 'rc': 0}
+[9.201841] (-) EventReactorShutdown: {}

@@ -1,0 +1,49 @@
+/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp: In constructor ‘control::control()’:
+/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:12:41: error: no matching function for call to ‘max(int, long int)’
+   12 |     xingying_average_samples_ = std::max(1, this->declare_parameter<int>("xingying_average_samples", 50));
+      |                                 ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/bits/stl_uninitialized.h:63,
+                 from /usr/include/c++/13/memory:69,
+                 from /opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:169,
+                 from /home/d1c/ros2_ws/src/trajectory_generator/include/trajectory_generator/control.h:4,
+                 from /home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:1:
+/usr/include/c++/13/bits/stl_algobase.h:257:5: note: candidate: ‘template<class _Tp> constexpr const _Tp& std::max(const _Tp&, const _Tp&)’
+  257 |     max(const _Tp& __a, const _Tp& __b)
+      |     ^~~
+/usr/include/c++/13/bits/stl_algobase.h:257:5: note:   template argument deduction/substitution failed:
+/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:12:41: note:   deduced conflicting types for parameter ‘const _Tp’ (‘int’ and ‘long int’)
+   12 |     xingying_average_samples_ = std::max(1, this->declare_parameter<int>("xingying_average_samples", 50));
+      |                                 ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_algobase.h:303:5: note: candidate: ‘template<class _Tp, class _Compare> constexpr const _Tp& std::max(const _Tp&, const _Tp&, _Compare)’
+  303 |     max(const _Tp& __a, const _Tp& __b, _Compare __comp)
+      |     ^~~
+/usr/include/c++/13/bits/stl_algobase.h:303:5: note:   template argument deduction/substitution failed:
+/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:12:41: note:   deduced conflicting types for parameter ‘const _Tp’ (‘int’ and ‘long int’)
+   12 |     xingying_average_samples_ = std::max(1, this->declare_parameter<int>("xingying_average_samples", 50));
+      |                                 ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /usr/include/c++/13/algorithm:61,
+                 from /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/list_parameters__struct.hpp:11,
+                 from /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/list_parameters.hpp:7,
+                 from /opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:21,
+                 from /opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171:
+/usr/include/c++/13/bits/stl_algo.h:5795:5: note: candidate: ‘template<class _Tp> constexpr _Tp std::max(initializer_list<_Tp>)’
+ 5795 |     max(initializer_list<_Tp> __l)
+      |     ^~~
+/usr/include/c++/13/bits/stl_algo.h:5795:5: note:   template argument deduction/substitution failed:
+/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:12:41: note:   mismatched types ‘std::initializer_list<_Tp>’ and ‘int’
+   12 |     xingying_average_samples_ = std::max(1, this->declare_parameter<int>("xingying_average_samples", 50));
+      |                                 ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/c++/13/bits/stl_algo.h:5805:5: note: candidate: ‘template<class _Tp, class _Compare> constexpr _Tp std::max(initializer_list<_Tp>, _Compare)’
+ 5805 |     max(initializer_list<_Tp> __l, _Compare __comp)
+      |     ^~~
+/usr/include/c++/13/bits/stl_algo.h:5805:5: note:   template argument deduction/substitution failed:
+/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:12:41: note:   mismatched types ‘std::initializer_list<_Tp>’ and ‘int’
+   12 |     xingying_average_samples_ = std::max(1, this->declare_parameter<int>("xingying_average_samples", 50));
+      |                                 ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp: In member function ‘bool control::getFuturePoint(double, Eigen::Vector3d&, Eigen::Vector3d&, Eigen::Vector3d&) const’:
+/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:642:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘Eigen::EigenBase<Eigen::Matrix<double, -1, 1> >::Index’ {aka ‘long int’} [-Wsign-compare]
+  642 |     for (size_t j = 0; j < planner_ptr_->time.size(); ++j)
+      |                        ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+gmake[2]: *** [CMakeFiles/offboard_node.dir/build.make:76: CMakeFiles/offboard_node.dir/src/control.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/offboard_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,32 @@
+{
+  "configurations": [
+    {
+      "name": "ROS",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "/opt/ros/jazzy/include/**",
+        "/usr/include/eigen3",
+        "/home/d1c/acados/include",
+        "/home/d1c/acados/include/acados", 
+        "/home/d1c/acados/include/blasfeo/include",
+        "/home/d1c/acados/include/hpipm/include",
+        "/usr/include/**",
+        "${workspaceFolder}/install/px4_msgs/include/**",
+        "${workspaceFolder}/install/trajectory_generator/include/**"
+      ],
+      "intelliSenseMode": "linux-gcc-x64",
+      "compilerPath": "/usr/bin/g++",
+      "cStandard": "gnu11",
+      "cppStandard": "c++17",
+      "browse": {
+        "path": [
+            "${workspaceFolder}",
+            "/home/d1c/acados/include",
+            "/opt/ros/jazzy/include"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      }
+    }
+  ],
+  "version": 4
+}

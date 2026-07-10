@@ -1,0 +1,10 @@
+/home/d1c/ros2_ws/src/build/trajectory_generator/CMakeFiles/uninstall.dir
+/home/d1c/ros2_ws/src/build/trajectory_generator/CMakeFiles/trajectory_generator_uninstall.dir
+/home/d1c/ros2_ws/src/build/trajectory_generator/CMakeFiles/offboard_node.dir
+/home/d1c/ros2_ws/src/build/trajectory_generator/CMakeFiles/test.dir
+/home/d1c/ros2_ws/src/build/trajectory_generator/CMakeFiles/edit_cache.dir
+/home/d1c/ros2_ws/src/build/trajectory_generator/CMakeFiles/rebuild_cache.dir
+/home/d1c/ros2_ws/src/build/trajectory_generator/CMakeFiles/list_install_components.dir
+/home/d1c/ros2_ws/src/build/trajectory_generator/CMakeFiles/install.dir
+/home/d1c/ros2_ws/src/build/trajectory_generator/CMakeFiles/install/local.dir
+/home/d1c/ros2_ws/src/build/trajectory_generator/CMakeFiles/install/strip.dir

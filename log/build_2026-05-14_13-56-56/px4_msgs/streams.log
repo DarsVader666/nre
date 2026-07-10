@@ -1,0 +1,155 @@
+[0.013s] Invoking command in '/home/d1c/ros2_ws/build/px4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/build/px4_msgs -- -j20 -l20
+[0.938s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.977s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.090s] -- Found builtin_interfaces: 2.0.3 (/opt/ros/jazzy/share/builtin_interfaces/cmake)
+[1.134s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.148s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.168s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.189s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.210s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[1.239s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[2.675s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[3.003s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.124s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.129s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[3.511s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[3.620s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[3.644s] -- Configuring done (2.7s)
+[4.184s] -- Generating done (0.4s)
+[4.222s] -- Build files have been written to: /home/d1c/ros2_ws/build/px4_msgs
+[4.288s] [  0%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[4.293s] [  0%] Built target px4_msgs__rosidl_generator_type_description
+[4.345s] [  0%] Built target ament_cmake_python_copy_px4_msgs
+[4.346s] [  0%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.363s] [  0%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.585s] running egg_info
+[4.600s] writing px4_msgs.egg-info/PKG-INFO
+[4.600s] writing dependency_links to px4_msgs.egg-info/dependency_links.txt
+[4.600s] writing top-level names to px4_msgs.egg-info/top_level.txt
+[4.644s] reading manifest file 'px4_msgs.egg-info/SOURCES.txt'
+[4.646s] writing manifest file 'px4_msgs.egg-info/SOURCES.txt'
+[4.678s] [  0%] Built target ament_cmake_python_build_px4_msgs_egg
+[13.647s] Traceback (most recent call last):
+[13.647s] Traceback (most recent call last):
+[13.647s] Traceback (most recent call last):
+[13.647s]   File "/opt/ros/jazzy/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp", line 38, in <module>
+[13.647s]   File "/opt/ros/jazzy/share/rosidl_generator_rs/cmake/../../../lib/rosidl_generator_rs/rosidl_generator_rs", line 43, in <module>
+[13.647s]   File "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c", line 42, in <module>
+[13.647s]     sys.exit(main())
+[13.648s]     sys.exit(main())
+[13.648s]     sys.exit(main())
+[13.648s]              ^^^^^^
+[13.648s]              ^^^^^^
+[13.648s]   File "/opt/ros/jazzy/share/rosidl_generator_rs/cmake/../../../lib/rosidl_generator_rs/rosidl_generator_rs", line 36, in main
+[13.648s]   File "/opt/ros/jazzy/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp", line 34, in main
+[13.648s]              ^^^^^^
+[13.648s]   File "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c", line 38, in main
+[13.648s]     return generate_rs(
+[13.648s]     generate_cpp(args.generator_arguments_file)
+[13.648s]            ^^^^^^^^^^^^
+[13.648s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_rs/__init__.py", line 95, in generate_rs
+[13.648s]     generate_c(args.generator_arguments_file, args.disable_description_codegen)
+[13.648s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_cpp/__init__.py", line 39, in generate_cpp
+[13.648s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_c/__init__.py", line 41, in generate_c
+[13.648s]     idl_file = parse_idl_file(locator)
+[13.648s]     return generate_files(
+[13.648s]            ^^^^^^^^^^^^^^^
+[13.648s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 102, in generate_files
+[13.648s]                ^^^^^^^^^^^^^^^^^^^^^^^
+[13.648s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 64, in parse_idl_file
+[13.648s]     return generate_files(
+[13.648s]            ^^^^^^^^^^^^^^^
+[13.648s]     idl_file = parse_idl_file(locator)
+[13.648s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 102, in generate_files
+[13.649s]     content = parse_idl_string(string, png_file=png_file)
+[13.649s]                ^^^^^^^^^^^^^^^^^^^^^^^
+[13.649s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 64, in parse_idl_file
+[13.649s]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.649s]     idl_file = parse_idl_file(locator)
+[13.649s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 72, in parse_idl_string
+[13.649s]     content = parse_idl_string(string, png_file=png_file)
+[13.649s]                ^^^^^^^^^^^^^^^^^^^^^^^
+[13.649s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 64, in parse_idl_file
+[13.649s]     tree = get_ast_from_idl_string(idl_string)
+[13.649s]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.649s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 72, in parse_idl_string
+[13.649s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.649s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 89, in get_ast_from_idl_string
+[13.649s]     content = parse_idl_string(string, png_file=png_file)
+[13.649s]     tree = get_ast_from_idl_string(idl_string)
+[13.649s]     return _parser.parse(idl_string)
+[13.649s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.649s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 89, in get_ast_from_idl_string
+[13.649s]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.649s]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.649s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 72, in parse_idl_string
+[13.649s]   File "/usr/lib/python3/dist-packages/lark/lark.py", line 658, in parse
+[13.649s]     return _parser.parse(idl_string)
+[13.650s]     tree = get_ast_from_idl_string(idl_string)
+[13.650s]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.650s]   File "/usr/lib/python3/dist-packages/lark/lark.py", line 658, in parse
+[13.650s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.650s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 89, in get_ast_from_idl_string
+[13.650s]     return _parser.parse(idl_string)
+[13.650s]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.650s]   File "/usr/lib/python3/dist-packages/lark/lark.py", line 658, in parse
+[13.650s]     return self.parser.parse(text, start=start, on_error=on_error)
+[13.650s]     return self.parser.parse(text, start=start, on_error=on_error)
+[13.650s]     return self.parser.parse(text, start=start, on_error=on_error)
+[13.650s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.650s]   File "/usr/lib/python3/dist-packages/lark/parser_frontends.py", line 104, in parse
+[13.650s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.650s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.650s]   File "/usr/lib/python3/dist-packages/lark/parser_frontends.py", line 104, in parse
+[13.650s]   File "/usr/lib/python3/dist-packages/lark/parser_frontends.py", line 104, in parse
+[13.650s]     return self.parser.parse(stream, chosen_start, **kw)
+[13.650s]     return self.parser.parse(stream, chosen_start, **kw)
+[13.650s]     return self.parser.parse(stream, chosen_start, **kw)
+[13.650s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.650s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.650s]   File "/usr/lib/python3/dist-packages/lark/parsers/earley.py", line 279, in parse
+[13.650s]   File "/usr/lib/python3/dist-packages/lark/parsers/earley.py", line 279, in parse
+[13.650s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.650s]   File "/usr/lib/python3/dist-packages/lark/parsers/earley.py", line 279, in parse
+[13.650s] gmake[2]: *** 正在删除文件“rosidl_generator_cpp/px4_msgs/msg/action_request.hpp”
+[13.650s]     to_scan = self._parse(lexer, columns, to_scan, start_symbol)
+[13.651s]     to_scan = self._parse(lexer, columns, to_scan, start_symbol)
+[13.651s]     to_scan = self._parse(lexer, columns, to_scan, start_symbol)
+[13.651s] gmake[2]: *** 正在删除文件“rosidl_generator_c/px4_msgs/msg/action_request.h”
+[13.651s]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.651s]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.651s]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[13.651s]   File "/usr/lib/python3/dist-packages/lark/parsers/xearley.py", line 150, in _parse
+[13.651s]   File "/usr/lib/python3/dist-packages/lark/parsers/xearley.py", line 150, in _parse
+[13.651s]   File "/usr/lib/python3/dist-packages/lark/parsers/xearley.py", line 150, in _parse
+[13.651s]     self.predict_and_complete(i, to_scan, columns, transitives)
+[13.651s]     self.predict_and_complete(i, to_scan, columns, transitives)
+[13.651s]     self.predict_and_complete(i, to_scan, columns, transitives)
+[13.651s]   File "/usr/lib/python3/dist-packages/lark/parsers/earley.py", line 167, in predict_and_complete
+[13.651s]   File "/usr/lib/python3/dist-packages/lark/parsers/earley.py", line 154, in predict_and_complete
+[13.651s]   File "/usr/lib/python3/dist-packages/lark/parsers/earley.py", line 137, in predict_and_complete
+[13.651s]     new_item = originator.advance()
+[13.651s]     new_items.append(new_item)
+[13.651s]     elif new_item not in column:
+[13.651s]                ^^^^^^^^^^^^^^^^^^^^
+[13.651s]   File "/usr/lib/python3/dist-packages/lark/parsers/earley_common.py", line 25, in advance
+[13.651s] KeyboardInterrupt
+[13.651s]          ^^^^^^^^^^^^^^^^^^^^^^
+[13.651s]   File "/usr/lib/python3/dist-packages/lark/utils.py", line 346, in __contains__
+[13.651s]     def advance(self):
+[13.651s] 
+[13.651s] KeyboardInterrupt
+[13.652s]     return item in self.d
+[13.652s]            ^^^^^^^^^^^^^^
+[13.652s]   File "/usr/lib/python3/dist-packages/lark/parsers/earley_common.py", line 28, in __eq__
+[13.652s]     def __eq__(self, other):
+[13.652s] 
+[13.652s] KeyboardInterrupt
+[13.671s] gmake[2]: *** [CMakeFiles/px4_msgs__cpp.dir/build.make:1552: rosidl_generator_cpp/px4_msgs/msg/action_request.hpp] 中断
+[13.671s] gmake[2]: *** [/home/d1c/ros2_ws/build/px4_msgs/px4_msgs__rs/CMakeFiles/px4_msgs__rs.dir/build.make:579: rosidl_generator_rs/px4_msgs/rust/src/lib.rs] 中断
+[13.672s] gmake[1]: *** [CMakeFiles/Makefile2:312: CMakeFiles/px4_msgs__cpp.dir/all] 中断
+[13.672s] gmake[1]: *** [CMakeFiles/Makefile2:666: px4_msgs__rs/CMakeFiles/px4_msgs__rs.dir/all] 中断
+[13.676s] gmake[2]: *** [CMakeFiles/px4_msgs__rosidl_generator_c.dir/build.make:338: rosidl_generator_c/px4_msgs/msg/action_request.h] 中断
+[13.676s] gmake[1]: *** [CMakeFiles/Makefile2:259: CMakeFiles/px4_msgs__rosidl_generator_c.dir/all] 中断
+[13.677s] gmake: *** [Makefile:146: all] 中断
+[13.680s] Invoked command in '/home/d1c/ros2_ws/build/px4_msgs' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/build/px4_msgs -- -j20 -l20

@@ -1,0 +1,45 @@
+[0.005s] Invoking command in '/home/d1c/ros2_ws/build/px4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/d1c/ros2_ws/src/px4_msgs -DCMAKE_INSTALL_PREFIX=/home/d1c/ros2_ws/install/px4_msgs
+[0.015s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.139s] -- Found builtin_interfaces: 2.0.3 (/opt/ros/jazzy/share/builtin_interfaces/cmake)
+[0.156s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.162s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.173s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.185s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.194s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[0.204s] -- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[0.343s] CMake Error at /opt/ros/jazzy/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:57 (message):
+[0.343s]   execute_process(/home/d1c/miniconda3/bin/python3 -m rosidl_adapter
+[0.343s]   --package-name px4_msgs --arguments-file
+[0.343s]   /home/d1c/ros2_ws/build/px4_msgs/rosidl_adapter__arguments__px4_msgs.json
+[0.343s]   --output-dir /home/d1c/ros2_ws/build/px4_msgs/rosidl_adapter/px4_msgs
+[0.343s]   --output-file
+[0.343s]   /home/d1c/ros2_ws/build/px4_msgs/rosidl_adapter/px4_msgs.idls) returned
+[0.343s]   error code 1:
+[0.343s] 
+[0.343s]   Traceback (most recent call last):
+[0.343s] 
+[0.343s]     File "<frozen runpy>", line 198, in _run_module_as_main
+[0.343s]     File "<frozen runpy>", line 88, in _run_code
+[0.343s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/__main__.py", line 19, in <module>
+[0.343s]       sys.exit(main())
+[0.343s]                ~~~~^^
+[0.343s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/main.py", line 53, in main
+[0.344s]       abs_idl_file = convert_to_idl(
+[0.344s]           pathlib.Path(basepath), args.package_name,
+[0.344s]           pathlib.Path(relative_path), output_dir)
+[0.344s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/__init__.py", line 18, in convert_to_idl
+[0.344s]       from rosidl_adapter.msg import convert_msg_to_idl
+[0.344s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/msg/__init__.py", line 16, in <module>
+[0.344s]       from rosidl_adapter.resource import expand_template
+[0.344s]     File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_adapter/resource/__init__.py", line 19, in <module>
+[0.344s]       import em
+[0.344s] 
+[0.344s]   ModuleNotFoundError: No module named 'em'
+[0.344s] 
+[0.344s] Call Stack (most recent call first):
+[0.344s]   /opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:132 (rosidl_adapt_interfaces)
+[0.344s]   CMakeLists.txt:28 (rosidl_generate_interfaces)
+[0.344s] 
+[0.344s] 
+[0.344s] -- Configuring incomplete, errors occurred!
+[0.348s] Invoked command in '/home/d1c/ros2_ws/build/px4_msgs' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/d1c/ros2_ws/src/px4_msgs -DCMAKE_INSTALL_PREFIX=/home/d1c/ros2_ws/install/px4_msgs

@@ -1,0 +1,11 @@
+[  7%] Building CXX object CMakeFiles/xingying_transform_node.dir/src/xingying_transform_node.cpp.o
+[ 92%] Built target offboard_node
+[100%] Linking CXX executable xingying_transform_node
+[100%] Built target xingying_transform_node
+-- Install configuration: ""
+-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include
+-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator
+-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch
+-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/__pycache__
+-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//config
+-- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.dsv

@@ -1,0 +1,33 @@
+[0.006s] Invoking command in '/home/d1c/ros2_ws/build/trajectory_generator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/d1c/ros2_ws/src/trajectory_generator -DCMAKE_INSTALL_PREFIX=/home/d1c/ros2_ws/install/trajectory_generator
+[0.015s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.136s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.154s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.159s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.166s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.174s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.210s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.210s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.250s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.289s] -- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.296s] -- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.305s] -- Found nav_msgs: 5.3.7 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.322s] -- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.344s] [31mCMake Error at CMakeLists.txt:18 (find_package):
+[0.344s]   By not providing "Findpx4_msgs.cmake" in CMAKE_MODULE_PATH this project has
+[0.344s]   asked CMake to find a package configuration file provided by "px4_msgs",
+[0.344s]   but CMake did not find one.
+[0.344s] 
+[0.344s]   Could not find a package configuration file provided by "px4_msgs" with any
+[0.344s]   of the following names:
+[0.344s] 
+[0.344s]     px4_msgsConfig.cmake
+[0.345s]     px4_msgs-config.cmake
+[0.345s] 
+[0.345s]   Add the installation prefix of "px4_msgs" to CMAKE_PREFIX_PATH or set
+[0.345s]   "px4_msgs_DIR" to a directory containing one of the above files.  If
+[0.345s]   "px4_msgs" provides a separate development package or SDK, be sure it has
+[0.345s]   been installed.
+[0.345s] 
+[0.345s] [0m
+[0.345s] -- Configuring incomplete, errors occurred!
+[0.350s] Invoked command in '/home/d1c/ros2_ws/build/trajectory_generator' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/d1c/ros2_ws/src/trajectory_generator -DCMAKE_INSTALL_PREFIX=/home/d1c/ros2_ws/install/trajectory_generator

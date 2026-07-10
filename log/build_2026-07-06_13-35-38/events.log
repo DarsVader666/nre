@@ -1,0 +1,315 @@
+[0.000000] (-) TimerEvent: {}
+[0.001262] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.001360] (trajectory_generator) JobQueued: {'identifier': 'trajectory_generator', 'dependencies': OrderedDict({'px4_msgs': '/home/d1c/ros2_ws/install/px4_msgs'})}
+[0.001412] (trajectory_generator) JobStarted: {'identifier': 'trajectory_generator'}
+[0.024163] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'cmake'}
+[0.026548] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'build'}
+[0.026899] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': "build target 'offboard_node'"}
+[0.026963] (trajectory_generator) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/d1c/ros2_ws/build/trajectory_generator', '--target', 'offboard_node', '--', '-j20', '-l20'], 'cwd': '/home/d1c/ros2_ws/build/trajectory_generator', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/d1c', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CONDA_PROMPT_MODIFIER': '(base)', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'd1c', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'codex_vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'DEBUG': 'release', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/d1c/ros2_ws/install/px4_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/home/d1c/acados/lib', 'ACADOS_SOURCE_DIR': '/home/d1c/acados', 'HOME': '/home/d1c', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '1', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-b554ff20-1.11-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'OPENAI_API_KEY': 'sk-yaYMCcAB7XKqUsAI3zz6TxOG9jONKtAVJC0nw3WPUDKBohn8', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'MANAGERPID': '3119', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3507', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', '_CONDA_ROOT': '/home/d1c/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '5926', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'd1c', 'ROUTER_API_KEY': 'sk-GGwgR8k3yt4PXJFumWMMbKsnjVELj77ULnddeQLxZ10DDlCl', 'JOURNAL_STREAM': '9:36170', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'RUST_LOG': 'warn', 'USERNAME': 'd1c', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/home/d1c/.local/bin:/home/d1c/.codex/tmp/arg0/codex-arg0sAnqF0:/home/d1c/.local/bin:/home/d1c/miniconda3/bin:/home/d1c/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/d1c/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin:/home/d1c/.vscode/extensions/openai.chatgpt-26.623.101652-linux-x64/bin/linux-x86_64', 'SESSION_MANAGER': 'local/IBN-5100:@/tmp/.ICE-unix/3475,unix/IBN-5100:/tmp/.ICE-unix/3475', 'INVOCATION_ID': '419425af1b274ee68aae1d542492f3c7', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/d1c/miniconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CODEX_THREAD_ID': '019ebe9b-0fd5-7132-8538-7fc1a3265805', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/d1c/ros2_ws/build/trajectory_generator', 'LC_ALL': 'C.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'VSCODE_CODE_CACHE_PATH': '/home/d1c/.config/Code/CachedData/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/d1c/miniconda3', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '5926'}), 'shell': False}
+[0.089542] (trajectory_generator) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099888] (-) TimerEvent: {}
+[0.200178] (-) TimerEvent: {}
+[0.300539] (-) TimerEvent: {}
+[0.390182] (trajectory_generator) StdoutLine: {'line': b'-- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.400755] (-) TimerEvent: {}
+[0.432847] (trajectory_generator) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.445217] (trajectory_generator) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.461400] (trajectory_generator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.480585] (trajectory_generator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.500833] (-) TimerEvent: {}
+[0.555147] (trajectory_generator) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.556319] (trajectory_generator) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.600940] (-) TimerEvent: {}
+[0.647358] (trajectory_generator) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.701045] (-) TimerEvent: {}
+[0.740887] (trajectory_generator) StdoutLine: {'line': b'-- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.752932] (trajectory_generator) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[0.766626] (trajectory_generator) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.7 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[0.791612] (trajectory_generator) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[0.801140] (-) TimerEvent: {}
+[0.814304] (trajectory_generator) StdoutLine: {'line': b'-- Found mavros_msgs: 2.14.0 (/opt/ros/jazzy/share/mavros_msgs/cmake)\n'}
+[0.901272] (-) TimerEvent: {}
+[0.966301] (trajectory_generator) StdoutLine: {'line': b'-- Found px4_msgs: 2.0.1 (/home/d1c/ros2_ws/install/px4_msgs/share/px4_msgs/cmake)\n'}
+[0.981865] (trajectory_generator) StdoutLine: {'line': b'-- Found tf2: 0.36.20 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[0.985412] (trajectory_generator) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.36.20 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)\n'}
+[0.989493] (trajectory_generator) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[0.990883] (trajectory_generator) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.001383] (-) TimerEvent: {}
+[1.101732] (-) TimerEvent: {}
+[1.202048] (-) TimerEvent: {}
+[1.229504] (trajectory_generator) StdoutLine: {'line': b'-- Configuring done (1.2s)\n'}
+[1.271722] (trajectory_generator) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.284131] (trajectory_generator) StdoutLine: {'line': b'-- Build files have been written to: /home/d1c/ros2_ws/build/trajectory_generator\n'}
+[1.302302] (-) TimerEvent: {}
+[1.402755] (-) TimerEvent: {}
+[1.405157] (trajectory_generator) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding CXX object CMakeFiles/offboard_node.dir/src/control.cpp.o\x1b[0m\n'}
+[1.406225] (trajectory_generator) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/offboard_node.dir/src/model_predictive_control.cpp.o\x1b[0m\n'}
+[1.407325] (trajectory_generator) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/offboard_node.dir/src/planner.cpp.o\x1b[0m\n'}
+[1.408501] (trajectory_generator) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding C object CMakeFiles/offboard_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o\x1b[0m\n'}
+[1.408726] (trajectory_generator) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o\x1b[0m\n'}
+[1.408931] (trajectory_generator) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/offboard_node.dir/src/trajectory_generator.cpp.o\x1b[0m\n'}
+[1.410068] (trajectory_generator) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding C object CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o\x1b[0m\n'}
+[1.410216] (trajectory_generator) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/offboard_node.dir/src/main.cpp.o\x1b[0m\n'}
+[1.411008] (trajectory_generator) StdoutLine: {'line': b'[ 81%] \x1b[32mBuilding C object CMakeFiles/offboard_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o\x1b[0m\n'}
+[1.412759] (trajectory_generator) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o\x1b[0m\n'}
+[1.436097] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c: In function \xe2\x80\x98quadrotor_nmpc_expl_ode_fun_f0\xe2\x80\x99:\n'}
+[1.437101] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:57:78: warning: unused parameter \xe2\x80\x98iw\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.437181] (trajectory_generator) StderrLine: {'line': b'   57 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[1.437246] (trajectory_generator) StderrLine: {'line': b'      |                                                                              ^\n'}
+[1.438139] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:57:95: warning: unused parameter \xe2\x80\x98w\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.438218] (trajectory_generator) StderrLine: {'line': b'   57 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[1.438273] (trajectory_generator) StderrLine: {'line': b'      |                                                                                               ^\n'}
+[1.438324] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:57:102: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.438372] (trajectory_generator) StderrLine: {'line': b'   57 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[1.438419] (trajectory_generator) StderrLine: {'line': b'      |                                                                                                  ~~~~^~~\n'}
+[1.438465] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c: In function \xe2\x80\x98quadrotor_nmpc_expl_ode_fun_init_mem\xe2\x80\x99:\n'}
+[1.438516] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:126:67: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.438561] (trajectory_generator) StderrLine: {'line': b'  126 | CASADI_SYMBOL_EXPORT int quadrotor_nmpc_expl_ode_fun_init_mem(int mem) {\n'}
+[1.438606] (trajectory_generator) StderrLine: {'line': b'      |                                                               ~~~~^~~\n'}
+[1.438649] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c: In function \xe2\x80\x98quadrotor_nmpc_expl_ode_fun_free_mem\xe2\x80\x99:\n'}
+[1.438698] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:130:68: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.438743] (trajectory_generator) StderrLine: {'line': b'  130 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_ode_fun_free_mem(int mem) {\n'}
+[1.438786] (trajectory_generator) StderrLine: {'line': b'      |                                                                ~~~~^~~\n'}
+[1.438829] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c: In function \xe2\x80\x98quadrotor_nmpc_expl_ode_fun_release\xe2\x80\x99:\n'}
+[1.438872] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:137:67: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.438920] (trajectory_generator) StderrLine: {'line': b'  137 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_ode_fun_release(int mem) {\n'}
+[1.438968] (trajectory_generator) StderrLine: {'line': b'      |                                                               ~~~~^~~\n'}
+[1.439012] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_adj_f0\xe2\x80\x99:\n'}
+[1.439055] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:62:78: warning: unused parameter \xe2\x80\x98iw\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.439100] (trajectory_generator) StderrLine: {'line': b'   62 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[1.439144] (trajectory_generator) StderrLine: {'line': b'      |                                                                              ^\n'}
+[1.439193] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:62:95: warning: unused parameter \xe2\x80\x98w\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.439240] (trajectory_generator) StderrLine: {'line': b'   62 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[1.439286] (trajectory_generator) StderrLine: {'line': b'      |                                                                                               ^\n'}
+[1.439331] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:62:102: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.439379] (trajectory_generator) StderrLine: {'line': b'   62 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[1.439424] (trajectory_generator) StderrLine: {'line': b'      |                                                                                                  ~~~~^~~\n'}
+[1.439471] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_adj_init_mem\xe2\x80\x99:\n'}
+[1.439515] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:205:67: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.439558] (trajectory_generator) StderrLine: {'line': b'  205 | CASADI_SYMBOL_EXPORT int quadrotor_nmpc_expl_vde_adj_init_mem(int mem) {\n'}
+[1.439601] (trajectory_generator) StderrLine: {'line': b'      |                                                               ~~~~^~~\n'}
+[1.439643] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_adj_free_mem\xe2\x80\x99:\n'}
+[1.439691] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:209:68: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.439739] (trajectory_generator) StderrLine: {'line': b'  209 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_vde_adj_free_mem(int mem) {\n'}
+[1.439782] (trajectory_generator) StderrLine: {'line': b'      |                                                                ~~~~^~~\n'}
+[1.439826] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_adj_release\xe2\x80\x99:\n'}
+[1.439871] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:216:67: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.439915] (trajectory_generator) StderrLine: {'line': b'  216 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_vde_adj_release(int mem) {\n'}
+[1.439956] (trajectory_generator) StderrLine: {'line': b'      |                                                               ~~~~^~~\n'}
+[1.442691] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_forw_f0\xe2\x80\x99:\n'}
+[1.442769] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:64:78: warning: unused parameter \xe2\x80\x98iw\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.442817] (trajectory_generator) StderrLine: {'line': b'   64 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[1.442869] (trajectory_generator) StderrLine: {'line': b'      |                                                                              ^\n'}
+[1.443009] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:64:95: warning: unused parameter \xe2\x80\x98w\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.443146] (trajectory_generator) StderrLine: {'line': b'   64 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[1.443217] (trajectory_generator) StderrLine: {'line': b'      |                                                                                               ^\n'}
+[1.443275] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:64:102: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.443331] (trajectory_generator) StderrLine: {'line': b'   64 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[1.443385] (trajectory_generator) StderrLine: {'line': b'      |                                                                                                  ~~~~^~~\n'}
+[1.443437] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_forw_init_mem\xe2\x80\x99:\n'}
+[1.443491] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:1074:68: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.443547] (trajectory_generator) StderrLine: {'line': b' 1074 | CASADI_SYMBOL_EXPORT int quadrotor_nmpc_expl_vde_forw_init_mem(int mem) {\n'}
+[1.443595] (trajectory_generator) StderrLine: {'line': b'      |                                                                ~~~~^~~\n'}
+[1.443648] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_forw_free_mem\xe2\x80\x99:\n'}
+[1.443724] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:1078:69: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.443775] (trajectory_generator) StderrLine: {'line': b' 1078 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_vde_forw_free_mem(int mem) {\n'}
+[1.443821] (trajectory_generator) StderrLine: {'line': b'      |                                                                 ~~~~^~~\n'}
+[1.443867] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_forw_release\xe2\x80\x99:\n'}
+[1.443916] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:1085:68: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.443963] (trajectory_generator) StderrLine: {'line': b' 1085 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_vde_forw_release(int mem) {\n'}
+[1.444011] (trajectory_generator) StderrLine: {'line': b'      |                                                                ~~~~^~~\n'}
+[1.461099] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:279:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[1.461386] (trajectory_generator) StderrLine: {'line': b'  279 | };\n'}
+[1.461463] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[1.461522] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:284:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[1.461583] (trajectory_generator) StderrLine: {'line': b'  284 | };\n'}
+[1.461636] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[1.461693] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:289:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[1.461744] (trajectory_generator) StderrLine: {'line': b'  289 | };\n'}
+[1.461797] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[1.461854] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:294:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[1.461978] (trajectory_generator) StderrLine: {'line': b'  294 | };\n'}
+[1.462111] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[1.462176] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:299:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[1.462236] (trajectory_generator) StderrLine: {'line': b'  299 | };\n'}
+[1.462291] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[1.462340] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:304:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[1.462396] (trajectory_generator) StderrLine: {'line': b'  304 | };\n'}
+[1.462456] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[1.462506] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:309:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[1.462557] (trajectory_generator) StderrLine: {'line': b'  309 | };\n'}
+[1.462602] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[1.462647] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c: In function \xe2\x80\x98quadrotor_nmpc_acados_create_set_default_parameters\xe2\x80\x99:\n'}
+[1.462705] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:376:89: warning: unused parameter \xe2\x80\x98capsule\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.462756] (trajectory_generator) StderrLine: {'line': b'  376 | void quadrotor_nmpc_acados_create_set_default_parameters(quadrotor_nmpc_solver_capsule* capsule)\n'}
+[1.462806] (trajectory_generator) StderrLine: {'line': b'      |                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~\n'}
+[1.463765] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c: In function \xe2\x80\x98quadrotor_nmpc_acados_setup_nlp_in\xe2\x80\x99:\n'}
+[1.463977] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:395:9: warning: unused variable \xe2\x80\x98tmp_int\xe2\x80\x99 [-Wunused-variable]\n'}
+[1.464125] (trajectory_generator) StderrLine: {'line': b'  395 |     int tmp_int = 0;\n'}
+[1.464261] (trajectory_generator) StderrLine: {'line': b'      |         ^~~~~~~\n'}
+[1.464353] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c: In function \xe2\x80\x98quadrotor_nmpc_acados_create_set_opts\xe2\x80\x99:\n'}
+[1.464439] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:844:9: warning: unused variable \xe2\x80\x98ext_cost_num_hess\xe2\x80\x99 [-Wunused-variable]\n'}
+[1.464528] (trajectory_generator) StderrLine: {'line': b'  844 |     int ext_cost_num_hess = 0;\n'}
+[1.464616] (trajectory_generator) StderrLine: {'line': b'      |         ^~~~~~~~~~~~~~~~~\n'}
+[1.464877] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c: In function \xe2\x80\x98quadrotor_nmpc_acados_set_p_global_and_precompute_dependencies\xe2\x80\x99:\n'}
+[1.465084] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:1037:99: warning: unused parameter \xe2\x80\x98capsule\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.465177] (trajectory_generator) StderrLine: {'line': b' 1037 | int quadrotor_nmpc_acados_set_p_global_and_precompute_dependencies(quadrotor_nmpc_solver_capsule* capsule, double* data, int data_len)\n'}
+[1.465259] (trajectory_generator) StderrLine: {'line': b'      |                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~\n'}
+[1.465372] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:1037:116: warning: unused parameter \xe2\x80\x98data\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.465456] (trajectory_generator) StderrLine: {'line': b' 1037 | int quadrotor_nmpc_acados_set_p_global_and_precompute_dependencies(quadrotor_nmpc_solver_capsule* capsule, double* data, int data_len)\n'}
+[1.465560] (trajectory_generator) StderrLine: {'line': b'      |                                                                                                            ~~~~~~~~^~~~\n'}
+[1.465643] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:1037:126: warning: unused parameter \xe2\x80\x98data_len\xe2\x80\x99 [-Wunused-parameter]\n'}
+[1.465738] (trajectory_generator) StderrLine: {'line': b' 1037 | int quadrotor_nmpc_acados_set_p_global_and_precompute_dependencies(quadrotor_nmpc_solver_capsule* capsule, double* data, int data_len)\n'}
+[1.465823] (trajectory_generator) StderrLine: {'line': b'      |                                                                                                                          ~~~~^~~~~~~~\n'}
+[1.503858] (-) TimerEvent: {}
+[1.604197] (-) TimerEvent: {}
+[1.704582] (-) TimerEvent: {}
+[1.804908] (-) TimerEvent: {}
+[1.905217] (-) TimerEvent: {}
+[2.005525] (-) TimerEvent: {}
+[2.105918] (-) TimerEvent: {}
+[2.206202] (-) TimerEvent: {}
+[2.306469] (-) TimerEvent: {}
+[2.406834] (-) TimerEvent: {}
+[2.507233] (-) TimerEvent: {}
+[2.607526] (-) TimerEvent: {}
+[2.707895] (-) TimerEvent: {}
+[2.808254] (-) TimerEvent: {}
+[2.908611] (-) TimerEvent: {}
+[3.008969] (-) TimerEvent: {}
+[3.109326] (-) TimerEvent: {}
+[3.209678] (-) TimerEvent: {}
+[3.310038] (-) TimerEvent: {}
+[3.410512] (-) TimerEvent: {}
+[3.510873] (-) TimerEvent: {}
+[3.611217] (-) TimerEvent: {}
+[3.711569] (-) TimerEvent: {}
+[3.811937] (-) TimerEvent: {}
+[3.912282] (-) TimerEvent: {}
+[4.012614] (-) TimerEvent: {}
+[4.113113] (-) TimerEvent: {}
+[4.213613] (-) TimerEvent: {}
+[4.314006] (-) TimerEvent: {}
+[4.414369] (-) TimerEvent: {}
+[4.514737] (-) TimerEvent: {}
+[4.615070] (-) TimerEvent: {}
+[4.715501] (-) TimerEvent: {}
+[4.815991] (-) TimerEvent: {}
+[4.916402] (-) TimerEvent: {}
+[5.016845] (-) TimerEvent: {}
+[5.117201] (-) TimerEvent: {}
+[5.217610] (-) TimerEvent: {}
+[5.318089] (-) TimerEvent: {}
+[5.418468] (-) TimerEvent: {}
+[5.518797] (-) TimerEvent: {}
+[5.619133] (-) TimerEvent: {}
+[5.719596] (-) TimerEvent: {}
+[5.820135] (-) TimerEvent: {}
+[5.920531] (-) TimerEvent: {}
+[6.020930] (-) TimerEvent: {}
+[6.121363] (-) TimerEvent: {}
+[6.221816] (-) TimerEvent: {}
+[6.322283] (-) TimerEvent: {}
+[6.422730] (-) TimerEvent: {}
+[6.523066] (-) TimerEvent: {}
+[6.623598] (-) TimerEvent: {}
+[6.723943] (-) TimerEvent: {}
+[6.824336] (-) TimerEvent: {}
+[6.924669] (-) TimerEvent: {}
+[7.025007] (-) TimerEvent: {}
+[7.125347] (-) TimerEvent: {}
+[7.225773] (-) TimerEvent: {}
+[7.326204] (-) TimerEvent: {}
+[7.426628] (-) TimerEvent: {}
+[7.527041] (-) TimerEvent: {}
+[7.627395] (-) TimerEvent: {}
+[7.727908] (-) TimerEvent: {}
+[7.828386] (-) TimerEvent: {}
+[7.928842] (-) TimerEvent: {}
+[8.029272] (-) TimerEvent: {}
+[8.129649] (-) TimerEvent: {}
+[8.230132] (-) TimerEvent: {}
+[8.330612] (-) TimerEvent: {}
+[8.431126] (-) TimerEvent: {}
+[8.531446] (-) TimerEvent: {}
+[8.631772] (-) TimerEvent: {}
+[8.732136] (-) TimerEvent: {}
+[8.832589] (-) TimerEvent: {}
+[8.932974] (-) TimerEvent: {}
+[9.033341] (-) TimerEvent: {}
+[9.133674] (-) TimerEvent: {}
+[9.234092] (-) TimerEvent: {}
+[9.334371] (-) TimerEvent: {}
+[9.434710] (-) TimerEvent: {}
+[9.534989] (-) TimerEvent: {}
+[9.635387] (-) TimerEvent: {}
+[9.735812] (-) TimerEvent: {}
+[9.836152] (-) TimerEvent: {}
+[9.936429] (-) TimerEvent: {}
+[10.036678] (-) TimerEvent: {}
+[10.137072] (-) TimerEvent: {}
+[10.237315] (-) TimerEvent: {}
+[10.337558] (-) TimerEvent: {}
+[10.437912] (-) TimerEvent: {}
+[10.538165] (-) TimerEvent: {}
+[10.638399] (-) TimerEvent: {}
+[10.738627] (-) TimerEvent: {}
+[10.838872] (-) TimerEvent: {}
+[10.939124] (-) TimerEvent: {}
+[11.039380] (-) TimerEvent: {}
+[11.139606] (-) TimerEvent: {}
+[11.239856] (-) TimerEvent: {}
+[11.340127] (-) TimerEvent: {}
+[11.440354] (-) TimerEvent: {}
+[11.540604] (-) TimerEvent: {}
+[11.640878] (-) TimerEvent: {}
+[11.741110] (-) TimerEvent: {}
+[11.841362] (-) TimerEvent: {}
+[11.941694] (-) TimerEvent: {}
+[12.041922] (-) TimerEvent: {}
+[12.142143] (-) TimerEvent: {}
+[12.242479] (-) TimerEvent: {}
+[12.342750] (-) TimerEvent: {}
+[12.442999] (-) TimerEvent: {}
+[12.543230] (-) TimerEvent: {}
+[12.643471] (-) TimerEvent: {}
+[12.743745] (-) TimerEvent: {}
+[12.844125] (-) TimerEvent: {}
+[12.944382] (-) TimerEvent: {}
+[13.044628] (-) TimerEvent: {}
+[13.144892] (-) TimerEvent: {}
+[13.245331] (-) TimerEvent: {}
+[13.345562] (-) TimerEvent: {}
+[13.445897] (-) TimerEvent: {}
+[13.546137] (-) TimerEvent: {}
+[13.646356] (-) TimerEvent: {}
+[13.746816] (-) TimerEvent: {}
+[13.847189] (-) TimerEvent: {}
+[13.947449] (-) TimerEvent: {}
+[14.047819] (-) TimerEvent: {}
+[14.148098] (-) TimerEvent: {}
+[14.248368] (-) TimerEvent: {}
+[14.348865] (-) TimerEvent: {}
+[14.449140] (-) TimerEvent: {}
+[14.549403] (-) TimerEvent: {}
+[14.649664] (-) TimerEvent: {}
+[14.750001] (-) TimerEvent: {}
+[14.850280] (-) TimerEvent: {}
+[14.950607] (-) TimerEvent: {}
+[15.050922] (-) TimerEvent: {}
+[15.118861] (trajectory_generator) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable offboard_node\x1b[0m\n'}
+[15.151132] (-) TimerEvent: {}
+[15.251629] (-) TimerEvent: {}
+[15.351929] (-) TimerEvent: {}
+[15.452210] (-) TimerEvent: {}
+[15.552486] (-) TimerEvent: {}
+[15.652763] (-) TimerEvent: {}
+[15.753093] (-) TimerEvent: {}
+[15.853410] (-) TimerEvent: {}
+[15.953851] (-) TimerEvent: {}
+[16.054146] (-) TimerEvent: {}
+[16.154438] (-) TimerEvent: {}
+[16.208068] (trajectory_generator) StdoutLine: {'line': b'[100%] Built target offboard_node\n'}
+[16.223306] (trajectory_generator) CommandEnded: {'returncode': 0}
+[16.239278] (trajectory_generator) JobEnded: {'identifier': 'trajectory_generator', 'rc': 0}
+[16.240201] (-) EventReactorShutdown: {}

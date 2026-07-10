@@ -1,0 +1,15 @@
+[  9%] [32mBuilding CXX object CMakeFiles/offboard_node.dir/src/control.cpp.o[0m
+[01m[K/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:[m[K In member function ‘[01m[Kbool control::[01;32m[KgetFuturePoint[m[K(double, Eigen::Vector3d&, Eigen::Vector3d&, Eigen::Vector3d&) const[m[K’:
+[01m[K/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:319:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[KEigen::EigenBase<Eigen::Matrix<double, -1, 1> >::Index[m[K’ {aka ‘[01m[Klong int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  319 |     for (size_t j = 0; [01;35m[Kj < planner_ptr_->time.size()[m[K; ++j)
+      |                        [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:[m[K In member function ‘[01m[Kvoid control::[01;32m[Kpx4_follow_nmpc[m[K()[m[K’:
+[01m[K/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:447:41:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kgeometry_msgs::msg::PoseStamped real_pose[m[K’
+  447 |         geometry_msgs::msg::PoseStamped [01;31m[Kreal_pose[m[K;
+      |                                         [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:441:41:[m[K [01;36m[Knote: [m[K‘[01m[Kgeometry_msgs::msg::PoseStamped real_pose[m[K’ previously declared here
+  441 |         geometry_msgs::msg::PoseStamped [01;36m[Kreal_pose[m[K;
+      |                                         [01;36m[K^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/offboard_node.dir/build.make:76：CMakeFiles/offboard_node.dir/src/control.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/offboard_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

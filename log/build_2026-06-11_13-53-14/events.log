@@ -1,0 +1,358 @@
+[0.000000] (-) TimerEvent: {}
+[0.000271] (px4_msgs) JobQueued: {'identifier': 'px4_msgs', 'dependencies': OrderedDict()}
+[0.000389] (trajectory_generator) JobQueued: {'identifier': 'trajectory_generator', 'dependencies': OrderedDict({'px4_msgs': '/home/d1c/ros2_ws/install/px4_msgs'})}
+[0.000435] (px4_msgs) JobStarted: {'identifier': 'px4_msgs'}
+[0.008720] (px4_msgs) JobProgress: {'identifier': 'px4_msgs', 'progress': 'cmake'}
+[0.010807] (px4_msgs) JobProgress: {'identifier': 'px4_msgs', 'progress': 'build'}
+[0.010978] (px4_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/d1c/ros2_ws/build/px4_msgs', '--', '-j20', '-l20'], 'cwd': '/home/d1c/ros2_ws/build/px4_msgs', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator 终端终结者/3521-1-IBN-5100_TIME865956', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'd1c', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/d1c/ros2_ws/install/px4_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/home/d1c/acados/lib', 'ACADOS_SOURCE_DIR': '/home/d1c/acados', 'HOME': '/home/d1c', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/d1c', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'OPENAI_API_KEY': 'sk-yaYMCcAB7XKqUsAI3zz6TxOG9jONKtAVJC0nw3WPUDKBohn8', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'MANAGERPID': '3122', 'SYSTEMD_EXEC_PID': '3521', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', '_CONDA_ROOT': '/home/d1c/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '5859', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/home/d1c/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'd1c', 'ROUTER_API_KEY': 'sk-GGwgR8k3yt4PXJFumWMMbKsnjVELj77ULnddeQLxZ10DDlCl', 'JOURNAL_STREAM': '9:26233', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'd1c', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'WINDOWPATH': '2', 'PATH': '/home/d1c/miniconda3/bin:/home/d1c/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/d1c/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin', 'SESSION_MANAGER': 'local/IBN-5100:@/tmp/.ICE-unix/3477,unix/IBN-5100:/tmp/.ICE-unix/3477', 'INVOCATION_ID': '8a65c609f38a4ddf85acde189b4546bb', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/d1c/ros2_ws/install/trajectory_generator:/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/d1c/miniconda3/bin/python', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:fccc43d3-d39f-481a-94d9-1be2400612bd', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/d1c/ros2_ws/build/px4_msgs', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/d1c/miniconda3', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/d1c/ros2_ws/install/trajectory_generator:/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099279] (-) TimerEvent: {}
+[0.199792] (-) TimerEvent: {}
+[0.300258] (-) TimerEvent: {}
+[0.400775] (-) TimerEvent: {}
+[0.501258] (-) TimerEvent: {}
+[0.601734] (-) TimerEvent: {}
+[0.702185] (-) TimerEvent: {}
+[0.802676] (-) TimerEvent: {}
+[0.868049] (px4_msgs) StdoutLine: {'line': b'[  0%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[0.870930] (px4_msgs) StdoutLine: {'line': b'[  0%] Built target px4_msgs__rosidl_generator_type_description\n'}
+[0.902783] (-) TimerEvent: {}
+[0.927080] (px4_msgs) StdoutLine: {'line': b'[  0%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[0.941596] (px4_msgs) StdoutLine: {'line': b'[  0%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[0.968791] (px4_msgs) StdoutLine: {'line': b'[  0%] Built target ament_cmake_python_copy_px4_msgs\n'}
+[1.002965] (-) TimerEvent: {}
+[1.103430] (-) TimerEvent: {}
+[1.184494] (px4_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[1.200090] (px4_msgs) StdoutLine: {'line': b'writing px4_msgs.egg-info/PKG-INFO\n'}
+[1.200496] (px4_msgs) StdoutLine: {'line': b'writing dependency_links to px4_msgs.egg-info/dependency_links.txt\n'}
+[1.200656] (px4_msgs) StdoutLine: {'line': b'writing top-level names to px4_msgs.egg-info/top_level.txt\n'}
+[1.203510] (-) TimerEvent: {}
+[1.246579] (px4_msgs) StdoutLine: {'line': b"reading manifest file 'px4_msgs.egg-info/SOURCES.txt'\n"}
+[1.249518] (px4_msgs) StdoutLine: {'line': b"writing manifest file 'px4_msgs.egg-info/SOURCES.txt'\n"}
+[1.281079] (px4_msgs) StdoutLine: {'line': b'[  0%] Built target ament_cmake_python_build_px4_msgs_egg\n'}
+[1.303701] (-) TimerEvent: {}
+[1.404122] (-) TimerEvent: {}
+[1.504562] (-) TimerEvent: {}
+[1.604890] (-) TimerEvent: {}
+[1.705264] (-) TimerEvent: {}
+[1.805593] (-) TimerEvent: {}
+[1.906058] (-) TimerEvent: {}
+[2.006501] (-) TimerEvent: {}
+[2.107002] (-) TimerEvent: {}
+[2.207494] (-) TimerEvent: {}
+[2.307923] (-) TimerEvent: {}
+[2.408311] (-) TimerEvent: {}
+[2.508647] (-) TimerEvent: {}
+[2.609092] (-) TimerEvent: {}
+[2.709483] (-) TimerEvent: {}
+[2.809938] (-) TimerEvent: {}
+[2.910338] (-) TimerEvent: {}
+[3.010700] (-) TimerEvent: {}
+[3.111202] (-) TimerEvent: {}
+[3.211556] (-) TimerEvent: {}
+[3.312028] (-) TimerEvent: {}
+[3.412418] (-) TimerEvent: {}
+[3.512758] (-) TimerEvent: {}
+[3.613210] (-) TimerEvent: {}
+[3.713660] (-) TimerEvent: {}
+[3.814139] (-) TimerEvent: {}
+[3.914609] (-) TimerEvent: {}
+[4.015064] (-) TimerEvent: {}
+[4.115558] (-) TimerEvent: {}
+[4.215974] (-) TimerEvent: {}
+[4.316280] (-) TimerEvent: {}
+[4.416634] (-) TimerEvent: {}
+[4.517055] (-) TimerEvent: {}
+[4.617468] (-) TimerEvent: {}
+[4.717823] (-) TimerEvent: {}
+[4.818322] (-) TimerEvent: {}
+[4.918742] (-) TimerEvent: {}
+[5.019182] (-) TimerEvent: {}
+[5.119506] (-) TimerEvent: {}
+[5.219948] (-) TimerEvent: {}
+[5.320345] (-) TimerEvent: {}
+[5.420803] (-) TimerEvent: {}
+[5.521223] (-) TimerEvent: {}
+[5.621710] (-) TimerEvent: {}
+[5.722160] (-) TimerEvent: {}
+[5.822451] (-) TimerEvent: {}
+[5.922862] (-) TimerEvent: {}
+[6.023294] (-) TimerEvent: {}
+[6.123641] (-) TimerEvent: {}
+[6.224150] (-) TimerEvent: {}
+[6.324611] (-) TimerEvent: {}
+[6.425118] (-) TimerEvent: {}
+[6.525584] (-) TimerEvent: {}
+[6.626032] (-) TimerEvent: {}
+[6.726389] (-) TimerEvent: {}
+[6.826693] (-) TimerEvent: {}
+[6.927129] (-) TimerEvent: {}
+[7.027481] (-) TimerEvent: {}
+[7.127925] (-) TimerEvent: {}
+[7.228303] (-) TimerEvent: {}
+[7.328755] (-) TimerEvent: {}
+[7.429203] (-) TimerEvent: {}
+[7.529541] (-) TimerEvent: {}
+[7.629959] (-) TimerEvent: {}
+[7.730396] (-) TimerEvent: {}
+[7.830871] (-) TimerEvent: {}
+[7.931325] (-) TimerEvent: {}
+[8.031627] (-) TimerEvent: {}
+[8.132063] (-) TimerEvent: {}
+[8.232524] (-) TimerEvent: {}
+[8.333029] (-) TimerEvent: {}
+[8.433466] (-) TimerEvent: {}
+[8.533913] (-) TimerEvent: {}
+[8.634392] (-) TimerEvent: {}
+[8.734818] (-) TimerEvent: {}
+[8.835248] (-) TimerEvent: {}
+[8.935680] (-) TimerEvent: {}
+[9.036070] (-) TimerEvent: {}
+[9.136424] (-) TimerEvent: {}
+[9.236869] (-) TimerEvent: {}
+[9.337263] (-) TimerEvent: {}
+[9.437681] (-) TimerEvent: {}
+[9.538081] (-) TimerEvent: {}
+[9.638533] (-) TimerEvent: {}
+[9.738946] (-) TimerEvent: {}
+[9.839289] (-) TimerEvent: {}
+[9.939750] (-) TimerEvent: {}
+[10.040243] (-) TimerEvent: {}
+[10.140756] (-) TimerEvent: {}
+[10.241198] (-) TimerEvent: {}
+[10.341574] (-) TimerEvent: {}
+[10.441972] (-) TimerEvent: {}
+[10.542310] (-) TimerEvent: {}
+[10.642647] (-) TimerEvent: {}
+[10.743054] (-) TimerEvent: {}
+[10.843487] (-) TimerEvent: {}
+[10.943907] (-) TimerEvent: {}
+[11.044329] (-) TimerEvent: {}
+[11.144761] (-) TimerEvent: {}
+[11.245199] (-) TimerEvent: {}
+[11.345531] (-) TimerEvent: {}
+[11.445907] (-) TimerEvent: {}
+[11.546233] (-) TimerEvent: {}
+[11.646649] (-) TimerEvent: {}
+[11.747077] (-) TimerEvent: {}
+[11.847463] (-) TimerEvent: {}
+[11.947871] (-) TimerEvent: {}
+[12.048303] (-) TimerEvent: {}
+[12.148745] (-) TimerEvent: {}
+[12.249180] (-) TimerEvent: {}
+[12.349510] (-) TimerEvent: {}
+[12.449950] (-) TimerEvent: {}
+[12.550379] (-) TimerEvent: {}
+[12.650833] (-) TimerEvent: {}
+[12.751338] (-) TimerEvent: {}
+[12.851779] (-) TimerEvent: {}
+[12.952216] (-) TimerEvent: {}
+[13.052696] (-) TimerEvent: {}
+[13.153134] (-) TimerEvent: {}
+[13.253468] (-) TimerEvent: {}
+[13.353909] (-) TimerEvent: {}
+[13.454362] (-) TimerEvent: {}
+[13.554672] (-) TimerEvent: {}
+[13.655060] (-) TimerEvent: {}
+[13.755520] (-) TimerEvent: {}
+[13.855963] (-) TimerEvent: {}
+[13.956307] (-) TimerEvent: {}
+[14.056649] (-) TimerEvent: {}
+[14.157161] (-) TimerEvent: {}
+[14.257519] (-) TimerEvent: {}
+[14.357857] (-) TimerEvent: {}
+[14.458318] (-) TimerEvent: {}
+[14.558748] (-) TimerEvent: {}
+[14.659166] (-) TimerEvent: {}
+[14.759491] (-) TimerEvent: {}
+[14.859933] (-) TimerEvent: {}
+[14.960296] (-) TimerEvent: {}
+[15.060643] (-) TimerEvent: {}
+[15.161069] (-) TimerEvent: {}
+[15.261522] (-) TimerEvent: {}
+[15.361942] (-) TimerEvent: {}
+[15.462376] (-) TimerEvent: {}
+[15.562857] (-) TimerEvent: {}
+[15.663333] (-) TimerEvent: {}
+[15.763785] (-) TimerEvent: {}
+[15.864221] (-) TimerEvent: {}
+[15.964681] (-) TimerEvent: {}
+[16.065155] (-) TimerEvent: {}
+[16.165594] (-) TimerEvent: {}
+[16.266007] (-) TimerEvent: {}
+[16.366349] (-) TimerEvent: {}
+[16.466774] (-) TimerEvent: {}
+[16.566450] (px4_msgs) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[16.566790] (-) TimerEvent: {}
+[16.566949] (px4_msgs) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[16.567076] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c", line 42, in <module>\n'}
+[16.567178] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp", line 38, in <module>\n'}
+[16.567323] (px4_msgs) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[16.567405] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/rosidl_generator_rs/cmake/../../../lib/rosidl_generator_rs/rosidl_generator_rs", line 43, in <module>\n'}
+[16.567523] (px4_msgs) StderrLine: {'line': b'    sys.exit(main())\n'}
+[16.567627] (px4_msgs) StderrLine: {'line': b'    sys.exit(main())\n'}
+[16.567754] (px4_msgs) StderrLine: {'line': b'             ^^^^^^\n'}
+[16.567835] (px4_msgs) StderrLine: {'line': b'             ^^^^^^\n'}
+[16.567948] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp", line 34, in main\n'}
+[16.568050] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c", line 38, in main\n'}
+[16.568155] (px4_msgs) StderrLine: {'line': b'    sys.exit(main())\n'}
+[16.568258] (px4_msgs) StderrLine: {'line': b'    generate_cpp(args.generator_arguments_file)\n'}
+[16.568360] (px4_msgs) StderrLine: {'line': b'    generate_c(args.generator_arguments_file, args.disable_description_codegen)\n'}
+[16.568435] (px4_msgs) StderrLine: {'line': b'             ^^^^^^\n'}
+[16.568521] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/share/rosidl_generator_rs/cmake/../../../lib/rosidl_generator_rs/rosidl_generator_rs", line 36, in main\n'}
+[16.568596] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_cpp/__init__.py", line 39, in generate_cpp\n'}
+[16.568670] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_c/__init__.py", line 41, in generate_c\n'}
+[16.568748] (px4_msgs) StderrLine: {'line': b'    return generate_rs(\n'}
+[16.568823] (px4_msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^\n'}
+[16.568897] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_rs/__init__.py", line 165, in generate_rs\n'}
+[16.568972] (px4_msgs) StderrLine: {'line': b'    return generate_files(\n'}
+[16.569046] (px4_msgs) StderrLine: {'line': b'    return generate_files(\n'}
+[16.569127] (px4_msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^\n'}
+[16.569201] (px4_msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^\n'}
+[16.569278] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 117, in generate_files\n'}
+[16.569354] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 102, in generate_files\n'}
+[16.569429] (px4_msgs) StderrLine: {'line': b'    rosidl_pycommon.expand_template(\n'}
+[16.569501] (px4_msgs) StderrLine: {'line': b'    idl_file = parse_idl_file(locator)\n'}
+[16.569577] (px4_msgs) StderrLine: {'line': b'    expand_template(\n'}
+[16.569650] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 193, in expand_template\n'}
+[16.569727] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 193, in expand_template\n'}
+[16.569806] (px4_msgs) StderrLine: {'line': b'               ^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[16.569880] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 64, in parse_idl_file\n'}
+[16.569958] (px4_msgs) StderrLine: {'line': b'    interpreter.string(template_content, template_path, locals=data)\n'}
+[16.570034] (px4_msgs) StderrLine: {'line': b'    interpreter.string(template_content, template_path, locals=data)\n'}
+[16.570117] (px4_msgs) StderrLine: {'line': b'    content = parse_idl_string(string, png_file=png_file)\n'}
+[16.570193] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2391, in string\n'}
+[16.570269] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2391, in string\n'}
+[16.570345] (px4_msgs) StderrLine: {'line': b'              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[16.570430] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 72, in parse_idl_string\n'}
+[16.570506] (px4_msgs) StderrLine: {'line': b'    tree = get_ast_from_idl_string(idl_string)\n'}
+[16.570584] (px4_msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[16.570661] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 89, in get_ast_from_idl_string\n'}
+[16.570740] (px4_msgs) StderrLine: {'line': b'    return _parser.parse(idl_string)\n'}
+[16.570819] (px4_msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[16.570898] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/lark/lark.py", line 658, in parse\n'}
+[16.570976] (px4_msgs) StderrLine: {'line': b'gmake[2]: *** \xe6\xad\xa3\xe5\x9c\xa8\xe5\x88\xa0\xe9\x99\xa4\xe6\x96\x87\xe4\xbb\xb6\xe2\x80\x9crosidl_generator_cpp/px4_msgs/msg/action_request.hpp\xe2\x80\x9d\n'}
+[16.571055] (px4_msgs) StderrLine: {'line': b'gmake[2]: *** \xe6\xad\xa3\xe5\x9c\xa8\xe5\x88\xa0\xe9\x99\xa4\xe6\x96\x87\xe4\xbb\xb6\xe2\x80\x9crosidl_generator_c/px4_msgs/msg/action_request.h\xe2\x80\x9d\n'}
+[16.571153] (px4_msgs) StderrLine: {'line': b'    return self.parser.parse(text, start=start, on_error=on_error)\n'}
+[16.571231] (px4_msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[16.571322] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/lark/parser_frontends.py", line 104, in parse\n'}
+[16.571404] (px4_msgs) StderrLine: {'line': b'    self.safe(scanner, True, locals)\n'}
+[16.571485] (px4_msgs) StderrLine: {'line': b'    self.safe(scanner, True, locals)\n'}
+[16.571564] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2401, in safe\n'}
+[16.571644] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2401, in safe\n'}
+[16.571727] (px4_msgs) StderrLine: {'line': b'    self.parse(scanner, locals)\n'}
+[16.571810] (px4_msgs) StderrLine: {'line': b'    return self.parser.parse(stream, chosen_start, **kw)\n'}
+[16.571888] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2421, in parse\n'}
+[16.571968] (px4_msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[16.572050] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/lark/parsers/earley.py", line 279, in parse\n'}
+[16.572151] (px4_msgs) StderrLine: {'line': b'    self.parse(scanner, locals)\n'}
+[16.572233] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2421, in parse\n'}
+[16.572329] (px4_msgs) StderrLine: {'line': b'    to_scan = self._parse(lexer, columns, to_scan, start_symbol)\n'}
+[16.572413] (px4_msgs) StderrLine: {'line': b'    token.run(self, locals)\n'}
+[16.572493] (px4_msgs) StderrLine: {'line': b'              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[16.572570] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1547, in run\n'}
+[16.572650] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/lark/parsers/xearley.py", line 152, in _parse\n'}
+[16.572729] (px4_msgs) StderrLine: {'line': b'    token.run(self, locals)\n'}
+[16.572807] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1425, in run\n'}
+[16.572885] (px4_msgs) StderrLine: {'line': b'    self.subrun(info[0][1], interpreter, locals)\n'}
+[16.572962] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1631, in subrun\n'}
+[16.573041] (px4_msgs) StderrLine: {'line': b'    to_scan = scan(i, to_scan)\n'}
+[16.573124] (px4_msgs) StderrLine: {'line': b'              ^^^^^^^^^^^^^^^^\n'}
+[16.573201] (px4_msgs) StderrLine: {'line': b'    interpreter.execute(self.code, locals)\n'}
+[16.573281] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/lark/parsers/xearley.py", line 116, in scan\n'}
+[16.573358] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2596, in execute\n'}
+[16.573435] (px4_msgs) StderrLine: {'line': b'    next_to_scan.add(new_item)\n'}
+[16.573511] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/lark/utils.py", line 349, in add\n'}
+[16.573591] (px4_msgs) StderrLine: {'line': b'    token.run(interpreter, locals)\n'}
+[16.573669] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1425, in run\n'}
+[16.573749] (px4_msgs) StderrLine: {'line': b'    interpreter.execute(self.code, locals)\n'}
+[16.573828] (px4_msgs) StderrLine: {'line': b'    _exec(statements, self.globals, locals)\n'}
+[16.573906] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2596, in execute\n'}
+[16.573985] (px4_msgs) StderrLine: {'line': b'    self.d[item] = None\n'}
+[16.574064] (px4_msgs) StderrLine: {'line': b'  File "<string>", line 2, in <module>\n'}
+[16.574148] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 245, in _expand_template\n'}
+[16.574236] (px4_msgs) StderrLine: {'line': b'    ~~~~~~^^^^^^\n'}
+[16.574311] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/lark/parsers/earley_common.py", line 31, in __hash__\n'}
+[16.574389] (px4_msgs) StderrLine: {'line': b'    interpreter.string(content, template_path, locals=kwargs)\n'}
+[16.574468] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2391, in string\n'}
+[16.574542] (px4_msgs) StderrLine: {'line': b'    def __hash__(self):\n'}
+[16.574617] (px4_msgs) StderrLine: {'line': b'\n'}
+[16.574696] (px4_msgs) StderrLine: {'line': b'KeyboardInterrupt\n'}
+[16.574772] (px4_msgs) StderrLine: {'line': b'    _exec(statements, self.globals, locals)\n'}
+[16.574847] (px4_msgs) StderrLine: {'line': b'  File "<string>", line 2, in <module>\n'}
+[16.574924] (px4_msgs) StderrLine: {'line': b'  File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 245, in _expand_template\n'}
+[16.575000] (px4_msgs) StderrLine: {'line': b'    interpreter.string(content, template_path, locals=kwargs)\n'}
+[16.575078] (px4_msgs) StderrLine: {'line': b'    self.safe(scanner, True, locals)\n'}
+[16.575164] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2401, in safe\n'}
+[16.575240] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2391, in string\n'}
+[16.575325] (px4_msgs) StderrLine: {'line': b'    self.safe(scanner, True, locals)\n'}
+[16.575398] (px4_msgs) StderrLine: {'line': b'    self.parse(scanner, locals)\n'}
+[16.575475] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2401, in safe\n'}
+[16.575553] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2421, in parse\n'}
+[16.575632] (px4_msgs) StderrLine: {'line': b'    self.parse(scanner, locals)\n'}
+[16.575714] (px4_msgs) StderrLine: {'line': b'    token.run(self, locals)\n'}
+[16.575787] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2417, in parse\n'}
+[16.575922] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1547, in run\n'}
+[16.575999] (px4_msgs) StderrLine: {'line': b'    self.subrun(info[0][1], interpreter, locals)\n'}
+[16.576071] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1631, in subrun\n'}
+[16.576156] (px4_msgs) StderrLine: {'line': b'    token = scanner.one()\n'}
+[16.576231] (px4_msgs) StderrLine: {'line': b'            ^^^^^^^^^^^^^\n'}
+[16.576305] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1984, in one\n'}
+[16.576377] (px4_msgs) StderrLine: {'line': b'    token.run(interpreter, locals)\n'}
+[16.576454] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1547, in run\n'}
+[16.576528] (px4_msgs) StderrLine: {'line': b'    token.scan(self)\n'}
+[16.576602] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1468, in scan\n'}
+[16.576676] (px4_msgs) StderrLine: {'line': b'    self.subrun(info[0][1], interpreter, locals)\n'}
+[16.576748] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1631, in subrun\n'}
+[16.576823] (px4_msgs) StderrLine: {'line': b'    self.subscan(scanner, self.type)\n'}
+[16.576898] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1483, in subscan\n'}
+[16.576972] (px4_msgs) StderrLine: {'line': b'    token.run(interpreter, locals)\n'}
+[16.577046] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1543, in run\n'}
+[16.577125] (px4_msgs) StderrLine: {'line': b'    token = scanner.one()\n'}
+[16.577200] (px4_msgs) StderrLine: {'line': b'            ^^^^^^^^^^^^^\n'}
+[16.577274] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1984, in one\n'}
+[16.577348] (px4_msgs) StderrLine: {'line': b'    sequence = interpreter.evaluate(sequenceCode, locals)\n'}
+[16.577433] (px4_msgs) StderrLine: {'line': b'               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[16.577508] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2573, in evaluate\n'}
+[16.577590] (px4_msgs) StderrLine: {'line': b'    token.scan(self)\n'}
+[16.577666] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1468, in scan\n'}
+[16.577741] (px4_msgs) StderrLine: {'line': b'    self.subscan(scanner, self.type)\n'}
+[16.577817] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1483, in subscan\n'}
+[16.577894] (px4_msgs) StderrLine: {'line': b'    result = eval(expression, self.globals, locals)\n'}
+[16.577972] (px4_msgs) StderrLine: {'line': b'             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[16.578048] (px4_msgs) StderrLine: {'line': b'  File "<string>", line 0, in <module>\n'}
+[16.578127] (px4_msgs) StderrLine: {'line': b'KeyboardInterrupt\n'}
+[16.578204] (px4_msgs) StderrLine: {'line': b'    token = scanner.one()\n'}
+[16.578281] (px4_msgs) StderrLine: {'line': b'            ^^^^^^^^^^^^^\n'}
+[16.578357] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1984, in one\n'}
+[16.578435] (px4_msgs) StderrLine: {'line': b'    token.scan(self)\n'}
+[16.578510] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1468, in scan\n'}
+[16.578585] (px4_msgs) StderrLine: {'line': b'    self.subscan(scanner, self.type)\n'}
+[16.578668] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 1480, in subscan\n'}
+[16.578742] (px4_msgs) StderrLine: {'line': b'    def subscan(self, scanner, primary):\n'}
+[16.578817] (px4_msgs) StderrLine: {'line': b'\n'}
+[16.578892] (px4_msgs) StderrLine: {'line': b'KeyboardInterrupt\n'}
+[16.578966] (px4_msgs) StderrLine: {'line': b'Exception ignored in: <function Interpreter.__del__ at 0x7ac91c867d80>\n'}
+[16.579042] (px4_msgs) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[16.579122] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2094, in __del__\n'}
+[16.579199] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2157, in shutdown\n'}
+[16.579273] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2647, in finalize\n'}
+[16.579348] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2200, in push\n'}
+[16.579423] (px4_msgs) StderrLine: {'line': b"AttributeError: '_io.TextIOWrapper' object has no attribute 'push'\n"}
+[16.582173] (px4_msgs) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/px4_msgs__cpp.dir/build.make:1552: rosidl_generator_cpp/px4_msgs/msg/action_request.hpp] \xe4\xb8\xad\xe6\x96\xad\n'}
+[16.582897] (px4_msgs) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:312: CMakeFiles/px4_msgs__cpp.dir/all] \xe4\xb8\xad\xe6\x96\xad\n'}
+[16.586211] (px4_msgs) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/px4_msgs__rosidl_generator_c.dir/build.make:338: rosidl_generator_c/px4_msgs/msg/action_request.h] \xe4\xb8\xad\xe6\x96\xad\n'}
+[16.587307] (px4_msgs) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:259: CMakeFiles/px4_msgs__rosidl_generator_c.dir/all] \xe4\xb8\xad\xe6\x96\xad\n'}
+[16.587473] (px4_msgs) StderrLine: {'line': b'Exception ignored in: <function Interpreter.__del__ at 0x76bb13adf560>\n'}
+[16.587564] (px4_msgs) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[16.587641] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2094, in __del__\n'}
+[16.587718] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2157, in shutdown\n'}
+[16.587793] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2647, in finalize\n'}
+[16.587870] (px4_msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/em.py", line 2200, in push\n'}
+[16.587945] (px4_msgs) StderrLine: {'line': b"AttributeError: '_io.TextIOWrapper' object has no attribute 'push'\n"}
+[16.594619] (px4_msgs) StderrLine: {'line': b'gmake[2]: *** [/home/d1c/ros2_ws/build/px4_msgs/px4_msgs__rs/CMakeFiles/px4_msgs__rs.dir/build.make:579: rosidl_generator_rs/px4_msgs/rust/src/lib.rs] \xe4\xb8\xad\xe6\x96\xad\n'}
+[16.594857] (px4_msgs) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:666: px4_msgs__rs/CMakeFiles/px4_msgs__rs.dir/all] \xe4\xb8\xad\xe6\x96\xad\n'}
+[16.595161] (px4_msgs) StderrLine: {'line': b'gmake: *** [Makefile:146: all] \xe4\xb8\xad\xe6\x96\xad\n'}
+[16.597390] (px4_msgs) CommandEnded: {'returncode': -2}
+[16.618829] (px4_msgs) JobEnded: {'identifier': 'px4_msgs', 'rc': 'SIGINT'}
+[16.629736] (trajectory_generator) JobSkipped: {'identifier': 'trajectory_generator'}
+[16.629799] (-) EventReactorShutdown: {}

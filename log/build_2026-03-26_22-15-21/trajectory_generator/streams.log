@@ -1,0 +1,27 @@
+[0.012s] Invoking command in '/home/d1c/ros2_ws/build/trajectory_generator': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/build/trajectory_generator -- -j20 -l20
+[0.083s] [ 18%] [32mBuilding CXX object CMakeFiles/offboard_node.dir/src/model_predictive_control.cpp.o[0m
+[0.083s] [ 18%] [32mBuilding CXX object CMakeFiles/offboard_node.dir/src/control.cpp.o[0m
+[0.083s] [ 27%] [32mBuilding CXX object CMakeFiles/offboard_node.dir/src/main.cpp.o[0m
+[2.243s] [01m[K/home/d1c/ros2_ws/src/trajectory_generator/src/main.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[2.243s] [01m[K/home/d1c/ros2_ws/src/trajectory_generator/src/main.cpp:9:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kcontrol[m[K’ was not declared in this scope
+[2.243s]     9 |     auto control_node = std::make_shared<[01;31m[Kcontrol[m[K>();
+[2.244s]       |                                          [01;31m[K^~~~~~~[m[K
+[2.244s] [01m[K/home/d1c/ros2_ws/src/trajectory_generator/src/main.cpp:9:50:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kmake_shared<<expression error> >()[m[K’
+[2.244s]     9 |     auto control_node = [01;31m[Kstd::make_shared<control>()[m[K;
+[2.244s]       |                         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[2.244s] In file included from [01m[K/usr/include/c++/13/memory:80[m[K,
+[2.244s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:169[m[K,
+[2.244s]                  from [01m[K/home/d1c/ros2_ws/src/trajectory_generator/include/trajectory_generator/control.h:4[m[K,
+[2.244s]                  from [01m[K/home/d1c/ros2_ws/src/trajectory_generator/src/main.cpp:1[m[K:
+[2.244s] [01m[K/usr/include/c++/13/bits/shared_ptr.h:1005:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> std::shared_ptr<typename std::enable_if<(! std::is_array< <template-parameter-1-1> >::value), _Tp>::type> std::[01;32m[Kmake_shared[m[K(_Args&& ...)[m[K’
+[2.244s]  1005 |     [01;36m[Kmake_shared[m[K(_Args&&... __args)
+[2.244s]       |     [01;36m[K^~~~~~~~~~~[m[K
+[2.244s] [01m[K/usr/include/c++/13/bits/shared_ptr.h:1005:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[2.244s] [01m[K/home/d1c/ros2_ws/src/trajectory_generator/src/main.cpp:9:50:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+[2.244s]     9 |     auto control_node = [01;31m[Kstd::make_shared<control>()[m[K;
+[2.244s]       |                         [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~^~[m[K
+[2.998s] gmake[2]: *** [CMakeFiles/offboard_node.dir/build.make:132：CMakeFiles/offboard_node.dir/src/main.cpp.o] 错误 1
+[2.998s] gmake[2]: *** 正在等待未完成的任务....
+[12.428s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/offboard_node.dir/all] 错误 2
+[12.428s] gmake: *** [Makefile:146：all] 错误 2
+[12.429s] Invoked command in '/home/d1c/ros2_ws/build/trajectory_generator' returned '2': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/build/trajectory_generator -- -j20 -l20

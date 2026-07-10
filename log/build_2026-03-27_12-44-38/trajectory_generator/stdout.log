@@ -1,0 +1,8 @@
+[  9%] [32mBuilding CXX object CMakeFiles/offboard_node.dir/src/control.cpp.o[0m
+[ 18%] [32mBuilding CXX object CMakeFiles/offboard_node.dir/src/model_predictive_control.cpp.o[0m
+[ 45%] [32mBuilding C object CMakeFiles/offboard_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o[0m
+[ 45%] [32mBuilding C object CMakeFiles/offboard_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o[0m
+[ 45%] [32mBuilding C object CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o[0m
+[ 54%] [32mBuilding C object CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o[0m
+[ 63%] [32mBuilding C object CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o[0m
+[ 72%] [32m[1mLinking CXX executable offboard_node[0m

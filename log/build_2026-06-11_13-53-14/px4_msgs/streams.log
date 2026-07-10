@@ -1,0 +1,184 @@
+[0.013s] Invoking command in '/home/d1c/ros2_ws/build/px4_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/build/px4_msgs -- -j20 -l20
+[0.868s] [  0%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[0.871s] [  0%] Built target px4_msgs__rosidl_generator_type_description
+[0.927s] [  0%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.941s] [  0%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.968s] [  0%] Built target ament_cmake_python_copy_px4_msgs
+[1.184s] running egg_info
+[1.200s] writing px4_msgs.egg-info/PKG-INFO
+[1.200s] writing dependency_links to px4_msgs.egg-info/dependency_links.txt
+[1.200s] writing top-level names to px4_msgs.egg-info/top_level.txt
+[1.246s] reading manifest file 'px4_msgs.egg-info/SOURCES.txt'
+[1.249s] writing manifest file 'px4_msgs.egg-info/SOURCES.txt'
+[1.281s] [  0%] Built target ament_cmake_python_build_px4_msgs_egg
+[16.566s] Traceback (most recent call last):
+[16.567s] Traceback (most recent call last):
+[16.567s]   File "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c", line 42, in <module>
+[16.567s]   File "/opt/ros/jazzy/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp", line 38, in <module>
+[16.567s] Traceback (most recent call last):
+[16.567s]   File "/opt/ros/jazzy/share/rosidl_generator_rs/cmake/../../../lib/rosidl_generator_rs/rosidl_generator_rs", line 43, in <module>
+[16.567s]     sys.exit(main())
+[16.567s]     sys.exit(main())
+[16.567s]              ^^^^^^
+[16.567s]              ^^^^^^
+[16.568s]   File "/opt/ros/jazzy/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp", line 34, in main
+[16.568s]   File "/opt/ros/jazzy/share/rosidl_generator_c/cmake/../../../lib/rosidl_generator_c/rosidl_generator_c", line 38, in main
+[16.568s]     sys.exit(main())
+[16.568s]     generate_cpp(args.generator_arguments_file)
+[16.568s]     generate_c(args.generator_arguments_file, args.disable_description_codegen)
+[16.568s]              ^^^^^^
+[16.568s]   File "/opt/ros/jazzy/share/rosidl_generator_rs/cmake/../../../lib/rosidl_generator_rs/rosidl_generator_rs", line 36, in main
+[16.568s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_cpp/__init__.py", line 39, in generate_cpp
+[16.568s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_c/__init__.py", line 41, in generate_c
+[16.568s]     return generate_rs(
+[16.568s]            ^^^^^^^^^^^^
+[16.569s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_generator_rs/__init__.py", line 165, in generate_rs
+[16.569s]     return generate_files(
+[16.569s]     return generate_files(
+[16.569s]            ^^^^^^^^^^^^^^^
+[16.569s]            ^^^^^^^^^^^^^^^
+[16.569s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 117, in generate_files
+[16.569s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 102, in generate_files
+[16.569s]     rosidl_pycommon.expand_template(
+[16.569s]     idl_file = parse_idl_file(locator)
+[16.569s]     expand_template(
+[16.569s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 193, in expand_template
+[16.569s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 193, in expand_template
+[16.569s]                ^^^^^^^^^^^^^^^^^^^^^^^
+[16.569s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 64, in parse_idl_file
+[16.570s]     interpreter.string(template_content, template_path, locals=data)
+[16.570s]     interpreter.string(template_content, template_path, locals=data)
+[16.570s]     content = parse_idl_string(string, png_file=png_file)
+[16.570s]   File "/usr/lib/python3/dist-packages/em.py", line 2391, in string
+[16.570s]   File "/usr/lib/python3/dist-packages/em.py", line 2391, in string
+[16.570s]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[16.570s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 72, in parse_idl_string
+[16.570s]     tree = get_ast_from_idl_string(idl_string)
+[16.570s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[16.570s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_parser/parser.py", line 89, in get_ast_from_idl_string
+[16.570s]     return _parser.parse(idl_string)
+[16.570s]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+[16.571s]   File "/usr/lib/python3/dist-packages/lark/lark.py", line 658, in parse
+[16.571s] gmake[2]: *** 正在删除文件“rosidl_generator_cpp/px4_msgs/msg/action_request.hpp”
+[16.571s] gmake[2]: *** 正在删除文件“rosidl_generator_c/px4_msgs/msg/action_request.h”
+[16.571s]     return self.parser.parse(text, start=start, on_error=on_error)
+[16.571s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[16.571s]   File "/usr/lib/python3/dist-packages/lark/parser_frontends.py", line 104, in parse
+[16.571s]     self.safe(scanner, True, locals)
+[16.571s]     self.safe(scanner, True, locals)
+[16.571s]   File "/usr/lib/python3/dist-packages/em.py", line 2401, in safe
+[16.571s]   File "/usr/lib/python3/dist-packages/em.py", line 2401, in safe
+[16.571s]     self.parse(scanner, locals)
+[16.571s]     return self.parser.parse(stream, chosen_start, **kw)
+[16.572s]   File "/usr/lib/python3/dist-packages/em.py", line 2421, in parse
+[16.572s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[16.572s]   File "/usr/lib/python3/dist-packages/lark/parsers/earley.py", line 279, in parse
+[16.572s]     self.parse(scanner, locals)
+[16.572s]   File "/usr/lib/python3/dist-packages/em.py", line 2421, in parse
+[16.572s]     to_scan = self._parse(lexer, columns, to_scan, start_symbol)
+[16.572s]     token.run(self, locals)
+[16.572s]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[16.572s]   File "/usr/lib/python3/dist-packages/em.py", line 1547, in run
+[16.572s]   File "/usr/lib/python3/dist-packages/lark/parsers/xearley.py", line 152, in _parse
+[16.572s]     token.run(self, locals)
+[16.572s]   File "/usr/lib/python3/dist-packages/em.py", line 1425, in run
+[16.572s]     self.subrun(info[0][1], interpreter, locals)
+[16.573s]   File "/usr/lib/python3/dist-packages/em.py", line 1631, in subrun
+[16.573s]     to_scan = scan(i, to_scan)
+[16.573s]               ^^^^^^^^^^^^^^^^
+[16.573s]     interpreter.execute(self.code, locals)
+[16.573s]   File "/usr/lib/python3/dist-packages/lark/parsers/xearley.py", line 116, in scan
+[16.573s]   File "/usr/lib/python3/dist-packages/em.py", line 2596, in execute
+[16.573s]     next_to_scan.add(new_item)
+[16.573s]   File "/usr/lib/python3/dist-packages/lark/utils.py", line 349, in add
+[16.573s]     token.run(interpreter, locals)
+[16.573s]   File "/usr/lib/python3/dist-packages/em.py", line 1425, in run
+[16.573s]     interpreter.execute(self.code, locals)
+[16.573s]     _exec(statements, self.globals, locals)
+[16.574s]   File "/usr/lib/python3/dist-packages/em.py", line 2596, in execute
+[16.574s]     self.d[item] = None
+[16.574s]   File "<string>", line 2, in <module>
+[16.574s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 245, in _expand_template
+[16.574s]     ~~~~~~^^^^^^
+[16.574s]   File "/usr/lib/python3/dist-packages/lark/parsers/earley_common.py", line 31, in __hash__
+[16.574s]     interpreter.string(content, template_path, locals=kwargs)
+[16.574s]   File "/usr/lib/python3/dist-packages/em.py", line 2391, in string
+[16.574s]     def __hash__(self):
+[16.574s] 
+[16.574s] KeyboardInterrupt
+[16.574s]     _exec(statements, self.globals, locals)
+[16.574s]   File "<string>", line 2, in <module>
+[16.575s]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rosidl_pycommon/__init__.py", line 245, in _expand_template
+[16.575s]     interpreter.string(content, template_path, locals=kwargs)
+[16.575s]     self.safe(scanner, True, locals)
+[16.575s]   File "/usr/lib/python3/dist-packages/em.py", line 2401, in safe
+[16.575s]   File "/usr/lib/python3/dist-packages/em.py", line 2391, in string
+[16.575s]     self.safe(scanner, True, locals)
+[16.575s]     self.parse(scanner, locals)
+[16.575s]   File "/usr/lib/python3/dist-packages/em.py", line 2401, in safe
+[16.575s]   File "/usr/lib/python3/dist-packages/em.py", line 2421, in parse
+[16.575s]     self.parse(scanner, locals)
+[16.575s]     token.run(self, locals)
+[16.575s]   File "/usr/lib/python3/dist-packages/em.py", line 2417, in parse
+[16.576s]   File "/usr/lib/python3/dist-packages/em.py", line 1547, in run
+[16.576s]     self.subrun(info[0][1], interpreter, locals)
+[16.576s]   File "/usr/lib/python3/dist-packages/em.py", line 1631, in subrun
+[16.576s]     token = scanner.one()
+[16.576s]             ^^^^^^^^^^^^^
+[16.576s]   File "/usr/lib/python3/dist-packages/em.py", line 1984, in one
+[16.576s]     token.run(interpreter, locals)
+[16.576s]   File "/usr/lib/python3/dist-packages/em.py", line 1547, in run
+[16.576s]     token.scan(self)
+[16.576s]   File "/usr/lib/python3/dist-packages/em.py", line 1468, in scan
+[16.576s]     self.subrun(info[0][1], interpreter, locals)
+[16.576s]   File "/usr/lib/python3/dist-packages/em.py", line 1631, in subrun
+[16.576s]     self.subscan(scanner, self.type)
+[16.577s]   File "/usr/lib/python3/dist-packages/em.py", line 1483, in subscan
+[16.577s]     token.run(interpreter, locals)
+[16.577s]   File "/usr/lib/python3/dist-packages/em.py", line 1543, in run
+[16.577s]     token = scanner.one()
+[16.577s]             ^^^^^^^^^^^^^
+[16.577s]   File "/usr/lib/python3/dist-packages/em.py", line 1984, in one
+[16.577s]     sequence = interpreter.evaluate(sequenceCode, locals)
+[16.577s]                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[16.577s]   File "/usr/lib/python3/dist-packages/em.py", line 2573, in evaluate
+[16.577s]     token.scan(self)
+[16.577s]   File "/usr/lib/python3/dist-packages/em.py", line 1468, in scan
+[16.577s]     self.subscan(scanner, self.type)
+[16.577s]   File "/usr/lib/python3/dist-packages/em.py", line 1483, in subscan
+[16.578s]     result = eval(expression, self.globals, locals)
+[16.578s]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[16.578s]   File "<string>", line 0, in <module>
+[16.578s] KeyboardInterrupt
+[16.578s]     token = scanner.one()
+[16.578s]             ^^^^^^^^^^^^^
+[16.578s]   File "/usr/lib/python3/dist-packages/em.py", line 1984, in one
+[16.578s]     token.scan(self)
+[16.578s]   File "/usr/lib/python3/dist-packages/em.py", line 1468, in scan
+[16.578s]     self.subscan(scanner, self.type)
+[16.578s]   File "/usr/lib/python3/dist-packages/em.py", line 1480, in subscan
+[16.578s]     def subscan(self, scanner, primary):
+[16.578s] 
+[16.578s] KeyboardInterrupt
+[16.579s] Exception ignored in: <function Interpreter.__del__ at 0x7ac91c867d80>
+[16.579s] Traceback (most recent call last):
+[16.579s]   File "/usr/lib/python3/dist-packages/em.py", line 2094, in __del__
+[16.579s]   File "/usr/lib/python3/dist-packages/em.py", line 2157, in shutdown
+[16.579s]   File "/usr/lib/python3/dist-packages/em.py", line 2647, in finalize
+[16.579s]   File "/usr/lib/python3/dist-packages/em.py", line 2200, in push
+[16.579s] AttributeError: '_io.TextIOWrapper' object has no attribute 'push'
+[16.582s] gmake[2]: *** [CMakeFiles/px4_msgs__cpp.dir/build.make:1552: rosidl_generator_cpp/px4_msgs/msg/action_request.hpp] 中断
+[16.583s] gmake[1]: *** [CMakeFiles/Makefile2:312: CMakeFiles/px4_msgs__cpp.dir/all] 中断
+[16.586s] gmake[2]: *** [CMakeFiles/px4_msgs__rosidl_generator_c.dir/build.make:338: rosidl_generator_c/px4_msgs/msg/action_request.h] 中断
+[16.587s] gmake[1]: *** [CMakeFiles/Makefile2:259: CMakeFiles/px4_msgs__rosidl_generator_c.dir/all] 中断
+[16.587s] Exception ignored in: <function Interpreter.__del__ at 0x76bb13adf560>
+[16.587s] Traceback (most recent call last):
+[16.587s]   File "/usr/lib/python3/dist-packages/em.py", line 2094, in __del__
+[16.587s]   File "/usr/lib/python3/dist-packages/em.py", line 2157, in shutdown
+[16.587s]   File "/usr/lib/python3/dist-packages/em.py", line 2647, in finalize
+[16.587s]   File "/usr/lib/python3/dist-packages/em.py", line 2200, in push
+[16.588s] AttributeError: '_io.TextIOWrapper' object has no attribute 'push'
+[16.594s] gmake[2]: *** [/home/d1c/ros2_ws/build/px4_msgs/px4_msgs__rs/CMakeFiles/px4_msgs__rs.dir/build.make:579: rosidl_generator_rs/px4_msgs/rust/src/lib.rs] 中断
+[16.594s] gmake[1]: *** [CMakeFiles/Makefile2:666: px4_msgs__rs/CMakeFiles/px4_msgs__rs.dir/all] 中断
+[16.595s] gmake: *** [Makefile:146: all] 中断
+[16.597s] Invoked command in '/home/d1c/ros2_ws/build/px4_msgs' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/build/px4_msgs -- -j20 -l20

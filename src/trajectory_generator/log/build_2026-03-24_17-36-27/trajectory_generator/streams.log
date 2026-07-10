@@ -1,0 +1,34 @@
+[0.007s] Invoking command in '/home/d1c/ros2_ws/src/trajectory_generator/build/trajectory_generator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/src/trajectory_generator/build/trajectory_generator -- -j20 -l20
+[0.058s] [100%] Built target offboard_node
+[0.068s] Invoked command in '/home/d1c/ros2_ws/src/trajectory_generator/build/trajectory_generator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/src/trajectory_generator/build/trajectory_generator -- -j20 -l20
+[0.076s] Invoking command in '/home/d1c/ros2_ws/src/trajectory_generator/build/trajectory_generator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/d1c/ros2_ws/src/trajectory_generator/build/trajectory_generator
+[0.081s] -- Install configuration: ""
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/lib/trajectory_generator/offboard_node
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/include
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/include/trajectory_generator
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/include/trajectory_generator/control.h
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/include/trajectory_generator/model_predictive_control.h
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/include/trajectory_generator/trajectory_generator.h
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/include/trajectory_generator/planner.h
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator//launch
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator//launch/planner.launch.py
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator//config
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator//config/config.yaml
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/ament_index/resource_index/package_run_dependencies/trajectory_generator
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/ament_index/resource_index/parent_prefix_path/trajectory_generator
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/environment/ament_prefix_path.sh
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/environment/ament_prefix_path.dsv
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/environment/path.sh
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/environment/path.dsv
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/local_setup.bash
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/local_setup.sh
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/local_setup.zsh
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/local_setup.dsv
+[0.082s] -- Installing: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/package.dsv
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/ament_index/resource_index/packages/trajectory_generator
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.082s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.083s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/cmake/trajectory_generatorConfig.cmake
+[0.083s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/cmake/trajectory_generatorConfig-version.cmake
+[0.083s] -- Up-to-date: /home/d1c/ros2_ws/src/trajectory_generator/install/trajectory_generator/share/trajectory_generator/package.xml
+[0.083s] Invoked command in '/home/d1c/ros2_ws/src/trajectory_generator/build/trajectory_generator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/d1c/ros2_ws/src/trajectory_generator/build/trajectory_generator

@@ -1,0 +1,4 @@
+/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp: In member function ‘bool control::getFuturePoint(double, Eigen::Vector3d&, Eigen::Vector3d&, Eigen::Vector3d&) const’:
+/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:644:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘Eigen::EigenBase<Eigen::Matrix<double, -1, 1> >::Index’ {aka ‘long int’} [-Wsign-compare]
+  644 |     for (size_t j = 0; j < planner_ptr_->time.size(); ++j)
+      |                        ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~

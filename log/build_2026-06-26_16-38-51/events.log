@@ -1,0 +1,648 @@
+[0.000000] (-) TimerEvent: {}
+[0.000116] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.000359] (trajectory_generator) JobQueued: {'identifier': 'trajectory_generator', 'dependencies': OrderedDict({'px4_msgs': '/home/d1c/ros2_ws/install/px4_msgs'})}
+[0.000391] (trajectory_generator) JobStarted: {'identifier': 'trajectory_generator'}
+[0.008227] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'cmake'}
+[0.008685] (trajectory_generator) Command: {'cmd': ['/usr/bin/cmake', '/home/d1c/ros2_ws/src/trajectory_generator', '-LAH', '-DCMAKE_INSTALL_PREFIX=/home/d1c/ros2_ws/install/trajectory_generator'], 'cwd': '/home/d1c/ros2_ws/build/trajectory_generator', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/d1c', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CONDA_PROMPT_MODIFIER': '(base)', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'd1c', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'codex_vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'DEBUG': 'release', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/d1c/ros2_ws/install/px4_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/home/d1c/acados/lib', 'ACADOS_SOURCE_DIR': '/home/d1c/acados', 'HOME': '/home/d1c', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '1', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-b554ff20-1.11-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'OPENAI_API_KEY': 'sk-yaYMCcAB7XKqUsAI3zz6TxOG9jONKtAVJC0nw3WPUDKBohn8', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'MANAGERPID': '3043', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3439', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', '_CONDA_ROOT': '/home/d1c/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4280', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'd1c', 'ROUTER_API_KEY': 'sk-GGwgR8k3yt4PXJFumWMMbKsnjVELj77ULnddeQLxZ10DDlCl', 'JOURNAL_STREAM': '9:25566', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'RUST_LOG': 'warn', 'USERNAME': 'd1c', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/home/d1c/.local/bin:/home/d1c/.codex/tmp/arg0/codex-arg0CDyW8S:/home/d1c/.local/bin:/home/d1c/miniconda3/bin:/home/d1c/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/d1c/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin:/home/d1c/.vscode/extensions/openai.chatgpt-26.616.51431-linux-x64/bin/linux-x86_64', 'SESSION_MANAGER': 'local/IBN-5100:@/tmp/.ICE-unix/3402,unix/IBN-5100:/tmp/.ICE-unix/3402', 'INVOCATION_ID': '68c3fe510fde4238a68482d27b688426', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/d1c/miniconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CODEX_THREAD_ID': '019f025f-7bab-7383-82a2-ecb622672ea4', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/d1c/ros2_ws/build/trajectory_generator', 'LC_ALL': 'C.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'VSCODE_CODE_CACHE_PATH': '/home/d1c/.config/Code/CachedData/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/d1c/miniconda3', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '4280'}), 'shell': False}
+[0.021502] (trajectory_generator) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.100061] (-) TimerEvent: {}
+[0.167007] (trajectory_generator) StdoutLine: {'line': b'-- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.193587] (trajectory_generator) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.200167] (-) TimerEvent: {}
+[0.201042] (trajectory_generator) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.212016] (trajectory_generator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.223822] (trajectory_generator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.278612] (trajectory_generator) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.279949] (trajectory_generator) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.300352] (-) TimerEvent: {}
+[0.333076] (trajectory_generator) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.384413] (trajectory_generator) StdoutLine: {'line': b'-- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.394054] (trajectory_generator) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[0.400434] (-) TimerEvent: {}
+[0.404748] (trajectory_generator) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.7 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[0.423583] (trajectory_generator) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[0.441079] (trajectory_generator) StdoutLine: {'line': b'-- Found px4_msgs: 2.0.1 (/home/d1c/ros2_ws/install/px4_msgs/share/px4_msgs/cmake)\n'}
+[0.448972] (trajectory_generator) StdoutLine: {'line': b'-- Found tf2: 0.36.20 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[0.451804] (trajectory_generator) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.36.20 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)\n'}
+[0.455248] (trajectory_generator) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[0.456230] (trajectory_generator) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[0.500547] (-) TimerEvent: {}
+[0.600704] (-) TimerEvent: {}
+[0.622479] (trajectory_generator) StdoutLine: {'line': b'-- Configuring done (0.6s)\n'}
+[0.639143] (trajectory_generator) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[0.644822] (trajectory_generator) StdoutLine: {'line': b'-- Build files have been written to: /home/d1c/ros2_ws/build/trajectory_generator\n'}
+[0.644933] (trajectory_generator) StdoutLine: {'line': b'-- Cache values\n'}
+[0.644972] (trajectory_generator) StdoutLine: {'line': b'// Generate environment files in the CMAKE_INSTALL_PREFIX\n'}
+[0.645006] (trajectory_generator) StdoutLine: {'line': b'AMENT_CMAKE_ENVIRONMENT_GENERATION:BOOL=OFF\n'}
+[0.645039] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.645070] (trajectory_generator) StdoutLine: {'line': b'// Generate environment files in the package share folder\n'}
+[0.645100] (trajectory_generator) StdoutLine: {'line': b'AMENT_CMAKE_ENVIRONMENT_PACKAGE_GENERATION:BOOL=ON\n'}
+[0.645130] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.645157] (trajectory_generator) StdoutLine: {'line': b'// Generate marker file containing the parent prefix path\n'}
+[0.645185] (trajectory_generator) StdoutLine: {'line': b'AMENT_CMAKE_ENVIRONMENT_PARENT_PREFIX_PATH_GENERATION:BOOL=ON\n'}
+[0.645214] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.645245] (trajectory_generator) StdoutLine: {'line': b'// Replace the CMake install command with a custom implementation using symlinks instead of copying resources\n'}
+[0.645273] (trajectory_generator) StdoutLine: {'line': b'AMENT_CMAKE_SYMLINK_INSTALL:BOOL=OFF\n'}
+[0.645300] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.645325] (trajectory_generator) StdoutLine: {'line': b'// Generate an uninstall target to revert the effects of the install step\n'}
+[0.645351] (trajectory_generator) StdoutLine: {'line': b'AMENT_CMAKE_UNINSTALL_TARGET:BOOL=ON\n'}
+[0.645377] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.645402] (trajectory_generator) StdoutLine: {'line': b'// The path where test results are generated\n'}
+[0.645429] (trajectory_generator) StdoutLine: {'line': b'AMENT_TEST_RESULTS_DIR:PATH=/home/d1c/ros2_ws/build/trajectory_generator/test_results\n'}
+[0.645456] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.645483] (trajectory_generator) StdoutLine: {'line': b'// Build the testing tree.\n'}
+[0.645511] (trajectory_generator) StdoutLine: {'line': b'BUILD_TESTING:BOOL=ON\n'}
+[0.645541] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.645575] (trajectory_generator) StdoutLine: {'line': b'// Path to a program.\n'}
+[0.645601] (trajectory_generator) StdoutLine: {'line': b'CMAKE_ADDR2LINE:FILEPATH=/usr/bin/addr2line\n'}
+[0.645629] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.645656] (trajectory_generator) StdoutLine: {'line': b'// Path to a program.\n'}
+[0.645683] (trajectory_generator) StdoutLine: {'line': b'CMAKE_AR:FILEPATH=/usr/bin/ar\n'}
+[0.645710] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.645737] (trajectory_generator) StdoutLine: {'line': b'// Choose the type of build, options are: None Debug Release RelWithDebInfo MinSizeRel ...\n'}
+[0.645768] (trajectory_generator) StdoutLine: {'line': b'CMAKE_BUILD_TYPE:STRING=\n'}
+[0.645794] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.645823] (trajectory_generator) StdoutLine: {'line': b'// Enable/Disable color output during build.\n'}
+[0.645851] (trajectory_generator) StdoutLine: {'line': b'CMAKE_COLOR_MAKEFILE:BOOL=ON\n'}
+[0.645878] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.645910] (trajectory_generator) StdoutLine: {'line': b'// CXX compiler\n'}
+[0.645942] (trajectory_generator) StdoutLine: {'line': b'CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/c++\n'}
+[0.645975] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.646007] (trajectory_generator) StdoutLine: {'line': b"// A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler\n"}
+[0.646038] (trajectory_generator) StdoutLine: {'line': b'CMAKE_CXX_COMPILER_AR:FILEPATH=/usr/bin/gcc-ar-13\n'}
+[0.646069] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.646101] (trajectory_generator) StdoutLine: {'line': b"// A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler\n"}
+[0.646132] (trajectory_generator) StdoutLine: {'line': b'CMAKE_CXX_COMPILER_RANLIB:FILEPATH=/usr/bin/gcc-ranlib-13\n'}
+[0.646162] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.646194] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the CXX compiler during all build types.\n'}
+[0.646224] (trajectory_generator) StdoutLine: {'line': b'CMAKE_CXX_FLAGS:STRING=\n'}
+[0.646258] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.646291] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the CXX compiler during DEBUG builds.\n'}
+[0.646321] (trajectory_generator) StdoutLine: {'line': b'CMAKE_CXX_FLAGS_DEBUG:STRING=-g\n'}
+[0.646352] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.646382] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the CXX compiler during MINSIZEREL builds.\n'}
+[0.646414] (trajectory_generator) StdoutLine: {'line': b'CMAKE_CXX_FLAGS_MINSIZEREL:STRING=-Os -DNDEBUG\n'}
+[0.646448] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.646481] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the CXX compiler during RELEASE builds.\n'}
+[0.646513] (trajectory_generator) StdoutLine: {'line': b'CMAKE_CXX_FLAGS_RELEASE:STRING=-O3 -DNDEBUG\n'}
+[0.646545] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.646575] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the CXX compiler during RELWITHDEBINFO builds.\n'}
+[0.646608] (trajectory_generator) StdoutLine: {'line': b'CMAKE_CXX_FLAGS_RELWITHDEBINFO:STRING=-O2 -g -DNDEBUG\n'}
+[0.646638] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.646670] (trajectory_generator) StdoutLine: {'line': b'// C compiler\n'}
+[0.646700] (trajectory_generator) StdoutLine: {'line': b'CMAKE_C_COMPILER:FILEPATH=/usr/bin/cc\n'}
+[0.646730] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.646760] (trajectory_generator) StdoutLine: {'line': b"// A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler\n"}
+[0.646790] (trajectory_generator) StdoutLine: {'line': b'CMAKE_C_COMPILER_AR:FILEPATH=/usr/bin/gcc-ar-13\n'}
+[0.646819] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.646848] (trajectory_generator) StdoutLine: {'line': b"// A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler\n"}
+[0.646880] (trajectory_generator) StdoutLine: {'line': b'CMAKE_C_COMPILER_RANLIB:FILEPATH=/usr/bin/gcc-ranlib-13\n'}
+[0.646910] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.646940] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the C compiler during all build types.\n'}
+[0.646970] (trajectory_generator) StdoutLine: {'line': b'CMAKE_C_FLAGS:STRING=\n'}
+[0.646999] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.647029] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the C compiler during DEBUG builds.\n'}
+[0.647059] (trajectory_generator) StdoutLine: {'line': b'CMAKE_C_FLAGS_DEBUG:STRING=-g\n'}
+[0.647088] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.647117] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the C compiler during MINSIZEREL builds.\n'}
+[0.647147] (trajectory_generator) StdoutLine: {'line': b'CMAKE_C_FLAGS_MINSIZEREL:STRING=-Os -DNDEBUG\n'}
+[0.647178] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.647209] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the C compiler during RELEASE builds.\n'}
+[0.647250] (trajectory_generator) StdoutLine: {'line': b'CMAKE_C_FLAGS_RELEASE:STRING=-O3 -DNDEBUG\n'}
+[0.647280] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.647310] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the C compiler during RELWITHDEBINFO builds.\n'}
+[0.647340] (trajectory_generator) StdoutLine: {'line': b'CMAKE_C_FLAGS_RELWITHDEBINFO:STRING=-O2 -g -DNDEBUG\n'}
+[0.647370] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.647399] (trajectory_generator) StdoutLine: {'line': b'// Path to a program.\n'}
+[0.647429] (trajectory_generator) StdoutLine: {'line': b'CMAKE_DLLTOOL:FILEPATH=CMAKE_DLLTOOL-NOTFOUND\n'}
+[0.647462] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.647497] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during all build types.\n'}
+[0.647529] (trajectory_generator) StdoutLine: {'line': b'CMAKE_EXE_LINKER_FLAGS:STRING=\n'}
+[0.647560] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.647591] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during DEBUG builds.\n'}
+[0.647623] (trajectory_generator) StdoutLine: {'line': b'CMAKE_EXE_LINKER_FLAGS_DEBUG:STRING=\n'}
+[0.647654] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.647684] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during MINSIZEREL builds.\n'}
+[0.647713] (trajectory_generator) StdoutLine: {'line': b'CMAKE_EXE_LINKER_FLAGS_MINSIZEREL:STRING=\n'}
+[0.647741] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.647771] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during RELEASE builds.\n'}
+[0.647802] (trajectory_generator) StdoutLine: {'line': b'CMAKE_EXE_LINKER_FLAGS_RELEASE:STRING=\n'}
+[0.647832] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.647863] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during RELWITHDEBINFO builds.\n'}
+[0.647893] (trajectory_generator) StdoutLine: {'line': b'CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO:STRING=\n'}
+[0.647924] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.647954] (trajectory_generator) StdoutLine: {'line': b'// Enable/Disable output of compile commands during generation.\n'}
+[0.647983] (trajectory_generator) StdoutLine: {'line': b'CMAKE_EXPORT_COMPILE_COMMANDS:BOOL=\n'}
+[0.648016] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.648046] (trajectory_generator) StdoutLine: {'line': b'// Install path prefix, prepended onto install directories.\n'}
+[0.648075] (trajectory_generator) StdoutLine: {'line': b'CMAKE_INSTALL_PREFIX:PATH=/home/d1c/ros2_ws/install/trajectory_generator\n'}
+[0.648106] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.648136] (trajectory_generator) StdoutLine: {'line': b'// Path to a program.\n'}
+[0.648166] (trajectory_generator) StdoutLine: {'line': b'CMAKE_LINKER:FILEPATH=/usr/bin/ld\n'}
+[0.648195] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.648226] (trajectory_generator) StdoutLine: {'line': b'// Path to a program.\n'}
+[0.648263] (trajectory_generator) StdoutLine: {'line': b'CMAKE_MAKE_PROGRAM:FILEPATH=/usr/bin/gmake\n'}
+[0.648296] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.648325] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of modules during all build types.\n'}
+[0.648355] (trajectory_generator) StdoutLine: {'line': b'CMAKE_MODULE_LINKER_FLAGS:STRING=\n'}
+[0.648384] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.648412] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of modules during DEBUG builds.\n'}
+[0.648442] (trajectory_generator) StdoutLine: {'line': b'CMAKE_MODULE_LINKER_FLAGS_DEBUG:STRING=\n'}
+[0.648471] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.648501] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of modules during MINSIZEREL builds.\n'}
+[0.648529] (trajectory_generator) StdoutLine: {'line': b'CMAKE_MODULE_LINKER_FLAGS_MINSIZEREL:STRING=\n'}
+[0.648557] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.648587] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of modules during RELEASE builds.\n'}
+[0.648616] (trajectory_generator) StdoutLine: {'line': b'CMAKE_MODULE_LINKER_FLAGS_RELEASE:STRING=\n'}
+[0.648644] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.648674] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of modules during RELWITHDEBINFO builds.\n'}
+[0.648703] (trajectory_generator) StdoutLine: {'line': b'CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO:STRING=\n'}
+[0.648731] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.648760] (trajectory_generator) StdoutLine: {'line': b'// Path to a program.\n'}
+[0.648788] (trajectory_generator) StdoutLine: {'line': b'CMAKE_NM:FILEPATH=/usr/bin/nm\n'}
+[0.648817] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.648846] (trajectory_generator) StdoutLine: {'line': b'// Path to a program.\n'}
+[0.648875] (trajectory_generator) StdoutLine: {'line': b'CMAKE_OBJCOPY:FILEPATH=/usr/bin/objcopy\n'}
+[0.648905] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.648933] (trajectory_generator) StdoutLine: {'line': b'// Path to a program.\n'}
+[0.648964] (trajectory_generator) StdoutLine: {'line': b'CMAKE_OBJDUMP:FILEPATH=/usr/bin/objdump\n'}
+[0.648994] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.649022] (trajectory_generator) StdoutLine: {'line': b'// Path to a program.\n'}
+[0.649052] (trajectory_generator) StdoutLine: {'line': b'CMAKE_RANLIB:FILEPATH=/usr/bin/ranlib\n'}
+[0.649081] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.649110] (trajectory_generator) StdoutLine: {'line': b'// Path to a program.\n'}
+[0.649139] (trajectory_generator) StdoutLine: {'line': b'CMAKE_READELF:FILEPATH=/usr/bin/readelf\n'}
+[0.649169] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.649197] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of shared libraries during all build types.\n'}
+[0.649227] (trajectory_generator) StdoutLine: {'line': b'CMAKE_SHARED_LINKER_FLAGS:STRING=\n'}
+[0.649265] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.649293] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of shared libraries during DEBUG builds.\n'}
+[0.649323] (trajectory_generator) StdoutLine: {'line': b'CMAKE_SHARED_LINKER_FLAGS_DEBUG:STRING=\n'}
+[0.649354] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.649383] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of shared libraries during MINSIZEREL builds.\n'}
+[0.649411] (trajectory_generator) StdoutLine: {'line': b'CMAKE_SHARED_LINKER_FLAGS_MINSIZEREL:STRING=\n'}
+[0.649441] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.649472] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of shared libraries during RELEASE builds.\n'}
+[0.649503] (trajectory_generator) StdoutLine: {'line': b'CMAKE_SHARED_LINKER_FLAGS_RELEASE:STRING=\n'}
+[0.649535] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.649566] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of shared libraries during RELWITHDEBINFO builds.\n'}
+[0.649595] (trajectory_generator) StdoutLine: {'line': b'CMAKE_SHARED_LINKER_FLAGS_RELWITHDEBINFO:STRING=\n'}
+[0.649624] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.649655] (trajectory_generator) StdoutLine: {'line': b'// If set, runtime paths are not added when installing shared libraries, but are added when building.\n'}
+[0.649686] (trajectory_generator) StdoutLine: {'line': b'CMAKE_SKIP_INSTALL_RPATH:BOOL=NO\n'}
+[0.649717] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.649747] (trajectory_generator) StdoutLine: {'line': b'// If set, runtime paths are not added when using shared libraries.\n'}
+[0.649777] (trajectory_generator) StdoutLine: {'line': b'CMAKE_SKIP_RPATH:BOOL=NO\n'}
+[0.649807] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.649837] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of static libraries during all build types.\n'}
+[0.649870] (trajectory_generator) StdoutLine: {'line': b'CMAKE_STATIC_LINKER_FLAGS:STRING=\n'}
+[0.649905] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.649938] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of static libraries during DEBUG builds.\n'}
+[0.649970] (trajectory_generator) StdoutLine: {'line': b'CMAKE_STATIC_LINKER_FLAGS_DEBUG:STRING=\n'}
+[0.650000] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.650030] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of static libraries during MINSIZEREL builds.\n'}
+[0.650061] (trajectory_generator) StdoutLine: {'line': b'CMAKE_STATIC_LINKER_FLAGS_MINSIZEREL:STRING=\n'}
+[0.650091] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.650120] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of static libraries during RELEASE builds.\n'}
+[0.650149] (trajectory_generator) StdoutLine: {'line': b'CMAKE_STATIC_LINKER_FLAGS_RELEASE:STRING=\n'}
+[0.650178] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.650207] (trajectory_generator) StdoutLine: {'line': b'// Flags used by the linker during the creation of static libraries during RELWITHDEBINFO builds.\n'}
+[0.650238] (trajectory_generator) StdoutLine: {'line': b'CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO:STRING=\n'}
+[0.650268] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.650295] (trajectory_generator) StdoutLine: {'line': b'// Path to a program.\n'}
+[0.650323] (trajectory_generator) StdoutLine: {'line': b'CMAKE_STRIP:FILEPATH=/usr/bin/strip\n'}
+[0.650351] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.650386] (trajectory_generator) StdoutLine: {'line': b'// Path to a program.\n'}
+[0.650417] (trajectory_generator) StdoutLine: {'line': b'CMAKE_TAPI:FILEPATH=CMAKE_TAPI-NOTFOUND\n'}
+[0.650446] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.650474] (trajectory_generator) StdoutLine: {'line': b'// If this value is on, makefiles will be generated without the .SILENT directive, and all commands will be echoed to the console during the make.  This is useful for debugging only. With Visual Studio IDE projects all commands are done without /nologo.\n'}
+[0.650507] (trajectory_generator) StdoutLine: {'line': b'CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE\n'}
+[0.650537] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.650566] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.650595] (trajectory_generator) StdoutLine: {'line': b'CURSES_CURSES_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libcurses.so\n'}
+[0.650630] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.650661] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.650691] (trajectory_generator) StdoutLine: {'line': b'CURSES_FORM_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libform.so\n'}
+[0.650725] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.650756] (trajectory_generator) StdoutLine: {'line': b'// Path to a file.\n'}
+[0.650787] (trajectory_generator) StdoutLine: {'line': b'CURSES_INCLUDE_PATH:PATH=/usr/include\n'}
+[0.650818] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.650848] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.650878] (trajectory_generator) StdoutLine: {'line': b'CURSES_NCURSES_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libncurses.so\n'}
+[0.650910] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.650941] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for Eigen3.\n'}
+[0.650971] (trajectory_generator) StdoutLine: {'line': b'Eigen3_DIR:PATH=/usr/share/eigen3/cmake\n'}
+[0.651000] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.651028] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.651057] (trajectory_generator) StdoutLine: {'line': b'FastCDR_LIBRARY_DEBUG:FILEPATH=FastCDR_LIBRARY_DEBUG-NOTFOUND\n'}
+[0.651087] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.651117] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.651240] (trajectory_generator) StdoutLine: {'line': b'FastCDR_LIBRARY_RELEASE:FILEPATH=/opt/ros/jazzy/lib/libfastcdr.so\n'}
+[0.651275] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.651308] (trajectory_generator) StdoutLine: {'line': b'// Path to a file.\n'}
+[0.651341] (trajectory_generator) StdoutLine: {'line': b'FastRTPS_INCLUDE_DIR:PATH=/opt/ros/jazzy/include\n'}
+[0.651375] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.651408] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.651442] (trajectory_generator) StdoutLine: {'line': b'FastRTPS_LIBRARY_DEBUG:FILEPATH=FastRTPS_LIBRARY_DEBUG-NOTFOUND\n'}
+[0.651477] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.651520] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.651555] (trajectory_generator) StdoutLine: {'line': b'FastRTPS_LIBRARY_RELEASE:FILEPATH=/opt/ros/jazzy/lib/libfastrtps.so\n'}
+[0.651600] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.651635] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.651668] (trajectory_generator) StdoutLine: {'line': b'OPENSSL_CRYPTO_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libcrypto.so\n'}
+[0.651700] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.651732] (trajectory_generator) StdoutLine: {'line': b'// Path to a file.\n'}
+[0.651766] (trajectory_generator) StdoutLine: {'line': b'OPENSSL_INCLUDE_DIR:PATH=/usr/include\n'}
+[0.651799] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.651831] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.651864] (trajectory_generator) StdoutLine: {'line': b'OPENSSL_SSL_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libssl.so\n'}
+[0.651896] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.651929] (trajectory_generator) StdoutLine: {'line': b'// Arguments to supply to pkg-config\n'}
+[0.651960] (trajectory_generator) StdoutLine: {'line': b'PKG_CONFIG_ARGN:STRING=\n'}
+[0.651992] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.652024] (trajectory_generator) StdoutLine: {'line': b'// pkg-config executable\n'}
+[0.652075] (trajectory_generator) StdoutLine: {'line': b'PKG_CONFIG_EXECUTABLE:FILEPATH=/usr/bin/pkg-config\n'}
+[0.652111] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.652144] (trajectory_generator) StdoutLine: {'line': b'// Name of the computer/site where compile is being run\n'}
+[0.652176] (trajectory_generator) StdoutLine: {'line': b'SITE:STRING=IBN-5100\n'}
+[0.652206] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.652238] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for TinyXML2.\n'}
+[0.652271] (trajectory_generator) StdoutLine: {'line': b'TinyXML2_DIR:PATH=/usr/lib/x86_64-linux-gnu/cmake/tinyxml2\n'}
+[0.652333] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.652369] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.652448] (trajectory_generator) StdoutLine: {'line': b'_lib:FILEPATH=/opt/ros/jazzy/lib/libtf2_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.652481] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.652517] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for action_msgs.\n'}
+[0.652550] (trajectory_generator) StdoutLine: {'line': b'action_msgs_DIR:PATH=/opt/ros/jazzy/share/action_msgs/cmake\n'}
+[0.652757] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.652794] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake.\n'}
+[0.652829] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_DIR:PATH=/opt/ros/jazzy/share/ament_cmake/cmake\n'}
+[0.652879] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.652914] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_core.\n'}
+[0.652947] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_core_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_core/cmake\n'}
+[0.652979] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.653011] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_export_definitions.\n'}
+[0.653044] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_export_definitions_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_export_definitions/cmake\n'}
+[0.653076] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.653106] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_export_dependencies.\n'}
+[0.653138] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_export_dependencies_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_export_dependencies/cmake\n'}
+[0.653170] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.653201] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_export_include_directories.\n'}
+[0.653232] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_export_include_directories_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_export_include_directories/cmake\n'}
+[0.653266] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.653299] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_export_interfaces.\n'}
+[0.653329] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_export_interfaces_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_export_interfaces/cmake\n'}
+[0.653362] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.653396] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_export_libraries.\n'}
+[0.653429] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_export_libraries_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_export_libraries/cmake\n'}
+[0.653460] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.653491] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_export_link_flags.\n'}
+[0.653522] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_export_link_flags_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_export_link_flags/cmake\n'}
+[0.653551] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.653583] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_export_targets.\n'}
+[0.653614] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_export_targets_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_export_targets/cmake\n'}
+[0.653645] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.653676] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_gen_version_h.\n'}
+[0.653706] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_gen_version_h_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_gen_version_h/cmake\n'}
+[0.653740] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.653771] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_include_directories.\n'}
+[0.653801] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_include_directories_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_include_directories/cmake\n'}
+[0.653831] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.653861] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_libraries.\n'}
+[0.653915] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_libraries_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_libraries/cmake\n'}
+[0.653947] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.653978] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_python.\n'}
+[0.654009] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_python_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_python/cmake\n'}
+[0.654040] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.654070] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_target_dependencies.\n'}
+[0.654099] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_target_dependencies_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_target_dependencies/cmake\n'}
+[0.654246] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.654278] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_test.\n'}
+[0.654309] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_test_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_test/cmake\n'}
+[0.654351] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.654386] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_cmake_version.\n'}
+[0.654418] (trajectory_generator) StdoutLine: {'line': b'ament_cmake_version_DIR:PATH=/opt/ros/jazzy/share/ament_cmake_version/cmake\n'}
+[0.654449] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.654480] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for ament_index_cpp.\n'}
+[0.654511] (trajectory_generator) StdoutLine: {'line': b'ament_index_cpp_DIR:PATH=/opt/ros/jazzy/share/ament_index_cpp/cmake\n'}
+[0.654927] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.654962] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for builtin_interfaces.\n'}
+[0.654995] (trajectory_generator) StdoutLine: {'line': b'builtin_interfaces_DIR:PATH=/opt/ros/jazzy/share/builtin_interfaces/cmake\n'}
+[0.655026] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.655057] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for class_loader.\n'}
+[0.655088] (trajectory_generator) StdoutLine: {'line': b'class_loader_DIR:PATH=/opt/ros/jazzy/share/class_loader/cmake\n'}
+[0.655120] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.655151] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for composition_interfaces.\n'}
+[0.655180] (trajectory_generator) StdoutLine: {'line': b'composition_interfaces_DIR:PATH=/opt/ros/jazzy/share/composition_interfaces/cmake\n'}
+[0.655209] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.655241] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for console_bridge.\n'}
+[0.655269] (trajectory_generator) StdoutLine: {'line': b'console_bridge_DIR:PATH=/usr/lib/x86_64-linux-gnu/console_bridge/cmake\n'}
+[0.655296] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.655325] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for eigen3_cmake_module.\n'}
+[0.655354] (trajectory_generator) StdoutLine: {'line': b'eigen3_cmake_module_DIR:PATH=/opt/ros/jazzy/share/eigen3_cmake_module/cmake\n'}
+[0.655386] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.655439] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for fastcdr.\n'}
+[0.655470] (trajectory_generator) StdoutLine: {'line': b'fastcdr_DIR:PATH=/opt/ros/jazzy/lib/cmake/fastcdr\n'}
+[0.655501] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.655531] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for fastrtps.\n'}
+[0.655561] (trajectory_generator) StdoutLine: {'line': b'fastrtps_DIR:PATH=/opt/ros/jazzy/share/fastrtps/cmake\n'}
+[0.655592] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.655620] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for fastrtps_cmake_module.\n'}
+[0.655651] (trajectory_generator) StdoutLine: {'line': b'fastrtps_cmake_module_DIR:PATH=/opt/ros/jazzy/share/fastrtps_cmake_module/cmake\n'}
+[0.655681] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.655710] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for foonathan_memory.\n'}
+[0.655741] (trajectory_generator) StdoutLine: {'line': b'foonathan_memory_DIR:PATH=/opt/ros/jazzy/lib/foonathan_memory/cmake\n'}
+[0.655772] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.655802] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for geometry_msgs.\n'}
+[0.655831] (trajectory_generator) StdoutLine: {'line': b'geometry_msgs_DIR:PATH=/opt/ros/jazzy/share/geometry_msgs/cmake\n'}
+[0.655860] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.655965] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for libstatistics_collector.\n'}
+[0.656001] (trajectory_generator) StdoutLine: {'line': b'libstatistics_collector_DIR:PATH=/opt/ros/jazzy/share/libstatistics_collector/cmake\n'}
+[0.656030] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.656059] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for message_filters.\n'}
+[0.656088] (trajectory_generator) StdoutLine: {'line': b'message_filters_DIR:PATH=/opt/ros/jazzy/share/message_filters/cmake\n'}
+[0.656117] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.656144] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for nav_msgs.\n'}
+[0.656171] (trajectory_generator) StdoutLine: {'line': b'nav_msgs_DIR:PATH=/opt/ros/jazzy/share/nav_msgs/cmake\n'}
+[0.656199] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.656229] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for orocos_kdl.\n'}
+[0.656264] (trajectory_generator) StdoutLine: {'line': b'orocos_kdl_DIR:PATH=/usr/lib/x86_64-linux-gnu/cmake/orocos_kdl\n'}
+[0.656294] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.656324] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.656354] (trajectory_generator) StdoutLine: {'line': b'orocos_kdl_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/liborocos-kdl.so\n'}
+[0.656387] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.656417] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for orocos_kdl_vendor.\n'}
+[0.656447] (trajectory_generator) StdoutLine: {'line': b'orocos_kdl_vendor_DIR:PATH=/opt/ros/jazzy/share/orocos_kdl_vendor/cmake\n'}
+[0.656478] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.656508] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.656539] (trajectory_generator) StdoutLine: {'line': b'pkgcfg_lib_NCURSES_ncurses:FILEPATH=/usr/lib/x86_64-linux-gnu/libncurses.so\n'}
+[0.656571] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.656602] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.656633] (trajectory_generator) StdoutLine: {'line': b'pkgcfg_lib_NCURSES_tinfo:FILEPATH=/usr/lib/x86_64-linux-gnu/libtinfo.so\n'}
+[0.656691] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.656722] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.656755] (trajectory_generator) StdoutLine: {'line': b'pkgcfg_lib__OPENSSL_crypto:FILEPATH=/usr/lib/x86_64-linux-gnu/libcrypto.so\n'}
+[0.656787] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.656817] (trajectory_generator) StdoutLine: {'line': b'// Path to a library.\n'}
+[0.656849] (trajectory_generator) StdoutLine: {'line': b'pkgcfg_lib__OPENSSL_ssl:FILEPATH=/usr/lib/x86_64-linux-gnu/libssl.so\n'}
+[0.656880] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.656911] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for px4_msgs.\n'}
+[0.656942] (trajectory_generator) StdoutLine: {'line': b'px4_msgs_DIR:PATH=/home/d1c/ros2_ws/install/px4_msgs/share/px4_msgs/cmake\n'}
+[0.656970] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.657000] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rcl.\n'}
+[0.657032] (trajectory_generator) StdoutLine: {'line': b'rcl_DIR:PATH=/opt/ros/jazzy/share/rcl/cmake\n'}
+[0.657063] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.657093] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rcl_action.\n'}
+[0.657122] (trajectory_generator) StdoutLine: {'line': b'rcl_action_DIR:PATH=/opt/ros/jazzy/share/rcl_action/cmake\n'}
+[0.657153] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.657182] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rcl_interfaces.\n'}
+[0.657353] (trajectory_generator) StdoutLine: {'line': b'rcl_interfaces_DIR:PATH=/opt/ros/jazzy/share/rcl_interfaces/cmake\n'}
+[0.657385] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.657414] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rcl_logging_interface.\n'}
+[0.657442] (trajectory_generator) StdoutLine: {'line': b'rcl_logging_interface_DIR:PATH=/opt/ros/jazzy/share/rcl_logging_interface/cmake\n'}
+[0.657469] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.657497] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rcl_yaml_param_parser.\n'}
+[0.657524] (trajectory_generator) StdoutLine: {'line': b'rcl_yaml_param_parser_DIR:PATH=/opt/ros/jazzy/share/rcl_yaml_param_parser/cmake\n'}
+[0.657551] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.657578] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rclcpp.\n'}
+[0.657606] (trajectory_generator) StdoutLine: {'line': b'rclcpp_DIR:PATH=/opt/ros/jazzy/share/rclcpp/cmake\n'}
+[0.657633] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.657660] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rclcpp_action.\n'}
+[0.657690] (trajectory_generator) StdoutLine: {'line': b'rclcpp_action_DIR:PATH=/opt/ros/jazzy/share/rclcpp_action/cmake\n'}
+[0.657717] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.657744] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rclcpp_components.\n'}
+[0.657772] (trajectory_generator) StdoutLine: {'line': b'rclcpp_components_DIR:PATH=/opt/ros/jazzy/share/rclcpp_components/cmake\n'}
+[0.657799] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.657826] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rcpputils.\n'}
+[0.657853] (trajectory_generator) StdoutLine: {'line': b'rcpputils_DIR:PATH=/opt/ros/jazzy/share/rcpputils/cmake\n'}
+[0.657880] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.657908] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rcutils.\n'}
+[0.657936] (trajectory_generator) StdoutLine: {'line': b'rcutils_DIR:PATH=/opt/ros/jazzy/share/rcutils/cmake\n'}
+[0.657964] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.657990] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rmw.\n'}
+[0.658018] (trajectory_generator) StdoutLine: {'line': b'rmw_DIR:PATH=/opt/ros/jazzy/share/rmw/cmake\n'}
+[0.658046] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.658074] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rmw_dds_common.\n'}
+[0.658103] (trajectory_generator) StdoutLine: {'line': b'rmw_dds_common_DIR:PATH=/opt/ros/jazzy/share/rmw_dds_common/cmake\n'}
+[0.658129] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.658155] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rmw_fastrtps_cpp.\n'}
+[0.658182] (trajectory_generator) StdoutLine: {'line': b'rmw_fastrtps_cpp_DIR:PATH=/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake\n'}
+[0.658209] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.658239] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rmw_fastrtps_shared_cpp.\n'}
+[0.658266] (trajectory_generator) StdoutLine: {'line': b'rmw_fastrtps_shared_cpp_DIR:PATH=/opt/ros/jazzy/share/rmw_fastrtps_shared_cpp/cmake\n'}
+[0.658293] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.658320] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rmw_implementation.\n'}
+[0.658347] (trajectory_generator) StdoutLine: {'line': b'rmw_implementation_DIR:PATH=/opt/ros/jazzy/share/rmw_implementation/cmake\n'}
+[0.658374] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.658402] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rmw_implementation_cmake.\n'}
+[0.658428] (trajectory_generator) StdoutLine: {'line': b'rmw_implementation_cmake_DIR:PATH=/opt/ros/jazzy/share/rmw_implementation_cmake/cmake\n'}
+[0.658454] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.658480] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosgraph_msgs.\n'}
+[0.658507] (trajectory_generator) StdoutLine: {'line': b'rosgraph_msgs_DIR:PATH=/opt/ros/jazzy/share/rosgraph_msgs/cmake\n'}
+[0.658534] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.658560] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_core_runtime.\n'}
+[0.658585] (trajectory_generator) StdoutLine: {'line': b'rosidl_core_runtime_DIR:PATH=/opt/ros/jazzy/share/rosidl_core_runtime/cmake\n'}
+[0.658611] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.658637] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_default_runtime.\n'}
+[0.658663] (trajectory_generator) StdoutLine: {'line': b'rosidl_default_runtime_DIR:PATH=/opt/ros/jazzy/share/rosidl_default_runtime/cmake\n'}
+[0.658690] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.658716] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_dynamic_typesupport.\n'}
+[0.658743] (trajectory_generator) StdoutLine: {'line': b'rosidl_dynamic_typesupport_DIR:PATH=/opt/ros/jazzy/share/rosidl_dynamic_typesupport/cmake\n'}
+[0.658772] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.658797] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_generator_c.\n'}
+[0.658824] (trajectory_generator) StdoutLine: {'line': b'rosidl_generator_c_DIR:PATH=/opt/ros/jazzy/share/rosidl_generator_c/cmake\n'}
+[0.658849] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.658875] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_generator_cpp.\n'}
+[0.658901] (trajectory_generator) StdoutLine: {'line': b'rosidl_generator_cpp_DIR:PATH=/opt/ros/jazzy/share/rosidl_generator_cpp/cmake\n'}
+[0.658926] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.658958] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_generator_type_description.\n'}
+[0.658986] (trajectory_generator) StdoutLine: {'line': b'rosidl_generator_type_description_DIR:PATH=/opt/ros/jazzy/share/rosidl_generator_type_description/cmake\n'}
+[0.659012] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.659039] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_runtime_c.\n'}
+[0.659064] (trajectory_generator) StdoutLine: {'line': b'rosidl_runtime_c_DIR:PATH=/opt/ros/jazzy/share/rosidl_runtime_c/cmake\n'}
+[0.659089] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.659114] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_runtime_cpp.\n'}
+[0.659141] (trajectory_generator) StdoutLine: {'line': b'rosidl_runtime_cpp_DIR:PATH=/opt/ros/jazzy/share/rosidl_runtime_cpp/cmake\n'}
+[0.659169] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.659197] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_typesupport_c.\n'}
+[0.659224] (trajectory_generator) StdoutLine: {'line': b'rosidl_typesupport_c_DIR:PATH=/opt/ros/jazzy/share/rosidl_typesupport_c/cmake\n'}
+[0.659253] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.659282] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_typesupport_cpp.\n'}
+[0.659308] (trajectory_generator) StdoutLine: {'line': b'rosidl_typesupport_cpp_DIR:PATH=/opt/ros/jazzy/share/rosidl_typesupport_cpp/cmake\n'}
+[0.659334] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.659361] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_typesupport_fastrtps_c.\n'}
+[0.659387] (trajectory_generator) StdoutLine: {'line': b'rosidl_typesupport_fastrtps_c_DIR:PATH=/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_c/cmake\n'}
+[0.659414] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.659440] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_typesupport_fastrtps_cpp.\n'}
+[0.659466] (trajectory_generator) StdoutLine: {'line': b'rosidl_typesupport_fastrtps_cpp_DIR:PATH=/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_cpp/cmake\n'}
+[0.659499] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.659526] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_typesupport_interface.\n'}
+[0.659554] (trajectory_generator) StdoutLine: {'line': b'rosidl_typesupport_interface_DIR:PATH=/opt/ros/jazzy/share/rosidl_typesupport_interface/cmake\n'}
+[0.659580] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.659605] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_typesupport_introspection_c.\n'}
+[0.659632] (trajectory_generator) StdoutLine: {'line': b'rosidl_typesupport_introspection_c_DIR:PATH=/opt/ros/jazzy/share/rosidl_typesupport_introspection_c/cmake\n'}
+[0.659658] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.659684] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for rosidl_typesupport_introspection_cpp.\n'}
+[0.659709] (trajectory_generator) StdoutLine: {'line': b'rosidl_typesupport_introspection_cpp_DIR:PATH=/opt/ros/jazzy/share/rosidl_typesupport_introspection_cpp/cmake\n'}
+[0.659740] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.659768] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for sensor_msgs.\n'}
+[0.659797] (trajectory_generator) StdoutLine: {'line': b'sensor_msgs_DIR:PATH=/opt/ros/jazzy/share/sensor_msgs/cmake\n'}
+[0.659823] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.659850] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for service_msgs.\n'}
+[0.659879] (trajectory_generator) StdoutLine: {'line': b'service_msgs_DIR:PATH=/opt/ros/jazzy/share/service_msgs/cmake\n'}
+[0.659906] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.659933] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for statistics_msgs.\n'}
+[0.659960] (trajectory_generator) StdoutLine: {'line': b'statistics_msgs_DIR:PATH=/opt/ros/jazzy/share/statistics_msgs/cmake\n'}
+[0.659987] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.660014] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for std_msgs.\n'}
+[0.660042] (trajectory_generator) StdoutLine: {'line': b'std_msgs_DIR:PATH=/opt/ros/jazzy/share/std_msgs/cmake\n'}
+[0.660070] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.660097] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for tf2.\n'}
+[0.660124] (trajectory_generator) StdoutLine: {'line': b'tf2_DIR:PATH=/opt/ros/jazzy/share/tf2/cmake\n'}
+[0.660151] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.660177] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for tf2_geometry_msgs.\n'}
+[0.660207] (trajectory_generator) StdoutLine: {'line': b'tf2_geometry_msgs_DIR:PATH=/opt/ros/jazzy/share/tf2_geometry_msgs/cmake\n'}
+[0.660237] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.660264] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for tf2_msgs.\n'}
+[0.660291] (trajectory_generator) StdoutLine: {'line': b'tf2_msgs_DIR:PATH=/opt/ros/jazzy/share/tf2_msgs/cmake\n'}
+[0.660319] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.660346] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for tf2_ros.\n'}
+[0.660382] (trajectory_generator) StdoutLine: {'line': b'tf2_ros_DIR:PATH=/opt/ros/jazzy/share/tf2_ros/cmake\n'}
+[0.660411] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.660437] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for tracetools.\n'}
+[0.660464] (trajectory_generator) StdoutLine: {'line': b'tracetools_DIR:PATH=/opt/ros/jazzy/share/tracetools/cmake\n'}
+[0.660491] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.660520] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for type_description_interfaces.\n'}
+[0.660547] (trajectory_generator) StdoutLine: {'line': b'type_description_interfaces_DIR:PATH=/opt/ros/jazzy/share/type_description_interfaces/cmake\n'}
+[0.660576] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.660604] (trajectory_generator) StdoutLine: {'line': b'// The directory containing a CMake configuration file for unique_identifier_msgs.\n'}
+[0.660631] (trajectory_generator) StdoutLine: {'line': b'unique_identifier_msgs_DIR:PATH=/opt/ros/jazzy/share/unique_identifier_msgs/cmake\n'}
+[0.660658] (trajectory_generator) StdoutLine: {'line': b'\n'}
+[0.660686] (trajectory_generator) CommandEnded: {'returncode': 0}
+[0.660888] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'build'}
+[0.660899] (trajectory_generator) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/d1c/ros2_ws/build/trajectory_generator', '--', '-j20', '-l20'], 'cwd': '/home/d1c/ros2_ws/build/trajectory_generator', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/d1c', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CONDA_PROMPT_MODIFIER': '(base)', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'd1c', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'codex_vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'DEBUG': 'release', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/d1c/ros2_ws/install/px4_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/home/d1c/acados/lib', 'ACADOS_SOURCE_DIR': '/home/d1c/acados', 'HOME': '/home/d1c', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '1', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-b554ff20-1.11-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'OPENAI_API_KEY': 'sk-yaYMCcAB7XKqUsAI3zz6TxOG9jONKtAVJC0nw3WPUDKBohn8', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'MANAGERPID': '3043', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3439', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', '_CONDA_ROOT': '/home/d1c/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4280', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'd1c', 'ROUTER_API_KEY': 'sk-GGwgR8k3yt4PXJFumWMMbKsnjVELj77ULnddeQLxZ10DDlCl', 'JOURNAL_STREAM': '9:25566', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'RUST_LOG': 'warn', 'USERNAME': 'd1c', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/home/d1c/.local/bin:/home/d1c/.codex/tmp/arg0/codex-arg0CDyW8S:/home/d1c/.local/bin:/home/d1c/miniconda3/bin:/home/d1c/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/d1c/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin:/home/d1c/.vscode/extensions/openai.chatgpt-26.616.51431-linux-x64/bin/linux-x86_64', 'SESSION_MANAGER': 'local/IBN-5100:@/tmp/.ICE-unix/3402,unix/IBN-5100:/tmp/.ICE-unix/3402', 'INVOCATION_ID': '68c3fe510fde4238a68482d27b688426', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/d1c/miniconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CODEX_THREAD_ID': '019f025f-7bab-7383-82a2-ecb622672ea4', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/d1c/ros2_ws/build/trajectory_generator', 'LC_ALL': 'C.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'VSCODE_CODE_CACHE_PATH': '/home/d1c/.config/Code/CachedData/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/d1c/miniconda3', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '4280'}), 'shell': False}
+[0.700823] (-) TimerEvent: {}
+[0.716664] (trajectory_generator) StdoutLine: {'line': b'[ 13%] Built target flight_tui_node\n'}
+[0.718204] (trajectory_generator) StdoutLine: {'line': b'[ 20%] Building CXX object CMakeFiles/xingying_transform_node.dir/src/xingying_transform_node.cpp.o\n'}
+[0.730790] (trajectory_generator) StdoutLine: {'line': b'[ 93%] Built target offboard_node\n'}
+[0.801017] (-) TimerEvent: {}
+[0.901290] (-) TimerEvent: {}
+[1.001458] (-) TimerEvent: {}
+[1.101742] (-) TimerEvent: {}
+[1.202042] (-) TimerEvent: {}
+[1.302369] (-) TimerEvent: {}
+[1.402651] (-) TimerEvent: {}
+[1.502892] (-) TimerEvent: {}
+[1.603061] (-) TimerEvent: {}
+[1.703257] (-) TimerEvent: {}
+[1.803403] (-) TimerEvent: {}
+[1.903564] (-) TimerEvent: {}
+[2.003726] (-) TimerEvent: {}
+[2.103906] (-) TimerEvent: {}
+[2.204087] (-) TimerEvent: {}
+[2.304269] (-) TimerEvent: {}
+[2.404441] (-) TimerEvent: {}
+[2.504617] (-) TimerEvent: {}
+[2.604790] (-) TimerEvent: {}
+[2.704990] (-) TimerEvent: {}
+[2.805186] (-) TimerEvent: {}
+[2.905363] (-) TimerEvent: {}
+[3.005534] (-) TimerEvent: {}
+[3.105701] (-) TimerEvent: {}
+[3.205873] (-) TimerEvent: {}
+[3.306110] (-) TimerEvent: {}
+[3.406399] (-) TimerEvent: {}
+[3.506583] (-) TimerEvent: {}
+[3.606866] (-) TimerEvent: {}
+[3.707053] (-) TimerEvent: {}
+[3.807224] (-) TimerEvent: {}
+[3.907428] (-) TimerEvent: {}
+[4.007603] (-) TimerEvent: {}
+[4.107866] (-) TimerEvent: {}
+[4.208113] (-) TimerEvent: {}
+[4.308423] (-) TimerEvent: {}
+[4.408704] (-) TimerEvent: {}
+[4.508873] (-) TimerEvent: {}
+[4.609035] (-) TimerEvent: {}
+[4.709288] (-) TimerEvent: {}
+[4.809559] (-) TimerEvent: {}
+[4.909904] (-) TimerEvent: {}
+[5.010118] (-) TimerEvent: {}
+[5.110394] (-) TimerEvent: {}
+[5.210654] (-) TimerEvent: {}
+[5.310862] (-) TimerEvent: {}
+[5.411115] (-) TimerEvent: {}
+[5.511426] (-) TimerEvent: {}
+[5.611587] (-) TimerEvent: {}
+[5.711779] (-) TimerEvent: {}
+[5.812139] (-) TimerEvent: {}
+[5.912404] (-) TimerEvent: {}
+[6.012634] (-) TimerEvent: {}
+[6.112790] (-) TimerEvent: {}
+[6.213058] (-) TimerEvent: {}
+[6.313400] (-) TimerEvent: {}
+[6.413675] (-) TimerEvent: {}
+[6.514021] (-) TimerEvent: {}
+[6.614274] (-) TimerEvent: {}
+[6.714523] (-) TimerEvent: {}
+[6.814678] (-) TimerEvent: {}
+[6.914835] (-) TimerEvent: {}
+[7.014994] (-) TimerEvent: {}
+[7.115152] (-) TimerEvent: {}
+[7.215291] (-) TimerEvent: {}
+[7.315448] (-) TimerEvent: {}
+[7.415603] (-) TimerEvent: {}
+[7.515763] (-) TimerEvent: {}
+[7.616008] (-) TimerEvent: {}
+[7.716335] (-) TimerEvent: {}
+[7.816525] (-) TimerEvent: {}
+[7.916710] (-) TimerEvent: {}
+[8.016948] (-) TimerEvent: {}
+[8.061163] (trajectory_generator) StdoutLine: {'line': b'[100%] Linking CXX executable xingying_transform_node\n'}
+[8.117042] (-) TimerEvent: {}
+[8.217208] (-) TimerEvent: {}
+[8.317405] (-) TimerEvent: {}
+[8.372225] (trajectory_generator) StdoutLine: {'line': b'[100%] Built target xingying_transform_node\n'}
+[8.379452] (trajectory_generator) CommandEnded: {'returncode': 0}
+[8.379773] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'install'}
+[8.385942] (trajectory_generator) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/d1c/ros2_ws/build/trajectory_generator'], 'cwd': '/home/d1c/ros2_ws/build/trajectory_generator', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/d1c', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CONDA_PROMPT_MODIFIER': '(base)', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'd1c', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'codex_vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'DEBUG': 'release', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/d1c/ros2_ws/install/px4_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/home/d1c/acados/lib', 'ACADOS_SOURCE_DIR': '/home/d1c/acados', 'HOME': '/home/d1c', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '1', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-b554ff20-1.11-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'OPENAI_API_KEY': 'sk-yaYMCcAB7XKqUsAI3zz6TxOG9jONKtAVJC0nw3WPUDKBohn8', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'MANAGERPID': '3043', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3439', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', '_CONDA_ROOT': '/home/d1c/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4280', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'd1c', 'ROUTER_API_KEY': 'sk-GGwgR8k3yt4PXJFumWMMbKsnjVELj77ULnddeQLxZ10DDlCl', 'JOURNAL_STREAM': '9:25566', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'RUST_LOG': 'warn', 'USERNAME': 'd1c', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/home/d1c/.local/bin:/home/d1c/.codex/tmp/arg0/codex-arg0CDyW8S:/home/d1c/.local/bin:/home/d1c/miniconda3/bin:/home/d1c/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/d1c/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin:/home/d1c/.vscode/extensions/openai.chatgpt-26.616.51431-linux-x64/bin/linux-x86_64', 'SESSION_MANAGER': 'local/IBN-5100:@/tmp/.ICE-unix/3402,unix/IBN-5100:/tmp/.ICE-unix/3402', 'INVOCATION_ID': '68c3fe510fde4238a68482d27b688426', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/d1c/miniconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CODEX_THREAD_ID': '019f025f-7bab-7383-82a2-ecb622672ea4', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/d1c/ros2_ws/build/trajectory_generator', 'LC_ALL': 'C.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'VSCODE_CODE_CACHE_PATH': '/home/d1c/.config/Code/CachedData/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/d1c/miniconda3', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '4280'}), 'shell': False}
+[8.391840] (trajectory_generator) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[8.392168] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/offboard_node\n'}
+[8.393011] (trajectory_generator) StdoutLine: {'line': b'-- Installing: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/xingying_transform_node\n'}
+[8.397837] (trajectory_generator) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/xingying_transform_node" to ""\n'}
+[8.398106] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/flight_tui_node\n'}
+[8.398195] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include\n'}
+[8.398332] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator\n'}
+[8.398368] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/control.h\n'}
+[8.398400] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/model_predictive_control.h\n'}
+[8.398430] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/trajectory_generator.h\n'}
+[8.398459] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/planner.h\n'}
+[8.398490] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch\n'}
+[8.398520] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/planner.launch.py\n'}
+[8.398549] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/__pycache__\n'}
+[8.398579] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/__pycache__/planner.launch.cpython-312.pyc\n'}
+[8.398609] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/__pycache__/xingying_bag.launch.cpython-313.pyc\n'}
+[8.398698] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/__pycache__/planner.launch.cpython-313.pyc\n'}
+[8.398733] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/xingying_bag.launch.py\n'}
+[8.398763] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//config\n'}
+[8.398792] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//config/config.yaml\n'}
+[8.398821] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/package_run_dependencies/trajectory_generator\n'}
+[8.398853] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/parent_prefix_path/trajectory_generator\n'}
+[8.398884] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/ament_prefix_path.sh\n'}
+[8.398913] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/ament_prefix_path.dsv\n'}
+[8.398941] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/path.sh\n'}
+[8.398969] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/path.dsv\n'}
+[8.398996] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.bash\n'}
+[8.399023] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.sh\n'}
+[8.399051] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.zsh\n'}
+[8.399080] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.dsv\n'}
+[8.399107] (trajectory_generator) StdoutLine: {'line': b'-- Installing: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.dsv\n'}
+[8.399134] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/packages/trajectory_generator\n'}
+[8.399181] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[8.399238] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[8.399269] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/trajectory_generatorConfig.cmake\n'}
+[8.399296] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/trajectory_generatorConfig-version.cmake\n'}
+[8.399320] (trajectory_generator) StdoutLine: {'line': b'-- Up-to-date: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.xml\n'}
+[8.399617] (trajectory_generator) CommandEnded: {'returncode': 0}
+[8.411787] (trajectory_generator) JobEnded: {'identifier': 'trajectory_generator', 'rc': 0}
+[8.412115] (-) EventReactorShutdown: {}

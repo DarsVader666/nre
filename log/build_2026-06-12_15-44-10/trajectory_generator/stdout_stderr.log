@@ -1,0 +1,9 @@
+[  7%] [32mBuilding CXX object CMakeFiles/xingying_transform_node.dir/src/xingying_transform_node.cpp.o[0m
+[ 92%] Built target offboard_node
+[01m[K/home/d1c/ros2_ws/src/trajectory_generator/src/xingying_transform_node.cpp:[m[K In constructor ‘[01m[KXingyingTransformNode::[01;32m[KXingyingTransformNode[m[K()[m[K’:
+[01m[K/home/d1c/ros2_ws/src/trajectory_generator/src/xingying_transform_node.cpp:52:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kx[m[K’ was not declared in this scope
+   52 |               [01;31m[Kx[m[K: 0.7812787890434265
+      |               [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/xingying_transform_node.dir/build.make:76：CMakeFiles/xingying_transform_node.dir/src/xingying_transform_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/xingying_transform_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

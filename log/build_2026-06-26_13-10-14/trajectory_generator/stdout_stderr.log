@@ -1,0 +1,3 @@
+[ 50%] Building CXX object CMakeFiles/flight_tui_node.dir/src/flight_tui_node.cpp.o
+[100%] Linking CXX executable flight_tui_node
+[100%] Built target flight_tui_node

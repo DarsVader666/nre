@@ -1,0 +1,177 @@
+[0.000000] (-) TimerEvent: {}
+[0.000119] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.000177] (trajectory_generator) JobQueued: {'identifier': 'trajectory_generator', 'dependencies': OrderedDict({'px4_msgs': '/home/d1c/ros2_ws/install/px4_msgs'})}
+[0.000695] (trajectory_generator) JobStarted: {'identifier': 'trajectory_generator'}
+[0.017635] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'cmake'}
+[0.018244] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'build'}
+[0.019109] (trajectory_generator) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/d1c/ros2_ws/build/trajectory_generator', '--', '-j20', '-l20'], 'cwd': '/home/d1c/ros2_ws/build/trajectory_generator', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'VSCODE_CWD': '/home/d1c', 'VSCODE_ESM_ENTRYPOINT': 'vs/workbench/api/node/extensionHostProcess', 'CONDA_PROMPT_MODIFIER': '(base)', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'd1c', 'CODEX_INTERNAL_ORIGINATOR_OVERRIDE': 'codex_vscode', 'VSCODE_NLS_CONFIG': '{"userLocale":"en-us","osLocale":"zh-cn","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'VSCODE_HANDLES_UNCAUGHT_ERRORS': 'true', 'XDG_SESSION_TYPE': 'x11', 'DEBUG': 'release', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/home/d1c/ros2_ws/install/px4_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/home/d1c/acados/lib', 'ACADOS_SOURCE_DIR': '/home/d1c/acados', 'HOME': '/home/d1c', 'CHROME_DESKTOP': 'code.desktop', 'CONDA_SHLVL': '1', 'DESKTOP_SESSION': 'ubuntu', 'VSCODE_IPC_HOOK': '/run/user/1000/vscode-b554ff20-1.11-main.sock', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'OPENAI_API_KEY': 'sk-yaYMCcAB7XKqUsAI3zz6TxOG9jONKtAVJC0nw3WPUDKBohn8', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'MANAGERPID': '3073', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3450', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': '', '_CONDA_ROOT': '/home/d1c/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '617603', 'VSCODE_CRASH_REPORTER_PROCESS_TYPE': 'extensionHost', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'd1c', 'ROUTER_API_KEY': 'sk-GGwgR8k3yt4PXJFumWMMbKsnjVELj77ULnddeQLxZ10DDlCl', 'JOURNAL_STREAM': '9:29029', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'RUST_LOG': 'warn', 'USERNAME': 'd1c', 'TERM': 'dumb', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/home/d1c/.local/bin:/home/d1c/.codex/tmp/arg0/codex-arg0p84eHs:/home/d1c/.local/bin:/home/d1c/miniconda3/bin:/home/d1c/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/d1c/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin:/home/d1c/.vscode/extensions/openai.chatgpt-26.602.71036-linux-x64/bin/linux-x86_64', 'SESSION_MANAGER': 'local/IBN-5100:@/tmp/.ICE-unix/3388,unix/IBN-5100:/tmp/.ICE-unix/3388', 'INVOCATION_ID': '6ccfbc3f643b4b40b7276965e21e4e93', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/d1c/miniconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'ELECTRON_RUN_AS_NODE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CODEX_THREAD_ID': '019eb024-6605-7293-8dd4-41fffb4ff313', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/d1c/ros2_ws/build/trajectory_generator', 'LC_ALL': 'C.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'VSCODE_CODE_CACHE_PATH': '/home/d1c/.config/Code/CachedData/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/d1c/miniconda3', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy', 'VSCODE_PID': '617603'}), 'shell': False}
+[0.099504] (-) TimerEvent: {}
+[0.106676] (trajectory_generator) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.199593] (-) TimerEvent: {}
+[0.299829] (-) TimerEvent: {}
+[0.400051] (-) TimerEvent: {}
+[0.435251] (trajectory_generator) StdoutLine: {'line': b'-- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.492655] (trajectory_generator) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.500128] (-) TimerEvent: {}
+[0.506673] (trajectory_generator) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.528412] (trajectory_generator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.550216] (trajectory_generator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.600293] (-) TimerEvent: {}
+[0.666959] (trajectory_generator) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.669644] (trajectory_generator) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.700395] (-) TimerEvent: {}
+[0.778753] (trajectory_generator) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.800514] (-) TimerEvent: {}
+[0.854227] (trajectory_generator) StdoutLine: {'line': b'-- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.868376] (trajectory_generator) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[0.884583] (trajectory_generator) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.7 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[0.900626] (-) TimerEvent: {}
+[0.912011] (trajectory_generator) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[0.936558] (trajectory_generator) StdoutLine: {'line': b'-- Found px4_msgs: 2.0.1 (/home/d1c/ros2_ws/install/px4_msgs/share/px4_msgs/cmake)\n'}
+[0.952702] (trajectory_generator) StdoutLine: {'line': b'-- Found tf2: 0.36.20 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[0.956505] (trajectory_generator) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.36.20 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)\n'}
+[0.961004] (trajectory_generator) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[0.962529] (trajectory_generator) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.000768] (-) TimerEvent: {}
+[1.101105] (-) TimerEvent: {}
+[1.201379] (-) TimerEvent: {}
+[1.204372] (trajectory_generator) StdoutLine: {'line': b'-- Configuring done (1.1s)\n'}
+[1.224394] (trajectory_generator) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.229563] (trajectory_generator) StdoutLine: {'line': b'-- Build files have been written to: /home/d1c/ros2_ws/build/trajectory_generator\n'}
+[1.301618] (-) TimerEvent: {}
+[1.331643] (trajectory_generator) StdoutLine: {'line': b'[ 18%] Building CXX object CMakeFiles/offboard_node.dir/src/model_predictive_control.cpp.o\n'}
+[1.331956] (trajectory_generator) StdoutLine: {'line': b'[ 18%] Building CXX object CMakeFiles/offboard_node.dir/src/control.cpp.o\n'}
+[1.332801] (trajectory_generator) StdoutLine: {'line': b'[ 27%] Building CXX object CMakeFiles/offboard_node.dir/src/planner.cpp.o\n'}
+[1.334241] (trajectory_generator) StdoutLine: {'line': b'[ 36%] Building CXX object CMakeFiles/offboard_node.dir/src/trajectory_generator.cpp.o\n'}
+[1.335854] (trajectory_generator) StdoutLine: {'line': b'[ 45%] Building CXX object CMakeFiles/offboard_node.dir/src/main.cpp.o\n'}
+[1.401772] (-) TimerEvent: {}
+[1.502130] (-) TimerEvent: {}
+[1.602386] (-) TimerEvent: {}
+[1.702705] (-) TimerEvent: {}
+[1.802932] (-) TimerEvent: {}
+[1.903209] (-) TimerEvent: {}
+[2.003536] (-) TimerEvent: {}
+[2.103797] (-) TimerEvent: {}
+[2.204060] (-) TimerEvent: {}
+[2.304416] (-) TimerEvent: {}
+[2.404651] (-) TimerEvent: {}
+[2.504886] (-) TimerEvent: {}
+[2.605237] (-) TimerEvent: {}
+[2.705463] (-) TimerEvent: {}
+[2.805755] (-) TimerEvent: {}
+[2.905974] (-) TimerEvent: {}
+[3.006275] (-) TimerEvent: {}
+[3.106531] (-) TimerEvent: {}
+[3.206850] (-) TimerEvent: {}
+[3.307195] (-) TimerEvent: {}
+[3.407443] (-) TimerEvent: {}
+[3.507801] (-) TimerEvent: {}
+[3.608028] (-) TimerEvent: {}
+[3.708245] (-) TimerEvent: {}
+[3.808488] (-) TimerEvent: {}
+[3.908720] (-) TimerEvent: {}
+[3.978699] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp: In constructor \xe2\x80\x98control::control()\xe2\x80\x99:\n'}
+[3.979102] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:12:41: error: no matching function for call to \xe2\x80\x98max(int, long int)\xe2\x80\x99\n'}
+[3.979244] (trajectory_generator) StderrLine: {'line': b'   12 |     xingying_average_samples_ = std::max(1, this->declare_parameter<int>("xingying_average_samples", 50));\n'}
+[3.979343] (trajectory_generator) StderrLine: {'line': b'      |                                 ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[3.979437] (trajectory_generator) StderrLine: {'line': b'In file included from /usr/include/c++/13/bits/stl_uninitialized.h:63,\n'}
+[3.979530] (trajectory_generator) StderrLine: {'line': b'                 from /usr/include/c++/13/memory:69,\n'}
+[3.979722] (trajectory_generator) StderrLine: {'line': b'                 from /opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:169,\n'}
+[3.979817] (trajectory_generator) StderrLine: {'line': b'                 from /home/d1c/ros2_ws/src/trajectory_generator/include/trajectory_generator/control.h:4,\n'}
+[3.979915] (trajectory_generator) StderrLine: {'line': b'                 from /home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:1:\n'}
+[3.980006] (trajectory_generator) StderrLine: {'line': b'/usr/include/c++/13/bits/stl_algobase.h:257:5: note: candidate: \xe2\x80\x98template<class _Tp> constexpr const _Tp& std::max(const _Tp&, const _Tp&)\xe2\x80\x99\n'}
+[3.980297] (trajectory_generator) StderrLine: {'line': b'  257 |     max(const _Tp& __a, const _Tp& __b)\n'}
+[3.980361] (trajectory_generator) StderrLine: {'line': b'      |     ^~~\n'}
+[3.980413] (trajectory_generator) StderrLine: {'line': b'/usr/include/c++/13/bits/stl_algobase.h:257:5: note:   template argument deduction/substitution failed:\n'}
+[3.980459] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:12:41: note:   deduced conflicting types for parameter \xe2\x80\x98const _Tp\xe2\x80\x99 (\xe2\x80\x98int\xe2\x80\x99 and \xe2\x80\x98long int\xe2\x80\x99)\n'}
+[3.980502] (trajectory_generator) StderrLine: {'line': b'   12 |     xingying_average_samples_ = std::max(1, this->declare_parameter<int>("xingying_average_samples", 50));\n'}
+[3.980538] (trajectory_generator) StderrLine: {'line': b'      |                                 ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[3.980574] (trajectory_generator) StderrLine: {'line': b'/usr/include/c++/13/bits/stl_algobase.h:303:5: note: candidate: \xe2\x80\x98template<class _Tp, class _Compare> constexpr const _Tp& std::max(const _Tp&, const _Tp&, _Compare)\xe2\x80\x99\n'}
+[3.980612] (trajectory_generator) StderrLine: {'line': b'  303 |     max(const _Tp& __a, const _Tp& __b, _Compare __comp)\n'}
+[3.980647] (trajectory_generator) StderrLine: {'line': b'      |     ^~~\n'}
+[3.980681] (trajectory_generator) StderrLine: {'line': b'/usr/include/c++/13/bits/stl_algobase.h:303:5: note:   template argument deduction/substitution failed:\n'}
+[3.980827] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:12:41: note:   deduced conflicting types for parameter \xe2\x80\x98const _Tp\xe2\x80\x99 (\xe2\x80\x98int\xe2\x80\x99 and \xe2\x80\x98long int\xe2\x80\x99)\n'}
+[3.980865] (trajectory_generator) StderrLine: {'line': b'   12 |     xingying_average_samples_ = std::max(1, this->declare_parameter<int>("xingying_average_samples", 50));\n'}
+[3.980913] (trajectory_generator) StderrLine: {'line': b'      |                                 ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[3.980948] (trajectory_generator) StderrLine: {'line': b'In file included from /usr/include/c++/13/algorithm:61,\n'}
+[3.980984] (trajectory_generator) StderrLine: {'line': b'                 from /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/list_parameters__struct.hpp:11,\n'}
+[3.981019] (trajectory_generator) StderrLine: {'line': b'                 from /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/list_parameters.hpp:7,\n'}
+[3.981053] (trajectory_generator) StderrLine: {'line': b'                 from /opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:21,\n'}
+[3.981089] (trajectory_generator) StderrLine: {'line': b'                 from /opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171:\n'}
+[3.981122] (trajectory_generator) StderrLine: {'line': b'/usr/include/c++/13/bits/stl_algo.h:5795:5: note: candidate: \xe2\x80\x98template<class _Tp> constexpr _Tp std::max(initializer_list<_Tp>)\xe2\x80\x99\n'}
+[3.981158] (trajectory_generator) StderrLine: {'line': b' 5795 |     max(initializer_list<_Tp> __l)\n'}
+[3.981194] (trajectory_generator) StderrLine: {'line': b'      |     ^~~\n'}
+[3.981228] (trajectory_generator) StderrLine: {'line': b'/usr/include/c++/13/bits/stl_algo.h:5795:5: note:   template argument deduction/substitution failed:\n'}
+[3.981261] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:12:41: note:   mismatched types \xe2\x80\x98std::initializer_list<_Tp>\xe2\x80\x99 and \xe2\x80\x98int\xe2\x80\x99\n'}
+[3.981295] (trajectory_generator) StderrLine: {'line': b'   12 |     xingying_average_samples_ = std::max(1, this->declare_parameter<int>("xingying_average_samples", 50));\n'}
+[3.981330] (trajectory_generator) StderrLine: {'line': b'      |                                 ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[3.981362] (trajectory_generator) StderrLine: {'line': b'/usr/include/c++/13/bits/stl_algo.h:5805:5: note: candidate: \xe2\x80\x98template<class _Tp, class _Compare> constexpr _Tp std::max(initializer_list<_Tp>, _Compare)\xe2\x80\x99\n'}
+[3.981397] (trajectory_generator) StderrLine: {'line': b' 5805 |     max(initializer_list<_Tp> __l, _Compare __comp)\n'}
+[3.981430] (trajectory_generator) StderrLine: {'line': b'      |     ^~~\n'}
+[3.981463] (trajectory_generator) StderrLine: {'line': b'/usr/include/c++/13/bits/stl_algo.h:5805:5: note:   template argument deduction/substitution failed:\n'}
+[3.981496] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:12:41: note:   mismatched types \xe2\x80\x98std::initializer_list<_Tp>\xe2\x80\x99 and \xe2\x80\x98int\xe2\x80\x99\n'}
+[3.981528] (trajectory_generator) StderrLine: {'line': b'   12 |     xingying_average_samples_ = std::max(1, this->declare_parameter<int>("xingying_average_samples", 50));\n'}
+[3.981562] (trajectory_generator) StderrLine: {'line': b'      |                                 ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[4.008819] (-) TimerEvent: {}
+[4.109077] (-) TimerEvent: {}
+[4.209220] (-) TimerEvent: {}
+[4.309408] (-) TimerEvent: {}
+[4.341014] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp: In member function \xe2\x80\x98bool control::getFuturePoint(double, Eigen::Vector3d&, Eigen::Vector3d&, Eigen::Vector3d&) const\xe2\x80\x99:\n'}
+[4.341228] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/src/control.cpp:642:26: warning: comparison of integer expressions of different signedness: \xe2\x80\x98size_t\xe2\x80\x99 {aka \xe2\x80\x98long unsigned int\xe2\x80\x99} and \xe2\x80\x98Eigen::EigenBase<Eigen::Matrix<double, -1, 1> >::Index\xe2\x80\x99 {aka \xe2\x80\x98long int\xe2\x80\x99} [-Wsign-compare]\n'}
+[4.341306] (trajectory_generator) StderrLine: {'line': b'  642 |     for (size_t j = 0; j < planner_ptr_->time.size(); ++j)\n'}
+[4.341363] (trajectory_generator) StderrLine: {'line': b'      |                        ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[4.409509] (-) TimerEvent: {}
+[4.509676] (-) TimerEvent: {}
+[4.609853] (-) TimerEvent: {}
+[4.710219] (-) TimerEvent: {}
+[4.810424] (-) TimerEvent: {}
+[4.910603] (-) TimerEvent: {}
+[5.010879] (-) TimerEvent: {}
+[5.111213] (-) TimerEvent: {}
+[5.211412] (-) TimerEvent: {}
+[5.311595] (-) TimerEvent: {}
+[5.411771] (-) TimerEvent: {}
+[5.511928] (-) TimerEvent: {}
+[5.612171] (-) TimerEvent: {}
+[5.712368] (-) TimerEvent: {}
+[5.812576] (-) TimerEvent: {}
+[5.912769] (-) TimerEvent: {}
+[6.012946] (-) TimerEvent: {}
+[6.113208] (-) TimerEvent: {}
+[6.213426] (-) TimerEvent: {}
+[6.313632] (-) TimerEvent: {}
+[6.413820] (-) TimerEvent: {}
+[6.514137] (-) TimerEvent: {}
+[6.614345] (-) TimerEvent: {}
+[6.714652] (-) TimerEvent: {}
+[6.814894] (-) TimerEvent: {}
+[6.915100] (-) TimerEvent: {}
+[7.015295] (-) TimerEvent: {}
+[7.115488] (-) TimerEvent: {}
+[7.215674] (-) TimerEvent: {}
+[7.315863] (-) TimerEvent: {}
+[7.416057] (-) TimerEvent: {}
+[7.516247] (-) TimerEvent: {}
+[7.616462] (-) TimerEvent: {}
+[7.716674] (-) TimerEvent: {}
+[7.816888] (-) TimerEvent: {}
+[7.917091] (-) TimerEvent: {}
+[8.017298] (-) TimerEvent: {}
+[8.117613] (-) TimerEvent: {}
+[8.217936] (-) TimerEvent: {}
+[8.318302] (-) TimerEvent: {}
+[8.418470] (-) TimerEvent: {}
+[8.518630] (-) TimerEvent: {}
+[8.618896] (-) TimerEvent: {}
+[8.719090] (-) TimerEvent: {}
+[8.819292] (-) TimerEvent: {}
+[8.919464] (-) TimerEvent: {}
+[9.019675] (-) TimerEvent: {}
+[9.119980] (-) TimerEvent: {}
+[9.220193] (-) TimerEvent: {}
+[9.283021] (trajectory_generator) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/offboard_node.dir/build.make:76: CMakeFiles/offboard_node.dir/src/control.cpp.o] Error 1\n'}
+[9.283509] (trajectory_generator) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/offboard_node.dir/all] Error 2\n'}
+[9.284146] (trajectory_generator) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[9.286856] (trajectory_generator) CommandEnded: {'returncode': 2}
+[9.306946] (trajectory_generator) JobEnded: {'identifier': 'trajectory_generator', 'rc': 2}
+[9.317682] (-) EventReactorShutdown: {}
