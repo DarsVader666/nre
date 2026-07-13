@@ -126,14 +126,14 @@ def create_ocp_solver():
     
     # Qe_mat = 2.0 * Q_mat  # 终端权重
 
-    Q_mat = np.diag([135.0,110.0,100.0,  # 位置权重
-                     3, 2.0,  17.0,   # 速度权重
-                     0.5,  0.5,  0.5])  # 姿态权重
+    Q_mat = np.diag([20.0, 20.0, 100.0,  # 位置权重
+                     15.0, 15.0, 17.0,   # 速度权重
+                     5.0, 5.0, 1.0])     # 姿态权重
     
     R_mat = np.diag([1.2,   # 推力权重
-                     6.3,  # roll rate权重
-                     6.3,  # pitch rate权重
-                     1.3])  # yaw rate权重
+                     15.0,  # roll rate权重
+                     15.0,  # pitch rate权重
+                     5.0])  # yaw rate权重
     
     Qe_mat = 2.0 * Q_mat  # 终端权重
     
@@ -167,10 +167,10 @@ def create_ocp_solver():
     # 推力约束
     mass = 2.0
     T_max = mass*9.81/0.7
-    T_min = T_max*0     # 2.08N (10%推力，防止死区)
+    T_min = T_max*0.1     # 2.08N (10%推力，防止死区)
     
     # 角速度约束
-    omega_max = 0.2  # rad/s
+    omega_max = 0.05  # rad/s
     
     ocp.constraints.lbu = np.array([T_min, -omega_max, -omega_max, -omega_max])
     ocp.constraints.ubu = np.array([T_max,  omega_max,  omega_max,  omega_max])

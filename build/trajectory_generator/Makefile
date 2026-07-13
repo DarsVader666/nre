@@ -198,56 +198,56 @@ trajectory_generator_uninstall/fast:
 .PHONY : trajectory_generator_uninstall/fast
 
 #=============================================================================
-# Target rules for targets named offboard_node
+# Target rules for targets named xingying_receiver
 
 # Build rule for target.
-offboard_node: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 offboard_node
-.PHONY : offboard_node
+xingying_receiver: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 xingying_receiver
+.PHONY : xingying_receiver
 
 # fast build rule for target.
-offboard_node/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/build
-.PHONY : offboard_node/fast
+xingying_receiver/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/xingying_receiver.dir/build.make CMakeFiles/xingying_receiver.dir/build
+.PHONY : xingying_receiver/fast
 
 #=============================================================================
-# Target rules for targets named xingying_transform_node
+# Target rules for targets named nmpc_node_core
 
 # Build rule for target.
-xingying_transform_node: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 xingying_transform_node
-.PHONY : xingying_transform_node
+nmpc_node_core: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nmpc_node_core
+.PHONY : nmpc_node_core
 
 # fast build rule for target.
-xingying_transform_node/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/xingying_transform_node.dir/build.make CMakeFiles/xingying_transform_node.dir/build
-.PHONY : xingying_transform_node/fast
+nmpc_node_core/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/build
+.PHONY : nmpc_node_core/fast
 
 #=============================================================================
-# Target rules for targets named mpc_probe_node
+# Target rules for targets named nmpc_real_node
 
 # Build rule for target.
-mpc_probe_node: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mpc_probe_node
-.PHONY : mpc_probe_node
+nmpc_real_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nmpc_real_node
+.PHONY : nmpc_real_node
 
 # fast build rule for target.
-mpc_probe_node/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/build
-.PHONY : mpc_probe_node/fast
+nmpc_real_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_real_node.dir/build.make CMakeFiles/nmpc_real_node.dir/build
+.PHONY : nmpc_real_node/fast
 
 #=============================================================================
-# Target rules for targets named mpc_axis_sitl_node
+# Target rules for targets named nmpc_gazebo_node
 
 # Build rule for target.
-mpc_axis_sitl_node: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mpc_axis_sitl_node
-.PHONY : mpc_axis_sitl_node
+nmpc_gazebo_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 nmpc_gazebo_node
+.PHONY : nmpc_gazebo_node
 
 # fast build rule for target.
-mpc_axis_sitl_node/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/build
-.PHONY : mpc_axis_sitl_node/fast
+nmpc_gazebo_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_gazebo_node.dir/build.make CMakeFiles/nmpc_gazebo_node.dir/build
+.PHONY : nmpc_gazebo_node/fast
 
 #=============================================================================
 # Target rules for targets named flight_tui_node
@@ -267,9 +267,7 @@ c_generated_code/acados_sim_solver_quadrotor_nmpc.o: c_generated_code/acados_sim
 
 # target to build an object file
 c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o
 .PHONY : c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o
 
 c_generated_code/acados_sim_solver_quadrotor_nmpc.i: c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i
@@ -277,9 +275,7 @@ c_generated_code/acados_sim_solver_quadrotor_nmpc.i: c_generated_code/acados_sim
 
 # target to preprocess a source file
 c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i
 .PHONY : c_generated_code/acados_sim_solver_quadrotor_nmpc.c.i
 
 c_generated_code/acados_sim_solver_quadrotor_nmpc.s: c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s
@@ -287,9 +283,7 @@ c_generated_code/acados_sim_solver_quadrotor_nmpc.s: c_generated_code/acados_sim
 
 # target to generate assembly for a file
 c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s
 .PHONY : c_generated_code/acados_sim_solver_quadrotor_nmpc.c.s
 
 c_generated_code/acados_solver_quadrotor_nmpc.o: c_generated_code/acados_solver_quadrotor_nmpc.c.o
@@ -297,9 +291,7 @@ c_generated_code/acados_solver_quadrotor_nmpc.o: c_generated_code/acados_solver_
 
 # target to build an object file
 c_generated_code/acados_solver_quadrotor_nmpc.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o
 .PHONY : c_generated_code/acados_solver_quadrotor_nmpc.c.o
 
 c_generated_code/acados_solver_quadrotor_nmpc.i: c_generated_code/acados_solver_quadrotor_nmpc.c.i
@@ -307,9 +299,7 @@ c_generated_code/acados_solver_quadrotor_nmpc.i: c_generated_code/acados_solver_
 
 # target to preprocess a source file
 c_generated_code/acados_solver_quadrotor_nmpc.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.i
 .PHONY : c_generated_code/acados_solver_quadrotor_nmpc.c.i
 
 c_generated_code/acados_solver_quadrotor_nmpc.s: c_generated_code/acados_solver_quadrotor_nmpc.c.s
@@ -317,9 +307,7 @@ c_generated_code/acados_solver_quadrotor_nmpc.s: c_generated_code/acados_solver_
 
 # target to generate assembly for a file
 c_generated_code/acados_solver_quadrotor_nmpc.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.s
 .PHONY : c_generated_code/acados_solver_quadrotor_nmpc.c.s
 
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.o: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o
@@ -327,9 +315,7 @@ c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.o: c_generated
 
 # target to build an object file
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o
 .PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o
 
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.i: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i
@@ -337,9 +323,7 @@ c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.i: c_generated
 
 # target to preprocess a source file
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i
 .PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.i
 
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.s: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s
@@ -347,9 +331,7 @@ c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.s: c_generated
 
 # target to generate assembly for a file
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s
 .PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.s
 
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.o: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o
@@ -357,9 +339,7 @@ c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.o: c_generated
 
 # target to build an object file
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o
 .PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o
 
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.i: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i
@@ -367,9 +347,7 @@ c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.i: c_generated
 
 # target to preprocess a source file
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i
 .PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.i
 
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.s: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s
@@ -377,9 +355,7 @@ c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.s: c_generated
 
 # target to generate assembly for a file
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s
 .PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.s
 
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.o: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o
@@ -387,9 +363,7 @@ c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.o: c_generate
 
 # target to build an object file
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o
 .PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o
 
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.i: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i
@@ -397,9 +371,7 @@ c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.i: c_generate
 
 # target to preprocess a source file
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i
 .PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.i
 
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.s: c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s
@@ -407,34 +379,56 @@ c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.s: c_generate
 
 # target to generate assembly for a file
 c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s
 .PHONY : c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.s
 
-src/control.o: src/control.cpp.o
-.PHONY : src/control.o
+src/communication_module.o: src/communication_module.cpp.o
+.PHONY : src/communication_module.o
 
 # target to build an object file
-src/control.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/control.cpp.o
-.PHONY : src/control.cpp.o
+src/communication_module.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/src/communication_module.cpp.o
+.PHONY : src/communication_module.cpp.o
 
-src/control.i: src/control.cpp.i
-.PHONY : src/control.i
+src/communication_module.i: src/communication_module.cpp.i
+.PHONY : src/communication_module.i
 
 # target to preprocess a source file
-src/control.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/control.cpp.i
-.PHONY : src/control.cpp.i
+src/communication_module.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/src/communication_module.cpp.i
+.PHONY : src/communication_module.cpp.i
 
-src/control.s: src/control.cpp.s
-.PHONY : src/control.s
+src/communication_module.s: src/communication_module.cpp.s
+.PHONY : src/communication_module.s
 
 # target to generate assembly for a file
-src/control.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/control.cpp.s
-.PHONY : src/control.cpp.s
+src/communication_module.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/src/communication_module.cpp.s
+.PHONY : src/communication_module.cpp.s
+
+src/coordinate_transform.o: src/coordinate_transform.cpp.o
+.PHONY : src/coordinate_transform.o
+
+# target to build an object file
+src/coordinate_transform.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/xingying_receiver.dir/build.make CMakeFiles/xingying_receiver.dir/src/coordinate_transform.cpp.o
+.PHONY : src/coordinate_transform.cpp.o
+
+src/coordinate_transform.i: src/coordinate_transform.cpp.i
+.PHONY : src/coordinate_transform.i
+
+# target to preprocess a source file
+src/coordinate_transform.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/xingying_receiver.dir/build.make CMakeFiles/xingying_receiver.dir/src/coordinate_transform.cpp.i
+.PHONY : src/coordinate_transform.cpp.i
+
+src/coordinate_transform.s: src/coordinate_transform.cpp.s
+.PHONY : src/coordinate_transform.s
+
+# target to generate assembly for a file
+src/coordinate_transform.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/xingying_receiver.dir/build.make CMakeFiles/xingying_receiver.dir/src/coordinate_transform.cpp.s
+.PHONY : src/coordinate_transform.cpp.s
 
 src/flight_tui_node.o: src/flight_tui_node.cpp.o
 .PHONY : src/flight_tui_node.o
@@ -460,38 +454,60 @@ src/flight_tui_node.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/flight_tui_node.dir/build.make CMakeFiles/flight_tui_node.dir/src/flight_tui_node.cpp.s
 .PHONY : src/flight_tui_node.cpp.s
 
-src/main.o: src/main.cpp.o
-.PHONY : src/main.o
+src/main_gazebo.o: src/main_gazebo.cpp.o
+.PHONY : src/main_gazebo.o
 
 # target to build an object file
-src/main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/main.cpp.o
-.PHONY : src/main.cpp.o
+src/main_gazebo.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_gazebo_node.dir/build.make CMakeFiles/nmpc_gazebo_node.dir/src/main_gazebo.cpp.o
+.PHONY : src/main_gazebo.cpp.o
 
-src/main.i: src/main.cpp.i
-.PHONY : src/main.i
+src/main_gazebo.i: src/main_gazebo.cpp.i
+.PHONY : src/main_gazebo.i
 
 # target to preprocess a source file
-src/main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/main.cpp.i
-.PHONY : src/main.cpp.i
+src/main_gazebo.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_gazebo_node.dir/build.make CMakeFiles/nmpc_gazebo_node.dir/src/main_gazebo.cpp.i
+.PHONY : src/main_gazebo.cpp.i
 
-src/main.s: src/main.cpp.s
-.PHONY : src/main.s
+src/main_gazebo.s: src/main_gazebo.cpp.s
+.PHONY : src/main_gazebo.s
 
 # target to generate assembly for a file
-src/main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/main.cpp.s
-.PHONY : src/main.cpp.s
+src/main_gazebo.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_gazebo_node.dir/build.make CMakeFiles/nmpc_gazebo_node.dir/src/main_gazebo.cpp.s
+.PHONY : src/main_gazebo.cpp.s
+
+src/main_real.o: src/main_real.cpp.o
+.PHONY : src/main_real.o
+
+# target to build an object file
+src/main_real.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_real_node.dir/build.make CMakeFiles/nmpc_real_node.dir/src/main_real.cpp.o
+.PHONY : src/main_real.cpp.o
+
+src/main_real.i: src/main_real.cpp.i
+.PHONY : src/main_real.i
+
+# target to preprocess a source file
+src/main_real.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_real_node.dir/build.make CMakeFiles/nmpc_real_node.dir/src/main_real.cpp.i
+.PHONY : src/main_real.cpp.i
+
+src/main_real.s: src/main_real.cpp.s
+.PHONY : src/main_real.s
+
+# target to generate assembly for a file
+src/main_real.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_real_node.dir/build.make CMakeFiles/nmpc_real_node.dir/src/main_real.cpp.s
+.PHONY : src/main_real.cpp.s
 
 src/model_predictive_control.o: src/model_predictive_control.cpp.o
 .PHONY : src/model_predictive_control.o
 
 # target to build an object file
 src/model_predictive_control.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/model_predictive_control.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/src/model_predictive_control.cpp.o
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/src/model_predictive_control.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/src/model_predictive_control.cpp.o
 .PHONY : src/model_predictive_control.cpp.o
 
 src/model_predictive_control.i: src/model_predictive_control.cpp.i
@@ -499,9 +515,7 @@ src/model_predictive_control.i: src/model_predictive_control.cpp.i
 
 # target to preprocess a source file
 src/model_predictive_control.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/model_predictive_control.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/src/model_predictive_control.cpp.i
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/src/model_predictive_control.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/src/model_predictive_control.cpp.i
 .PHONY : src/model_predictive_control.cpp.i
 
 src/model_predictive_control.s: src/model_predictive_control.cpp.s
@@ -509,65 +523,40 @@ src/model_predictive_control.s: src/model_predictive_control.cpp.s
 
 # target to generate assembly for a file
 src/model_predictive_control.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/model_predictive_control.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/src/model_predictive_control.cpp.s
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/src/model_predictive_control.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/src/model_predictive_control.cpp.s
 .PHONY : src/model_predictive_control.cpp.s
 
-src/mpc_axis_sitl_node.o: src/mpc_axis_sitl_node.cpp.o
-.PHONY : src/mpc_axis_sitl_node.o
+src/nmpc_node.o: src/nmpc_node.cpp.o
+.PHONY : src/nmpc_node.o
 
 # target to build an object file
-src/mpc_axis_sitl_node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/src/mpc_axis_sitl_node.cpp.o
-.PHONY : src/mpc_axis_sitl_node.cpp.o
+src/nmpc_node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/src/nmpc_node.cpp.o
+.PHONY : src/nmpc_node.cpp.o
 
-src/mpc_axis_sitl_node.i: src/mpc_axis_sitl_node.cpp.i
-.PHONY : src/mpc_axis_sitl_node.i
-
-# target to preprocess a source file
-src/mpc_axis_sitl_node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/src/mpc_axis_sitl_node.cpp.i
-.PHONY : src/mpc_axis_sitl_node.cpp.i
-
-src/mpc_axis_sitl_node.s: src/mpc_axis_sitl_node.cpp.s
-.PHONY : src/mpc_axis_sitl_node.s
-
-# target to generate assembly for a file
-src/mpc_axis_sitl_node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_axis_sitl_node.dir/build.make CMakeFiles/mpc_axis_sitl_node.dir/src/mpc_axis_sitl_node.cpp.s
-.PHONY : src/mpc_axis_sitl_node.cpp.s
-
-src/mpc_probe_node.o: src/mpc_probe_node.cpp.o
-.PHONY : src/mpc_probe_node.o
-
-# target to build an object file
-src/mpc_probe_node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/src/mpc_probe_node.cpp.o
-.PHONY : src/mpc_probe_node.cpp.o
-
-src/mpc_probe_node.i: src/mpc_probe_node.cpp.i
-.PHONY : src/mpc_probe_node.i
+src/nmpc_node.i: src/nmpc_node.cpp.i
+.PHONY : src/nmpc_node.i
 
 # target to preprocess a source file
-src/mpc_probe_node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/src/mpc_probe_node.cpp.i
-.PHONY : src/mpc_probe_node.cpp.i
+src/nmpc_node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/src/nmpc_node.cpp.i
+.PHONY : src/nmpc_node.cpp.i
 
-src/mpc_probe_node.s: src/mpc_probe_node.cpp.s
-.PHONY : src/mpc_probe_node.s
+src/nmpc_node.s: src/nmpc_node.cpp.s
+.PHONY : src/nmpc_node.s
 
 # target to generate assembly for a file
-src/mpc_probe_node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/mpc_probe_node.dir/build.make CMakeFiles/mpc_probe_node.dir/src/mpc_probe_node.cpp.s
-.PHONY : src/mpc_probe_node.cpp.s
+src/nmpc_node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_node_core.dir/build.make CMakeFiles/nmpc_node_core.dir/src/nmpc_node.cpp.s
+.PHONY : src/nmpc_node.cpp.s
 
 src/planner.o: src/planner.cpp.o
 .PHONY : src/planner.o
 
 # target to build an object file
 src/planner.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/planner.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_real_node.dir/build.make CMakeFiles/nmpc_real_node.dir/src/planner.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_gazebo_node.dir/build.make CMakeFiles/nmpc_gazebo_node.dir/src/planner.cpp.o
 .PHONY : src/planner.cpp.o
 
 src/planner.i: src/planner.cpp.i
@@ -575,7 +564,8 @@ src/planner.i: src/planner.cpp.i
 
 # target to preprocess a source file
 src/planner.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/planner.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_real_node.dir/build.make CMakeFiles/nmpc_real_node.dir/src/planner.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_gazebo_node.dir/build.make CMakeFiles/nmpc_gazebo_node.dir/src/planner.cpp.i
 .PHONY : src/planner.cpp.i
 
 src/planner.s: src/planner.cpp.s
@@ -583,7 +573,8 @@ src/planner.s: src/planner.cpp.s
 
 # target to generate assembly for a file
 src/planner.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/planner.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_real_node.dir/build.make CMakeFiles/nmpc_real_node.dir/src/planner.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_gazebo_node.dir/build.make CMakeFiles/nmpc_gazebo_node.dir/src/planner.cpp.s
 .PHONY : src/planner.cpp.s
 
 src/trajectory_generator.o: src/trajectory_generator.cpp.o
@@ -591,7 +582,8 @@ src/trajectory_generator.o: src/trajectory_generator.cpp.o
 
 # target to build an object file
 src/trajectory_generator.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/trajectory_generator.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_real_node.dir/build.make CMakeFiles/nmpc_real_node.dir/src/trajectory_generator.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_gazebo_node.dir/build.make CMakeFiles/nmpc_gazebo_node.dir/src/trajectory_generator.cpp.o
 .PHONY : src/trajectory_generator.cpp.o
 
 src/trajectory_generator.i: src/trajectory_generator.cpp.i
@@ -599,7 +591,8 @@ src/trajectory_generator.i: src/trajectory_generator.cpp.i
 
 # target to preprocess a source file
 src/trajectory_generator.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/trajectory_generator.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_real_node.dir/build.make CMakeFiles/nmpc_real_node.dir/src/trajectory_generator.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_gazebo_node.dir/build.make CMakeFiles/nmpc_gazebo_node.dir/src/trajectory_generator.cpp.i
 .PHONY : src/trajectory_generator.cpp.i
 
 src/trajectory_generator.s: src/trajectory_generator.cpp.s
@@ -607,32 +600,33 @@ src/trajectory_generator.s: src/trajectory_generator.cpp.s
 
 # target to generate assembly for a file
 src/trajectory_generator.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/offboard_node.dir/build.make CMakeFiles/offboard_node.dir/src/trajectory_generator.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_real_node.dir/build.make CMakeFiles/nmpc_real_node.dir/src/trajectory_generator.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/nmpc_gazebo_node.dir/build.make CMakeFiles/nmpc_gazebo_node.dir/src/trajectory_generator.cpp.s
 .PHONY : src/trajectory_generator.cpp.s
 
-src/xingying_transform_node.o: src/xingying_transform_node.cpp.o
-.PHONY : src/xingying_transform_node.o
+src/xingying_receiver.o: src/xingying_receiver.cpp.o
+.PHONY : src/xingying_receiver.o
 
 # target to build an object file
-src/xingying_transform_node.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/xingying_transform_node.dir/build.make CMakeFiles/xingying_transform_node.dir/src/xingying_transform_node.cpp.o
-.PHONY : src/xingying_transform_node.cpp.o
+src/xingying_receiver.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/xingying_receiver.dir/build.make CMakeFiles/xingying_receiver.dir/src/xingying_receiver.cpp.o
+.PHONY : src/xingying_receiver.cpp.o
 
-src/xingying_transform_node.i: src/xingying_transform_node.cpp.i
-.PHONY : src/xingying_transform_node.i
+src/xingying_receiver.i: src/xingying_receiver.cpp.i
+.PHONY : src/xingying_receiver.i
 
 # target to preprocess a source file
-src/xingying_transform_node.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/xingying_transform_node.dir/build.make CMakeFiles/xingying_transform_node.dir/src/xingying_transform_node.cpp.i
-.PHONY : src/xingying_transform_node.cpp.i
+src/xingying_receiver.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/xingying_receiver.dir/build.make CMakeFiles/xingying_receiver.dir/src/xingying_receiver.cpp.i
+.PHONY : src/xingying_receiver.cpp.i
 
-src/xingying_transform_node.s: src/xingying_transform_node.cpp.s
-.PHONY : src/xingying_transform_node.s
+src/xingying_receiver.s: src/xingying_receiver.cpp.s
+.PHONY : src/xingying_receiver.s
 
 # target to generate assembly for a file
-src/xingying_transform_node.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/xingying_transform_node.dir/build.make CMakeFiles/xingying_transform_node.dir/src/xingying_transform_node.cpp.s
-.PHONY : src/xingying_transform_node.cpp.s
+src/xingying_receiver.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/xingying_receiver.dir/build.make CMakeFiles/xingying_receiver.dir/src/xingying_receiver.cpp.s
+.PHONY : src/xingying_receiver.cpp.s
 
 # Help Target
 help:
@@ -650,10 +644,10 @@ help:
 	@echo "... trajectory_generator_uninstall"
 	@echo "... uninstall"
 	@echo "... flight_tui_node"
-	@echo "... mpc_axis_sitl_node"
-	@echo "... mpc_probe_node"
-	@echo "... offboard_node"
-	@echo "... xingying_transform_node"
+	@echo "... nmpc_gazebo_node"
+	@echo "... nmpc_node_core"
+	@echo "... nmpc_real_node"
+	@echo "... xingying_receiver"
 	@echo "... c_generated_code/acados_sim_solver_quadrotor_nmpc.o"
 	@echo "... c_generated_code/acados_sim_solver_quadrotor_nmpc.i"
 	@echo "... c_generated_code/acados_sim_solver_quadrotor_nmpc.s"
@@ -669,33 +663,36 @@ help:
 	@echo "... c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.o"
 	@echo "... c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.i"
 	@echo "... c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.s"
-	@echo "... src/control.o"
-	@echo "... src/control.i"
-	@echo "... src/control.s"
+	@echo "... src/communication_module.o"
+	@echo "... src/communication_module.i"
+	@echo "... src/communication_module.s"
+	@echo "... src/coordinate_transform.o"
+	@echo "... src/coordinate_transform.i"
+	@echo "... src/coordinate_transform.s"
 	@echo "... src/flight_tui_node.o"
 	@echo "... src/flight_tui_node.i"
 	@echo "... src/flight_tui_node.s"
-	@echo "... src/main.o"
-	@echo "... src/main.i"
-	@echo "... src/main.s"
+	@echo "... src/main_gazebo.o"
+	@echo "... src/main_gazebo.i"
+	@echo "... src/main_gazebo.s"
+	@echo "... src/main_real.o"
+	@echo "... src/main_real.i"
+	@echo "... src/main_real.s"
 	@echo "... src/model_predictive_control.o"
 	@echo "... src/model_predictive_control.i"
 	@echo "... src/model_predictive_control.s"
-	@echo "... src/mpc_axis_sitl_node.o"
-	@echo "... src/mpc_axis_sitl_node.i"
-	@echo "... src/mpc_axis_sitl_node.s"
-	@echo "... src/mpc_probe_node.o"
-	@echo "... src/mpc_probe_node.i"
-	@echo "... src/mpc_probe_node.s"
+	@echo "... src/nmpc_node.o"
+	@echo "... src/nmpc_node.i"
+	@echo "... src/nmpc_node.s"
 	@echo "... src/planner.o"
 	@echo "... src/planner.i"
 	@echo "... src/planner.s"
 	@echo "... src/trajectory_generator.o"
 	@echo "... src/trajectory_generator.i"
 	@echo "... src/trajectory_generator.s"
-	@echo "... src/xingying_transform_node.o"
-	@echo "... src/xingying_transform_node.i"
-	@echo "... src/xingying_transform_node.s"
+	@echo "... src/xingying_receiver.o"
+	@echo "... src/xingying_receiver.i"
+	@echo "... src/xingying_receiver.s"
 .PHONY : help
 
 

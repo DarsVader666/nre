@@ -29,7 +29,6 @@ class Metaclass_Wind(type):
     _TYPE_SUPPORT = None
 
     __constants = {
-        'MESSAGE_VERSION': 0,
     }
 
     @classmethod
@@ -58,22 +57,11 @@ class Metaclass_Wind(type):
         # the message class under "Data and other attributes defined here:"
         # as well as populate each message instance
         return {
-            'MESSAGE_VERSION': cls.__constants['MESSAGE_VERSION'],
         }
-
-    @property
-    def MESSAGE_VERSION(self):
-        """Message constant 'MESSAGE_VERSION'."""
-        return Metaclass_Wind.__constants['MESSAGE_VERSION']
 
 
 class Wind(metaclass=Metaclass_Wind):
-    """
-    Message class 'Wind'.
-
-    Constants:
-      MESSAGE_VERSION
-    """
+    """Message class 'Wind'."""
 
     __slots__ = [
         '_timestamp',

@@ -1,0 +1,1 @@
+/home/d1c/ros2_ws/src/trajectory_generator/include/trajectory_generator/nmpc_node.h

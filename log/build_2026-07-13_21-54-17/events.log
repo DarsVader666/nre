@@ -1,0 +1,424 @@
+[0.000000] (-) TimerEvent: {}
+[0.000088] (-) JobUnselected: {'identifier': 'px4_msgs'}
+[0.000409] (trajectory_generator) JobQueued: {'identifier': 'trajectory_generator', 'dependencies': OrderedDict({'px4_msgs': '/home/d1c/ros2_ws/install/px4_msgs'})}
+[0.000474] (trajectory_generator) JobStarted: {'identifier': 'trajectory_generator'}
+[0.011292] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'cmake'}
+[0.011712] (trajectory_generator) Command: {'cmd': ['/usr/bin/cmake', '/home/d1c/ros2_ws/src/trajectory_generator', '-DPython3_EXECUTABLE=/usr/bin/python3', '-DPYTHON_EXECUTABLE=/usr/bin/python3', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/d1c/ros2_ws/install/trajectory_generator'], 'cwd': '/home/d1c/ros2_ws/build/trajectory_generator', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator 终端终结者/3537-0-IBN-5100_TIME93563', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'd1c', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/d1c/ros2_ws/install/px4_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/home/d1c/acados/lib', 'ACADOS_SOURCE_DIR': '/home/d1c/acados', 'HOME': '/home/d1c', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/d1c/下载', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'OPENAI_API_KEY': 'sk-yaYMCcAB7XKqUsAI3zz6TxOG9jONKtAVJC0nw3WPUDKBohn8', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'MANAGERPID': '3157', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3537', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', '_CONDA_ROOT': '/home/d1c/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4361', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'd1c', 'ROUTER_API_KEY': 'sk-GGwgR8k3yt4PXJFumWMMbKsnjVELj77ULnddeQLxZ10DDlCl', 'JOURNAL_STREAM': '9:36145', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'd1c', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'WINDOWPATH': '2', 'PATH': '/home/d1c/.local/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/codex-path:/home/d1c/.local/bin:/home/d1c/.codex/tmp/arg0/codex-arg0jl9hCf:/home/d1c/.local/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/codex-path:/home/d1c/miniconda3/bin:/home/d1c/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/d1c/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin', 'SESSION_MANAGER': 'local/IBN-5100:@/tmp/.ICE-unix/3468,unix/IBN-5100:/tmp/.ICE-unix/3468', 'INVOCATION_ID': 'ae328d3ce1f6460bb3e2c1aeb303577b', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/d1c/miniconda3/bin/python', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:c4c2ea18-8ce6-4455-adce-afc24ba15072', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CODEX_THREAD_ID': '019f4caf-eaee-72e1-b252-ee8f780d9520', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/d1c/ros2_ws/build/trajectory_generator', 'LC_ALL': 'C.UTF-8', 'CODEX_MANAGED_PACKAGE_ROOT': '/home/d1c/.local/lib/node_modules/@openai/codex', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/d1c/miniconda3', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CODEX_MANAGED_BY_NPM': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.023548] (trajectory_generator) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.099767] (-) TimerEvent: {}
+[0.102790] (trajectory_generator) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[0.147168] (trajectory_generator) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.151139] (trajectory_generator) StdoutLine: {'line': b'-- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.169280] (trajectory_generator) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.174385] (trajectory_generator) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.180900] (trajectory_generator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.188727] (trajectory_generator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.199958] (-) TimerEvent: {}
+[0.224638] (trajectory_generator) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[0.225207] (trajectory_generator) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.261988] (trajectory_generator) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.293358] (trajectory_generator) StdoutLine: {'line': b'-- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[0.299658] (trajectory_generator) StdoutLine: {'line': b'-- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)\n'}
+[0.300034] (-) TimerEvent: {}
+[0.308115] (trajectory_generator) StdoutLine: {'line': b'-- Found nav_msgs: 5.3.7 (/opt/ros/jazzy/share/nav_msgs/cmake)\n'}
+[0.324026] (trajectory_generator) StdoutLine: {'line': b'-- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)\n'}
+[0.337858] (trajectory_generator) StdoutLine: {'line': b'-- Found mavros_msgs: 2.14.0 (/opt/ros/jazzy/share/mavros_msgs/cmake)\n'}
+[0.400234] (-) TimerEvent: {}
+[0.449160] (trajectory_generator) StdoutLine: {'line': b'-- Found px4_msgs: 2.0.1 (/home/d1c/ros2_ws/install/px4_msgs/share/px4_msgs/cmake)\n'}
+[0.457911] (trajectory_generator) StdoutLine: {'line': b'-- Found tf2: 0.36.20 (/opt/ros/jazzy/share/tf2/cmake)\n'}
+[0.460051] (trajectory_generator) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.36.20 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)\n'}
+[0.462157] (trajectory_generator) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)\n'}
+[0.463270] (trajectory_generator) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[0.500324] (-) TimerEvent: {}
+[0.600559] (-) TimerEvent: {}
+[0.601439] (trajectory_generator) StdoutLine: {'line': b'-- Configuring done (0.6s)\n'}
+[0.620158] (trajectory_generator) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[0.621315] (trajectory_generator) StderrLine: {'line': b'CMake Warning:\n'}
+[0.621469] (trajectory_generator) StderrLine: {'line': b'  Manually-specified variables were not used by the project:\n'}
+[0.621514] (trajectory_generator) StderrLine: {'line': b'\n'}
+[0.621549] (trajectory_generator) StderrLine: {'line': b'    PYTHON_EXECUTABLE\n'}
+[0.621581] (trajectory_generator) StderrLine: {'line': b'\n'}
+[0.621609] (trajectory_generator) StderrLine: {'line': b'\n'}
+[0.624903] (trajectory_generator) StdoutLine: {'line': b'-- Build files have been written to: /home/d1c/ros2_ws/build/trajectory_generator\n'}
+[0.631656] (trajectory_generator) CommandEnded: {'returncode': 0}
+[0.631880] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'build'}
+[0.631891] (trajectory_generator) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/d1c/ros2_ws/build/trajectory_generator', '--', '-j20', '-l20'], 'cwd': '/home/d1c/ros2_ws/build/trajectory_generator', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator 终端终结者/3537-0-IBN-5100_TIME93563', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'd1c', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/d1c/ros2_ws/install/px4_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/home/d1c/acados/lib', 'ACADOS_SOURCE_DIR': '/home/d1c/acados', 'HOME': '/home/d1c', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/d1c/下载', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'OPENAI_API_KEY': 'sk-yaYMCcAB7XKqUsAI3zz6TxOG9jONKtAVJC0nw3WPUDKBohn8', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'MANAGERPID': '3157', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3537', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', '_CONDA_ROOT': '/home/d1c/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4361', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'd1c', 'ROUTER_API_KEY': 'sk-GGwgR8k3yt4PXJFumWMMbKsnjVELj77ULnddeQLxZ10DDlCl', 'JOURNAL_STREAM': '9:36145', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'd1c', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'WINDOWPATH': '2', 'PATH': '/home/d1c/.local/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/codex-path:/home/d1c/.local/bin:/home/d1c/.codex/tmp/arg0/codex-arg0jl9hCf:/home/d1c/.local/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/codex-path:/home/d1c/miniconda3/bin:/home/d1c/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/d1c/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin', 'SESSION_MANAGER': 'local/IBN-5100:@/tmp/.ICE-unix/3468,unix/IBN-5100:/tmp/.ICE-unix/3468', 'INVOCATION_ID': 'ae328d3ce1f6460bb3e2c1aeb303577b', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/d1c/miniconda3/bin/python', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:c4c2ea18-8ce6-4455-adce-afc24ba15072', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CODEX_THREAD_ID': '019f4caf-eaee-72e1-b252-ee8f780d9520', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/d1c/ros2_ws/build/trajectory_generator', 'LC_ALL': 'C.UTF-8', 'CODEX_MANAGED_PACKAGE_ROOT': '/home/d1c/.local/lib/node_modules/@openai/codex', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/d1c/miniconda3', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CODEX_MANAGED_BY_NPM': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.667477] (trajectory_generator) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/xingying_receiver.dir/src/xingying_receiver.cpp.o\n'}
+[0.667621] (trajectory_generator) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/xingying_receiver.dir/src/coordinate_transform.cpp.o\n'}
+[0.667663] (trajectory_generator) StdoutLine: {'line': b'[ 13%] Building CXX object CMakeFiles/flight_tui_node.dir/src/flight_tui_node.cpp.o\n'}
+[0.700734] (-) TimerEvent: {}
+[0.800891] (-) TimerEvent: {}
+[0.901135] (-) TimerEvent: {}
+[1.001307] (-) TimerEvent: {}
+[1.101480] (-) TimerEvent: {}
+[1.201719] (-) TimerEvent: {}
+[1.301903] (-) TimerEvent: {}
+[1.402193] (-) TimerEvent: {}
+[1.502436] (-) TimerEvent: {}
+[1.602616] (-) TimerEvent: {}
+[1.702792] (-) TimerEvent: {}
+[1.802950] (-) TimerEvent: {}
+[1.903132] (-) TimerEvent: {}
+[2.003324] (-) TimerEvent: {}
+[2.103583] (-) TimerEvent: {}
+[2.203757] (-) TimerEvent: {}
+[2.304096] (-) TimerEvent: {}
+[2.404347] (-) TimerEvent: {}
+[2.504516] (-) TimerEvent: {}
+[2.604679] (-) TimerEvent: {}
+[2.704918] (-) TimerEvent: {}
+[2.805173] (-) TimerEvent: {}
+[2.905413] (-) TimerEvent: {}
+[3.005679] (-) TimerEvent: {}
+[3.105975] (-) TimerEvent: {}
+[3.206280] (-) TimerEvent: {}
+[3.306455] (-) TimerEvent: {}
+[3.406709] (-) TimerEvent: {}
+[3.507054] (-) TimerEvent: {}
+[3.607293] (-) TimerEvent: {}
+[3.707548] (-) TimerEvent: {}
+[3.807812] (-) TimerEvent: {}
+[3.908084] (-) TimerEvent: {}
+[4.008363] (-) TimerEvent: {}
+[4.108625] (-) TimerEvent: {}
+[4.208867] (-) TimerEvent: {}
+[4.309119] (-) TimerEvent: {}
+[4.409360] (-) TimerEvent: {}
+[4.509586] (-) TimerEvent: {}
+[4.609802] (-) TimerEvent: {}
+[4.710030] (-) TimerEvent: {}
+[4.810299] (-) TimerEvent: {}
+[4.910577] (-) TimerEvent: {}
+[5.010816] (-) TimerEvent: {}
+[5.110983] (-) TimerEvent: {}
+[5.211138] (-) TimerEvent: {}
+[5.311295] (-) TimerEvent: {}
+[5.411555] (-) TimerEvent: {}
+[5.511826] (-) TimerEvent: {}
+[5.612012] (-) TimerEvent: {}
+[5.712294] (-) TimerEvent: {}
+[5.812515] (-) TimerEvent: {}
+[5.912686] (-) TimerEvent: {}
+[6.012959] (-) TimerEvent: {}
+[6.113254] (-) TimerEvent: {}
+[6.213551] (-) TimerEvent: {}
+[6.230613] (trajectory_generator) StdoutLine: {'line': b'[ 18%] Linking CXX static library libxingying_receiver.a\n'}
+[6.313675] (-) TimerEvent: {}
+[6.345906] (trajectory_generator) StdoutLine: {'line': b'[ 18%] Built target xingying_receiver\n'}
+[6.360509] (trajectory_generator) StdoutLine: {'line': b'[ 27%] Building CXX object CMakeFiles/nmpc_node_core.dir/src/model_predictive_control.cpp.o\n'}
+[6.360828] (trajectory_generator) StdoutLine: {'line': b'[ 31%] Building CXX object CMakeFiles/nmpc_node_core.dir/src/communication_module.cpp.o\n'}
+[6.360891] (trajectory_generator) StdoutLine: {'line': b'[ 36%] Building C object CMakeFiles/nmpc_node_core.dir/c_generated_code/acados_sim_solver_quadrotor_nmpc.c.o\n'}
+[6.360938] (trajectory_generator) StdoutLine: {'line': b'[ 36%] Building CXX object CMakeFiles/nmpc_node_core.dir/src/nmpc_node.cpp.o\n'}
+[6.360984] (trajectory_generator) StdoutLine: {'line': b'[ 40%] Building C object CMakeFiles/nmpc_node_core.dir/c_generated_code/acados_solver_quadrotor_nmpc.c.o\n'}
+[6.361029] (trajectory_generator) StdoutLine: {'line': b'[ 45%] Building C object CMakeFiles/nmpc_node_core.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c.o\n'}
+[6.361397] (trajectory_generator) StdoutLine: {'line': b'[ 50%] Building C object CMakeFiles/nmpc_node_core.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c.o\n'}
+[6.361684] (trajectory_generator) StdoutLine: {'line': b'[ 54%] Building C object CMakeFiles/nmpc_node_core.dir/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c.o\n'}
+[6.377060] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c: In function \xe2\x80\x98quadrotor_nmpc_expl_ode_fun_f0\xe2\x80\x99:\n'}
+[6.377528] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:57:78: warning: unused parameter \xe2\x80\x98iw\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.377587] (trajectory_generator) StderrLine: {'line': b'   57 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[6.377634] (trajectory_generator) StderrLine: {'line': b'      |                                                                              ^\n'}
+[6.377683] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:57:95: warning: unused parameter \xe2\x80\x98w\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.377730] (trajectory_generator) StderrLine: {'line': b'   57 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[6.377776] (trajectory_generator) StderrLine: {'line': b'      |                                                                                               ^\n'}
+[6.377829] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:57:102: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.377880] (trajectory_generator) StderrLine: {'line': b'   57 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[6.377925] (trajectory_generator) StderrLine: {'line': b'      |                                                                                                  ~~~~^~~\n'}
+[6.377969] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c: In function \xe2\x80\x98quadrotor_nmpc_expl_ode_fun_init_mem\xe2\x80\x99:\n'}
+[6.378014] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:126:67: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.378058] (trajectory_generator) StderrLine: {'line': b'  126 | CASADI_SYMBOL_EXPORT int quadrotor_nmpc_expl_ode_fun_init_mem(int mem) {\n'}
+[6.378101] (trajectory_generator) StderrLine: {'line': b'      |                                                               ~~~~^~~\n'}
+[6.378154] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c: In function \xe2\x80\x98quadrotor_nmpc_expl_ode_fun_free_mem\xe2\x80\x99:\n'}
+[6.378197] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:130:68: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.378240] (trajectory_generator) StderrLine: {'line': b'  130 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_ode_fun_free_mem(int mem) {\n'}
+[6.378284] (trajectory_generator) StderrLine: {'line': b'      |                                                                ~~~~^~~\n'}
+[6.378331] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c: In function \xe2\x80\x98quadrotor_nmpc_expl_ode_fun_release\xe2\x80\x99:\n'}
+[6.378375] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_ode_fun.c:137:67: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.378418] (trajectory_generator) StderrLine: {'line': b'  137 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_ode_fun_release(int mem) {\n'}
+[6.378461] (trajectory_generator) StderrLine: {'line': b'      |                                                               ~~~~^~~\n'}
+[6.378504] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_adj_f0\xe2\x80\x99:\n'}
+[6.378546] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:62:78: warning: unused parameter \xe2\x80\x98iw\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.378590] (trajectory_generator) StderrLine: {'line': b'   62 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[6.378633] (trajectory_generator) StderrLine: {'line': b'      |                                                                              ^\n'}
+[6.378675] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:62:95: warning: unused parameter \xe2\x80\x98w\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.378720] (trajectory_generator) StderrLine: {'line': b'   62 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[6.378763] (trajectory_generator) StderrLine: {'line': b'      |                                                                                               ^\n'}
+[6.378806] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:62:102: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.378848] (trajectory_generator) StderrLine: {'line': b'   62 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[6.378896] (trajectory_generator) StderrLine: {'line': b'      |                                                                                                  ~~~~^~~\n'}
+[6.378939] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_adj_init_mem\xe2\x80\x99:\n'}
+[6.378982] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:205:67: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.379026] (trajectory_generator) StderrLine: {'line': b'  205 | CASADI_SYMBOL_EXPORT int quadrotor_nmpc_expl_vde_adj_init_mem(int mem) {\n'}
+[6.379069] (trajectory_generator) StderrLine: {'line': b'      |                                                               ~~~~^~~\n'}
+[6.379111] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_adj_free_mem\xe2\x80\x99:\n'}
+[6.379161] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:209:68: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.379207] (trajectory_generator) StderrLine: {'line': b'  209 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_vde_adj_free_mem(int mem) {\n'}
+[6.379254] (trajectory_generator) StderrLine: {'line': b'      |                                                                ~~~~^~~\n'}
+[6.379295] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_adj_release\xe2\x80\x99:\n'}
+[6.379339] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_adj.c:216:67: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.379382] (trajectory_generator) StderrLine: {'line': b'  216 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_vde_adj_release(int mem) {\n'}
+[6.379426] (trajectory_generator) StderrLine: {'line': b'      |                                                               ~~~~^~~\n'}
+[6.380784] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_forw_f0\xe2\x80\x99:\n'}
+[6.380897] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:64:78: warning: unused parameter \xe2\x80\x98iw\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.380955] (trajectory_generator) StderrLine: {'line': b'   64 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[6.381018] (trajectory_generator) StderrLine: {'line': b'      |                                                                              ^\n'}
+[6.381071] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:64:95: warning: unused parameter \xe2\x80\x98w\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.381130] (trajectory_generator) StderrLine: {'line': b'   64 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[6.381182] (trajectory_generator) StderrLine: {'line': b'      |                                                                                               ^\n'}
+[6.381234] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:64:102: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.381287] (trajectory_generator) StderrLine: {'line': b'   64 | static int casadi_f0(const casadi_real** arg, casadi_real** res, casadi_int* iw, casadi_real* w, int mem) {\n'}
+[6.381339] (trajectory_generator) StderrLine: {'line': b'      |                                                                                                  ~~~~^~~\n'}
+[6.381561] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_forw_init_mem\xe2\x80\x99:\n'}
+[6.381659] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:1074:68: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.381716] (trajectory_generator) StderrLine: {'line': b' 1074 | CASADI_SYMBOL_EXPORT int quadrotor_nmpc_expl_vde_forw_init_mem(int mem) {\n'}
+[6.381767] (trajectory_generator) StderrLine: {'line': b'      |                                                                ~~~~^~~\n'}
+[6.381815] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_forw_free_mem\xe2\x80\x99:\n'}
+[6.381871] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:1078:69: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.381920] (trajectory_generator) StderrLine: {'line': b' 1078 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_vde_forw_free_mem(int mem) {\n'}
+[6.381967] (trajectory_generator) StderrLine: {'line': b'      |                                                                 ~~~~^~~\n'}
+[6.382013] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c: In function \xe2\x80\x98quadrotor_nmpc_expl_vde_forw_release\xe2\x80\x99:\n'}
+[6.382064] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/quadrotor_nmpc_model/quadrotor_nmpc_expl_vde_forw.c:1085:68: warning: unused parameter \xe2\x80\x98mem\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.382112] (trajectory_generator) StderrLine: {'line': b' 1085 | CASADI_SYMBOL_EXPORT void quadrotor_nmpc_expl_vde_forw_release(int mem) {\n'}
+[6.382164] (trajectory_generator) StderrLine: {'line': b'      |                                                                ~~~~^~~\n'}
+[6.388884] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:279:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[6.389118] (trajectory_generator) StderrLine: {'line': b'  279 | };\n'}
+[6.389186] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[6.389237] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:284:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[6.389287] (trajectory_generator) StderrLine: {'line': b'  284 | };\n'}
+[6.389335] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[6.389382] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:289:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[6.389430] (trajectory_generator) StderrLine: {'line': b'  289 | };\n'}
+[6.389475] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[6.389522] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:294:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[6.389578] (trajectory_generator) StderrLine: {'line': b'  294 | };\n'}
+[6.389625] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[6.389669] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:299:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[6.389715] (trajectory_generator) StderrLine: {'line': b'  299 | };\n'}
+[6.389822] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[6.389865] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:304:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[6.389910] (trajectory_generator) StderrLine: {'line': b'  304 | };\n'}
+[6.389954] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[6.389998] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_sim_solver_quadrotor_nmpc.c:309:2: warning: ISO C does not allow extra \xe2\x80\x98;\xe2\x80\x99 outside of a function [-Wpedantic]\n'}
+[6.390043] (trajectory_generator) StderrLine: {'line': b'  309 | };\n'}
+[6.390091] (trajectory_generator) StderrLine: {'line': b'      |  ^\n'}
+[6.390142] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c: In function \xe2\x80\x98quadrotor_nmpc_acados_create_set_default_parameters\xe2\x80\x99:\n'}
+[6.390188] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:376:89: warning: unused parameter \xe2\x80\x98capsule\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.390234] (trajectory_generator) StderrLine: {'line': b'  376 | void quadrotor_nmpc_acados_create_set_default_parameters(quadrotor_nmpc_solver_capsule* capsule)\n'}
+[6.390279] (trajectory_generator) StderrLine: {'line': b'      |                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~\n'}
+[6.390651] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c: In function \xe2\x80\x98quadrotor_nmpc_acados_setup_nlp_in\xe2\x80\x99:\n'}
+[6.390732] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:395:9: warning: unused variable \xe2\x80\x98tmp_int\xe2\x80\x99 [-Wunused-variable]\n'}
+[6.390780] (trajectory_generator) StderrLine: {'line': b'  395 |     int tmp_int = 0;\n'}
+[6.390825] (trajectory_generator) StderrLine: {'line': b'      |         ^~~~~~~\n'}
+[6.391230] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c: In function \xe2\x80\x98quadrotor_nmpc_acados_create_set_opts\xe2\x80\x99:\n'}
+[6.391367] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:845:9: warning: unused variable \xe2\x80\x98ext_cost_num_hess\xe2\x80\x99 [-Wunused-variable]\n'}
+[6.391416] (trajectory_generator) StderrLine: {'line': b'  845 |     int ext_cost_num_hess = 0;\n'}
+[6.391460] (trajectory_generator) StderrLine: {'line': b'      |         ^~~~~~~~~~~~~~~~~\n'}
+[6.391988] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c: In function \xe2\x80\x98quadrotor_nmpc_acados_set_p_global_and_precompute_dependencies\xe2\x80\x99:\n'}
+[6.392378] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:1038:99: warning: unused parameter \xe2\x80\x98capsule\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.392447] (trajectory_generator) StderrLine: {'line': b' 1038 | int quadrotor_nmpc_acados_set_p_global_and_precompute_dependencies(quadrotor_nmpc_solver_capsule* capsule, double* data, int data_len)\n'}
+[6.392505] (trajectory_generator) StderrLine: {'line': b'      |                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~\n'}
+[6.392561] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:1038:116: warning: unused parameter \xe2\x80\x98data\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.392616] (trajectory_generator) StderrLine: {'line': b' 1038 | int quadrotor_nmpc_acados_set_p_global_and_precompute_dependencies(quadrotor_nmpc_solver_capsule* capsule, double* data, int data_len)\n'}
+[6.392708] (trajectory_generator) StderrLine: {'line': b'      |                                                                                                            ~~~~~~~~^~~~\n'}
+[6.392768] (trajectory_generator) StderrLine: {'line': b'/home/d1c/ros2_ws/src/trajectory_generator/c_generated_code/acados_solver_quadrotor_nmpc.c:1038:126: warning: unused parameter \xe2\x80\x98data_len\xe2\x80\x99 [-Wunused-parameter]\n'}
+[6.392819] (trajectory_generator) StderrLine: {'line': b' 1038 | int quadrotor_nmpc_acados_set_p_global_and_precompute_dependencies(quadrotor_nmpc_solver_capsule* capsule, double* data, int data_len)\n'}
+[6.392871] (trajectory_generator) StderrLine: {'line': b'      |                                                                                                                          ~~~~^~~~~~~~\n'}
+[6.413764] (-) TimerEvent: {}
+[6.513934] (-) TimerEvent: {}
+[6.614138] (-) TimerEvent: {}
+[6.714428] (-) TimerEvent: {}
+[6.814620] (-) TimerEvent: {}
+[6.914923] (-) TimerEvent: {}
+[7.015130] (-) TimerEvent: {}
+[7.115445] (-) TimerEvent: {}
+[7.215834] (-) TimerEvent: {}
+[7.316155] (-) TimerEvent: {}
+[7.416521] (-) TimerEvent: {}
+[7.516838] (-) TimerEvent: {}
+[7.617162] (-) TimerEvent: {}
+[7.648882] (trajectory_generator) StdoutLine: {'line': b'[ 59%] Linking CXX executable flight_tui_node\n'}
+[7.717340] (-) TimerEvent: {}
+[7.817531] (-) TimerEvent: {}
+[7.917750] (-) TimerEvent: {}
+[8.018079] (-) TimerEvent: {}
+[8.035177] (trajectory_generator) StdoutLine: {'line': b'[ 59%] Built target flight_tui_node\n'}
+[8.118332] (-) TimerEvent: {}
+[8.218646] (-) TimerEvent: {}
+[8.318919] (-) TimerEvent: {}
+[8.419130] (-) TimerEvent: {}
+[8.519318] (-) TimerEvent: {}
+[8.619495] (-) TimerEvent: {}
+[8.719683] (-) TimerEvent: {}
+[8.819865] (-) TimerEvent: {}
+[8.920151] (-) TimerEvent: {}
+[9.020351] (-) TimerEvent: {}
+[9.120670] (-) TimerEvent: {}
+[9.220960] (-) TimerEvent: {}
+[9.321272] (-) TimerEvent: {}
+[9.421545] (-) TimerEvent: {}
+[9.521853] (-) TimerEvent: {}
+[9.622104] (-) TimerEvent: {}
+[9.722408] (-) TimerEvent: {}
+[9.822595] (-) TimerEvent: {}
+[9.922904] (-) TimerEvent: {}
+[10.023202] (-) TimerEvent: {}
+[10.123472] (-) TimerEvent: {}
+[10.223622] (-) TimerEvent: {}
+[10.323777] (-) TimerEvent: {}
+[10.424056] (-) TimerEvent: {}
+[10.524302] (-) TimerEvent: {}
+[10.624605] (-) TimerEvent: {}
+[10.724809] (-) TimerEvent: {}
+[10.825092] (-) TimerEvent: {}
+[10.925287] (-) TimerEvent: {}
+[11.025477] (-) TimerEvent: {}
+[11.125762] (-) TimerEvent: {}
+[11.226056] (-) TimerEvent: {}
+[11.326301] (-) TimerEvent: {}
+[11.426485] (-) TimerEvent: {}
+[11.526760] (-) TimerEvent: {}
+[11.627036] (-) TimerEvent: {}
+[11.727291] (-) TimerEvent: {}
+[11.827476] (-) TimerEvent: {}
+[11.927721] (-) TimerEvent: {}
+[12.027891] (-) TimerEvent: {}
+[12.128099] (-) TimerEvent: {}
+[12.228298] (-) TimerEvent: {}
+[12.280760] (trajectory_generator) StdoutLine: {'line': b'[ 63%] Linking CXX static library libnmpc_node_core.a\n'}
+[12.328401] (-) TimerEvent: {}
+[12.404126] (trajectory_generator) StdoutLine: {'line': b'[ 63%] Built target nmpc_node_core\n'}
+[12.419061] (trajectory_generator) StdoutLine: {'line': b'[ 81%] Building CXX object CMakeFiles/nmpc_real_node.dir/src/main_real.cpp.o\n'}
+[12.419235] (trajectory_generator) StdoutLine: {'line': b'[ 86%] Building CXX object CMakeFiles/nmpc_real_node.dir/src/trajectory_generator.cpp.o\n'}
+[12.419286] (trajectory_generator) StdoutLine: {'line': b'[ 86%] Building CXX object CMakeFiles/nmpc_gazebo_node.dir/src/planner.cpp.o\n'}
+[12.419329] (trajectory_generator) StdoutLine: {'line': b'[ 81%] Building CXX object CMakeFiles/nmpc_gazebo_node.dir/src/main_gazebo.cpp.o\n'}
+[12.419369] (trajectory_generator) StdoutLine: {'line': b'[ 81%] Building CXX object CMakeFiles/nmpc_real_node.dir/src/planner.cpp.o\n'}
+[12.419413] (trajectory_generator) StdoutLine: {'line': b'[ 90%] Building CXX object CMakeFiles/nmpc_gazebo_node.dir/src/trajectory_generator.cpp.o\n'}
+[12.428495] (-) TimerEvent: {}
+[12.528800] (-) TimerEvent: {}
+[12.629092] (-) TimerEvent: {}
+[12.729399] (-) TimerEvent: {}
+[12.829584] (-) TimerEvent: {}
+[12.929773] (-) TimerEvent: {}
+[13.030022] (-) TimerEvent: {}
+[13.130195] (-) TimerEvent: {}
+[13.230392] (-) TimerEvent: {}
+[13.330574] (-) TimerEvent: {}
+[13.430771] (-) TimerEvent: {}
+[13.531099] (-) TimerEvent: {}
+[13.631311] (-) TimerEvent: {}
+[13.731520] (-) TimerEvent: {}
+[13.831736] (-) TimerEvent: {}
+[13.931932] (-) TimerEvent: {}
+[14.032156] (-) TimerEvent: {}
+[14.132483] (-) TimerEvent: {}
+[14.232702] (-) TimerEvent: {}
+[14.332924] (-) TimerEvent: {}
+[14.433165] (-) TimerEvent: {}
+[14.533377] (-) TimerEvent: {}
+[14.633583] (-) TimerEvent: {}
+[14.733818] (-) TimerEvent: {}
+[14.834089] (-) TimerEvent: {}
+[14.934340] (-) TimerEvent: {}
+[15.034536] (-) TimerEvent: {}
+[15.134741] (-) TimerEvent: {}
+[15.235103] (-) TimerEvent: {}
+[15.335481] (-) TimerEvent: {}
+[15.435701] (-) TimerEvent: {}
+[15.535905] (-) TimerEvent: {}
+[15.636226] (-) TimerEvent: {}
+[15.736457] (-) TimerEvent: {}
+[15.836688] (-) TimerEvent: {}
+[15.937000] (-) TimerEvent: {}
+[16.037335] (-) TimerEvent: {}
+[16.137543] (-) TimerEvent: {}
+[16.237738] (-) TimerEvent: {}
+[16.338020] (-) TimerEvent: {}
+[16.438198] (-) TimerEvent: {}
+[16.538444] (-) TimerEvent: {}
+[16.638640] (-) TimerEvent: {}
+[16.738855] (-) TimerEvent: {}
+[16.839035] (-) TimerEvent: {}
+[16.939228] (-) TimerEvent: {}
+[17.039502] (-) TimerEvent: {}
+[17.139694] (-) TimerEvent: {}
+[17.239995] (-) TimerEvent: {}
+[17.340201] (-) TimerEvent: {}
+[17.440413] (-) TimerEvent: {}
+[17.540617] (-) TimerEvent: {}
+[17.640821] (-) TimerEvent: {}
+[17.741030] (-) TimerEvent: {}
+[17.841208] (-) TimerEvent: {}
+[17.941506] (-) TimerEvent: {}
+[18.041709] (-) TimerEvent: {}
+[18.142005] (-) TimerEvent: {}
+[18.242335] (-) TimerEvent: {}
+[18.342551] (-) TimerEvent: {}
+[18.442829] (-) TimerEvent: {}
+[18.543141] (-) TimerEvent: {}
+[18.643474] (-) TimerEvent: {}
+[18.743752] (-) TimerEvent: {}
+[18.844053] (-) TimerEvent: {}
+[18.944351] (-) TimerEvent: {}
+[19.044544] (-) TimerEvent: {}
+[19.144742] (-) TimerEvent: {}
+[19.245039] (-) TimerEvent: {}
+[19.345299] (-) TimerEvent: {}
+[19.445583] (-) TimerEvent: {}
+[19.525549] (trajectory_generator) StdoutLine: {'line': b'[ 95%] Linking CXX executable nmpc_real_node\n'}
+[19.545743] (-) TimerEvent: {}
+[19.622509] (trajectory_generator) StdoutLine: {'line': b'[100%] Linking CXX executable nmpc_gazebo_node\n'}
+[19.645839] (-) TimerEvent: {}
+[19.746153] (-) TimerEvent: {}
+[19.846433] (-) TimerEvent: {}
+[19.946776] (-) TimerEvent: {}
+[20.047065] (-) TimerEvent: {}
+[20.133532] (trajectory_generator) StdoutLine: {'line': b'[100%] Built target nmpc_gazebo_node\n'}
+[20.147152] (-) TimerEvent: {}
+[20.155406] (trajectory_generator) StdoutLine: {'line': b'[100%] Built target nmpc_real_node\n'}
+[20.163227] (trajectory_generator) CommandEnded: {'returncode': 0}
+[20.163734] (trajectory_generator) JobProgress: {'identifier': 'trajectory_generator', 'progress': 'install'}
+[20.169376] (trajectory_generator) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/d1c/ros2_ws/build/trajectory_generator'], 'cwd': '/home/d1c/ros2_ws/build/trajectory_generator', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator 终端终结者/3537-0-IBN-5100_TIME93563', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'CODEX_CI': '1', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'd1c', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/d1c/ros2_ws/install/px4_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/home/d1c/acados/lib', 'ACADOS_SOURCE_DIR': '/home/d1c/acados', 'HOME': '/home/d1c', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/d1c/下载', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'OPENAI_API_KEY': 'sk-yaYMCcAB7XKqUsAI3zz6TxOG9jONKtAVJC0nw3WPUDKBohn8', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'PAGER': 'cat', 'MANAGERPID': '3157', 'LC_CTYPE': 'C.UTF-8', 'SYSTEMD_EXEC_PID': '3537', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'NO_COLOR': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', '_CE_M': '', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator23558193cd9818af7fe4d2c2f5bd9d00f', '_CONDA_ROOT': '/home/d1c/miniconda3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4361', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'd1c', 'ROUTER_API_KEY': 'sk-GGwgR8k3yt4PXJFumWMMbKsnjVELj77ULnddeQLxZ10DDlCl', 'JOURNAL_STREAM': '9:36145', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'd1c', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'WINDOWPATH': '2', 'PATH': '/home/d1c/.local/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/codex-path:/home/d1c/.local/bin:/home/d1c/.codex/tmp/arg0/codex-arg0jl9hCf:/home/d1c/.local/lib/node_modules/@openai/codex/node_modules/@openai/codex-linux-x64/vendor/x86_64-unknown-linux-musl/codex-path:/home/d1c/miniconda3/bin:/home/d1c/miniconda3/condabin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/d1c/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin', 'SESSION_MANAGER': 'local/IBN-5100:@/tmp/.ICE-unix/3468,unix/IBN-5100:/tmp/.ICE-unix/3468', 'INVOCATION_ID': 'ae328d3ce1f6460bb3e2c1aeb303577b', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':1', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=fcitx', 'GH_PAGER': 'cat', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/d1c/miniconda3/bin/python', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:c4c2ea18-8ce6-4455-adce-afc24ba15072', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', 'CODEX_THREAD_ID': '019f4caf-eaee-72e1-b252-ee8f780d9520', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', '_CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'GIT_PAGER': 'cat', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/d1c/ros2_ws/build/trajectory_generator', 'LC_ALL': 'C.UTF-8', 'CODEX_MANAGED_PACKAGE_ROOT': '/home/d1c/.local/lib/node_modules/@openai/codex', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/d1c/miniconda3/bin/conda', 'CLUTTER_IM_MODULE': 'xim', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'QTWEBENGINE_DICTIONARIES_PATH': '/usr/share/hunspell-bdic/', 'PYTHONPATH': '/home/d1c/ros2_ws/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/d1c/miniconda3', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CODEX_MANAGED_BY_NPM': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/d1c/ros2_ws/install/px4_msgs:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[20.174701] (trajectory_generator) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[20.175012] (trajectory_generator) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[20.175309] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/libxingying_receiver.a\n'}
+[20.181074] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/libnmpc_node_core.a\n'}
+[20.186775] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/nmpc_real_node\n'}
+[20.192465] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/nmpc_gazebo_node\n'}
+[20.197935] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/flight_tui_node\n'}
+[20.203627] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/communication_module.h\n'}
+[20.209001] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/coordinate_transform.h\n'}
+[20.214057] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/model_predictive_control.h\n'}
+[20.219003] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/nmpc_node.h\n'}
+[20.224229] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/planner.h\n'}
+[20.229405] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/trajectory_generator.h\n'}
+[20.234728] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/xingying_receiver.h\n'}
+[20.240030] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/mavros_px4_no_home.launch.xml\n'}
+[20.245619] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/nmpc_gazebo.launch.py\n'}
+[20.247206] (-) TimerEvent: {}
+[20.251475] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/nmpc_gazebo_gui.launch.py\n'}
+[20.256945] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/planner.launch.py\n'}
+[20.262047] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/xingying_bag.launch.py\n'}
+[20.267386] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//config/config.yaml\n'}
+[20.272616] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//config/mavros_px4_no_home_pluginlists.yaml\n'}
+[20.277843] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//worlds/default_10x.sdf\n'}
+[20.282882] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/plot_3d_trajectory.py\n'}
+[20.288276] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/package_run_dependencies/trajectory_generator\n'}
+[20.293582] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/parent_prefix_path/trajectory_generator\n'}
+[20.298960] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/ament_prefix_path.sh\n'}
+[20.304164] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/ament_prefix_path.dsv\n'}
+[20.309228] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/path.sh\n'}
+[20.314345] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/path.dsv\n'}
+[20.319724] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.bash\n'}
+[20.325000] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.sh\n'}
+[20.330050] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.zsh\n'}
+[20.335514] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.dsv\n'}
+[20.340679] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.dsv\n'}
+[20.345967] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/packages/trajectory_generator\n'}
+[20.347287] (-) TimerEvent: {}
+[20.351164] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[20.356185] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[20.361296] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/trajectory_generatorConfig.cmake\n'}
+[20.366673] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/trajectory_generatorConfig-version.cmake\n'}
+[20.371784] (trajectory_generator) StdoutLine: {'line': b'-- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.xml\n'}
+[20.378175] (trajectory_generator) CommandEnded: {'returncode': 0}
+[20.387638] (trajectory_generator) JobEnded: {'identifier': 'trajectory_generator', 'rc': 0}
+[20.388177] (-) EventReactorShutdown: {}

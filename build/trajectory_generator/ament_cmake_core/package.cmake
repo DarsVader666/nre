@@ -5,7 +5,7 @@ set(trajectory_generator_BUILD_DEPENDS "rclcpp" "std_msgs" "geometry_msgs" "nav_
 set(trajectory_generator_BUILDTOOL_DEPENDS "ament_cmake")
 set(trajectory_generator_BUILD_EXPORT_DEPENDS "rclcpp" "std_msgs" "geometry_msgs" "nav_msgs" "mavros_msgs" "px4_msgs" "tf2" "tf2_geometry_msgs" "eigen")
 set(trajectory_generator_BUILDTOOL_EXPORT_DEPENDS )
-set(trajectory_generator_EXEC_DEPENDS "rclcpp" "std_msgs" "geometry_msgs" "nav_msgs" "mavros_msgs" "px4_msgs" "tf2" "tf2_geometry_msgs" "eigen")
+set(trajectory_generator_EXEC_DEPENDS "ros_gz_bridge" "rclcpp" "std_msgs" "geometry_msgs" "nav_msgs" "mavros_msgs" "px4_msgs" "tf2" "tf2_geometry_msgs" "eigen")
 set(trajectory_generator_TEST_DEPENDS )
 set(trajectory_generator_GROUP_DEPENDS )
 set(trajectory_generator_MEMBER_OF_GROUPS )

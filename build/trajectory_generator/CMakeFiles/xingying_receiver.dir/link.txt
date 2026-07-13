@@ -1,0 +1,2 @@
+/usr/bin/ar qc libxingying_receiver.a CMakeFiles/xingying_receiver.dir/src/xingying_receiver.cpp.o CMakeFiles/xingying_receiver.dir/src/coordinate_transform.cpp.o
+/usr/bin/ranlib libxingying_receiver.a

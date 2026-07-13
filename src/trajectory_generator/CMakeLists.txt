@@ -41,86 +41,72 @@ file(GLOB_RECURSE ACADOS_GEN_SRCS
 )
 list(FILTER ACADOS_GEN_SRCS EXCLUDE REGEX ".*main.*\\.c$")
 
-# 可执行文件
-add_executable(offboard_node
-  src/control.cpp
+add_library(xingying_receiver
+  src/xingying_receiver.cpp
+  src/coordinate_transform.cpp
+)
+
+add_library(nmpc_node_core
+  src/nmpc_node.cpp
+  src/communication_module.cpp
   src/model_predictive_control.cpp
+  ${ACADOS_GEN_SRCS}
+)
+
+add_executable(nmpc_real_node
+  src/main_real.cpp
   src/planner.cpp
   src/trajectory_generator.cpp
-  src/main.cpp
-  ${ACADOS_GEN_SRCS}
 )
 
-add_executable(xingying_transform_node
-  src/xingying_transform_node.cpp
+add_executable(nmpc_gazebo_node
+  src/main_gazebo.cpp
+  src/planner.cpp
+  src/trajectory_generator.cpp
 )
 
-add_executable(mpc_probe_node
-  src/mpc_probe_node.cpp
-  src/model_predictive_control.cpp
-  ${ACADOS_GEN_SRCS}
-)
-
-add_executable(mpc_axis_sitl_node
-  src/mpc_axis_sitl_node.cpp
-  src/model_predictive_control.cpp
-  ${ACADOS_GEN_SRCS}
-)
-
-ament_target_dependencies(offboard_node
+ament_target_dependencies(xingying_receiver
   rclcpp
-  std_msgs
   geometry_msgs
-  nav_msgs
-  sensor_msgs
-  mavros_msgs
-  tf2
-  tf2_geometry_msgs
   Eigen3
 )
 
-ament_target_dependencies(xingying_transform_node
-  rclcpp
-  std_msgs
-  geometry_msgs
-  px4_msgs
-  tf2
-  Eigen3
-)
-
-ament_target_dependencies(mpc_probe_node
-  rclcpp
-  Eigen3
-)
-
-ament_target_dependencies(mpc_axis_sitl_node
+ament_target_dependencies(nmpc_node_core
   rclcpp
   geometry_msgs
   nav_msgs
   mavros_msgs
-  tf2
   Eigen3
 )
 
-target_link_libraries(offboard_node
+target_link_libraries(nmpc_node_core
+  xingying_receiver
   acados
   blasfeo
   hpipm
   m
 )
 
-target_link_libraries(mpc_probe_node
-  acados
-  blasfeo
-  hpipm
-  m
+ament_target_dependencies(nmpc_real_node
+  rclcpp
+  mavros_msgs
+  Eigen3
 )
 
-target_link_libraries(mpc_axis_sitl_node
-  acados
-  blasfeo
-  hpipm
-  m
+ament_target_dependencies(nmpc_gazebo_node
+  rclcpp
+  geometry_msgs
+  nav_msgs
+  mavros_msgs
+  Eigen3
+)
+
+target_link_libraries(nmpc_real_node
+  nmpc_node_core
+)
+
+target_link_libraries(nmpc_gazebo_node
+  nmpc_node_core
 )
 
 if(Curses_FOUND)
@@ -147,16 +133,15 @@ else()
   message(WARNING "Curses not found, skipping flight_tui_node build")
 endif()
 
-# 安装
-install(TARGETS offboard_node
+install(TARGETS xingying_receiver
   DESTINATION lib/${PROJECT_NAME}
 )
 
-install(TARGETS xingying_transform_node
+install(TARGETS nmpc_node_core
   DESTINATION lib/${PROJECT_NAME}
 )
 
-install(TARGETS mpc_probe_node mpc_axis_sitl_node
+install(TARGETS nmpc_real_node nmpc_gazebo_node
   DESTINATION lib/${PROJECT_NAME}
 )
 
@@ -172,14 +157,12 @@ install(DIRECTORY
 )
 
 install(DIRECTORY
-  launch config #rviz
+  launch config worlds #rviz
   DESTINATION share/${PROJECT_NAME}/
 )
 
 install(PROGRAMS
-  scripts/run_mpc_axis_sitl_test.sh
-  scripts/run_control_axis_sitl_test.sh
-  scripts/run_simple_x_sitl_test.sh
+  scripts/plot_3d_trajectory.py
   DESTINATION lib/${PROJECT_NAME}
 )
 

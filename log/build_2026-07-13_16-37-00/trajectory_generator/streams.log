@@ -1,0 +1,84 @@
+[0.008s] Invoking command in '/home/d1c/ros2_ws/build/trajectory_generator': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/d1c/ros2_ws/src/trajectory_generator -DCMAKE_INSTALL_PREFIX=/home/d1c/ros2_ws/install/trajectory_generator
+[0.022s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.281s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.289s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.319s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.329s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.342s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.355s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.419s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.421s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.491s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.558s] -- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.568s] -- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.579s] -- Found nav_msgs: 5.3.7 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[0.601s] -- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.620s] -- Found mavros_msgs: 2.14.0 (/opt/ros/jazzy/share/mavros_msgs/cmake)
+[0.770s] -- Found px4_msgs: 2.0.1 (/home/d1c/ros2_ws/install/px4_msgs/share/px4_msgs/cmake)
+[0.780s] -- Found tf2: 0.36.20 (/opt/ros/jazzy/share/tf2/cmake)
+[0.783s] -- Found tf2_geometry_msgs: 0.36.20 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[0.786s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[0.787s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.955s] -- Configuring done (0.9s)
+[0.991s] -- Generating done (0.0s)
+[1.001s] -- Build files have been written to: /home/d1c/ros2_ws/build/trajectory_generator
+[1.011s] Invoked command in '/home/d1c/ros2_ws/build/trajectory_generator' returned '0': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/d1c/ros2_ws/src/trajectory_generator -DCMAKE_INSTALL_PREFIX=/home/d1c/ros2_ws/install/trajectory_generator
+[1.012s] Invoking command in '/home/d1c/ros2_ws/build/trajectory_generator': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/build/trajectory_generator -- -j20 -l20
+[1.066s] [  4%] Built target flight_tui_node
+[1.068s] [ 10%] Built target xingying_receiver
+[1.073s] [ 26%] Built target mpc_probe_node
+[1.074s] [ 42%] Built target mpc_axis_sitl_node
+[1.084s] [ 65%] Built target offboard_node
+[1.104s] [ 83%] Built target nmpc_node_core
+[1.151s] [ 87%] [32mBuilding CXX object CMakeFiles/nmpc_gazebo_node.dir/src/main_gazebo.cpp.o[0m
+[1.151s] [ 93%] Built target nmpc_real_node
+[5.269s] [ 95%] [32m[1mLinking CXX executable nmpc_gazebo_node[0m
+[5.734s] [100%] Built target nmpc_gazebo_node
+[5.742s] Invoked command in '/home/d1c/ros2_ws/build/trajectory_generator' returned '0': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/d1c/ros2_ws/build/trajectory_generator -- -j20 -l20
+[5.743s] Invoking command in '/home/d1c/ros2_ws/build/trajectory_generator': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/d1c/ros2_ws/build/trajectory_generator
+[5.748s] -- Install configuration: ""
+[5.749s] -- Execute custom install script
+[5.749s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/offboard_node
+[5.749s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/libxingying_receiver.a
+[5.749s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/libnmpc_node_core.a
+[5.749s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/nmpc_real_node
+[5.749s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/nmpc_gazebo_node
+[5.749s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/mpc_probe_node
+[5.749s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/mpc_axis_sitl_node
+[5.749s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/flight_tui_node
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/communication_module.h
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/control.h
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/coordinate_transform.h
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/model_predictive_control.h
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/nmpc_node.h
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/planner.h
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/trajectory_generator.h
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/include/trajectory_generator/xingying_receiver.h
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/__pycache__/planner.launch.cpython-312.pyc
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/mavros_px4_no_home.launch.xml
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/nmpc_gazebo.launch.py
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/planner.launch.py
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//launch/xingying_bag.launch.py
+[5.750s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//config/config.yaml
+[5.751s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator//config/mavros_px4_no_home_pluginlists.yaml
+[5.751s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/run_mpc_axis_sitl_test.sh
+[5.751s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/run_control_axis_sitl_test.sh
+[5.751s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/lib/trajectory_generator/run_simple_x_sitl_test.sh
+[5.751s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/package_run_dependencies/trajectory_generator
+[5.751s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/parent_prefix_path/trajectory_generator
+[5.751s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/ament_prefix_path.sh
+[5.751s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/ament_prefix_path.dsv
+[5.751s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/path.sh
+[5.751s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/environment/path.dsv
+[5.751s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.bash
+[5.751s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.sh
+[5.751s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.zsh
+[5.752s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/local_setup.dsv
+[5.752s] -- Symlinking: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.dsv
+[5.758s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/ament_index/resource_index/packages/trajectory_generator
+[5.758s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/ament_cmake_export_include_directories-extras.cmake
+[5.758s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/ament_cmake_export_dependencies-extras.cmake
+[5.758s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/trajectory_generatorConfig.cmake
+[5.758s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/cmake/trajectory_generatorConfig-version.cmake
+[5.758s] -- Up-to-date symlink: /home/d1c/ros2_ws/install/trajectory_generator/share/trajectory_generator/package.xml
+[5.760s] Invoked command in '/home/d1c/ros2_ws/build/trajectory_generator' returned '0': CMAKE_PREFIX_PATH=/home/d1c/ros2_ws/install/px4_msgs:/home/d1c/ros2_ws/install/trajectory_generator:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/d1c/ros2_ws/build/trajectory_generator

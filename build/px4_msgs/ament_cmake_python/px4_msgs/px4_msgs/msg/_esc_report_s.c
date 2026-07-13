@@ -104,15 +104,6 @@ bool px4_msgs__msg__esc_report__convert_from_py(PyObject * _pymsg, void * _ros_m
     ros_message->esc_temperature = (float)PyFloat_AS_DOUBLE(field);
     Py_DECREF(field);
   }
-  {  // motor_temperature
-    PyObject * field = PyObject_GetAttrString(_pymsg, "motor_temperature");
-    if (!field) {
-      return false;
-    }
-    assert(PyLong_Check(field));
-    ros_message->motor_temperature = (int16_t)PyLong_AsLong(field);
-    Py_DECREF(field);
-  }
   {  // esc_address
     PyObject * field = PyObject_GetAttrString(_pymsg, "esc_address");
     if (!field) {
@@ -249,17 +240,6 @@ PyObject * px4_msgs__msg__esc_report__convert_to_py(void * raw_ros_message)
     field = PyFloat_FromDouble(ros_message->esc_temperature);
     {
       int rc = PyObject_SetAttrString(_pymessage, "esc_temperature", field);
-      Py_DECREF(field);
-      if (rc) {
-        return NULL;
-      }
-    }
-  }
-  {  // motor_temperature
-    PyObject * field = NULL;
-    field = PyLong_FromLong(ros_message->motor_temperature);
-    {
-      int rc = PyObject_SetAttrString(_pymessage, "motor_temperature", field);
       Py_DECREF(field);
       if (rc) {
         return NULL;

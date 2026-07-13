@@ -1621,6 +1621,87 @@ CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_i
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
 
+CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/px4_msgs/msg/detail/collision_report__type_support.c.o: rosidl_typesupport_introspection_c/px4_msgs/msg/detail/collision_report__type_support.c \
+  rosidl_generator_c/px4_msgs/msg/detail/collision_report__functions.h \
+  rosidl_generator_c/px4_msgs/msg/detail/collision_report__struct.h \
+  rosidl_generator_c/px4_msgs/msg/rosidl_generator_c__visibility_control.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/detail/collision_report__rosidl_typesupport_introspection_c.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/allocator.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/macros.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/sha256.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/types/rcutils_ret.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control_macros.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/action_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_initialization.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/primitives_sequence.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/service_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/string.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field_type__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/individual_type_description__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_description__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_source__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_hash.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/visibility_control.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/field_types.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/identifier.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/message_introspection.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/visibility_control.h \
+  /usr/include/alloca.h \
+  /usr/include/endian.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdlib.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+
 CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/px4_msgs/msg/detail/control_allocator_status__type_support.c.o: rosidl_typesupport_introspection_c/px4_msgs/msg/detail/control_allocator_status__type_support.c \
   rosidl_generator_c/px4_msgs/msg/detail/control_allocator_status__functions.h \
   rosidl_generator_c/px4_msgs/msg/detail/control_allocator_status__struct.h \
@@ -7377,6 +7458,87 @@ CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_i
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
 
+CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/px4_msgs/msg/detail/npfg_status__type_support.c.o: rosidl_typesupport_introspection_c/px4_msgs/msg/detail/npfg_status__type_support.c \
+  rosidl_generator_c/px4_msgs/msg/detail/npfg_status__functions.h \
+  rosidl_generator_c/px4_msgs/msg/detail/npfg_status__struct.h \
+  rosidl_generator_c/px4_msgs/msg/rosidl_generator_c__visibility_control.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/detail/npfg_status__rosidl_typesupport_introspection_c.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/allocator.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/macros.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/sha256.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/types/rcutils_ret.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control_macros.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/action_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_initialization.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/primitives_sequence.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/service_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/string.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field_type__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/individual_type_description__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_description__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_source__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_hash.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/visibility_control.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/field_types.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/identifier.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/message_introspection.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/visibility_control.h \
+  /usr/include/alloca.h \
+  /usr/include/endian.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdlib.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+
 CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/px4_msgs/msg/detail/obstacle_distance__type_support.c.o: rosidl_typesupport_introspection_c/px4_msgs/msg/detail/obstacle_distance__type_support.c \
   rosidl_generator_c/px4_msgs/msg/detail/obstacle_distance__functions.h \
   rosidl_generator_c/px4_msgs/msg/detail/obstacle_distance__struct.h \
@@ -11594,11 +11756,173 @@ CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_i
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
 
+CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_bezier__type_support.c.o: rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_bezier__type_support.c \
+  rosidl_generator_c/px4_msgs/msg/detail/trajectory_bezier__functions.h \
+  rosidl_generator_c/px4_msgs/msg/detail/trajectory_bezier__struct.h \
+  rosidl_generator_c/px4_msgs/msg/rosidl_generator_c__visibility_control.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_bezier__rosidl_typesupport_introspection_c.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/allocator.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/macros.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/sha256.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/types/rcutils_ret.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control_macros.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/action_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_initialization.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/primitives_sequence.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/service_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/string.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field_type__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/individual_type_description__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_description__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_source__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_hash.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/visibility_control.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/field_types.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/identifier.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/message_introspection.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/visibility_control.h \
+  /usr/include/alloca.h \
+  /usr/include/endian.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdlib.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+
 CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_setpoint__type_support.c.o: rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_setpoint__type_support.c \
   rosidl_generator_c/px4_msgs/msg/detail/trajectory_setpoint__functions.h \
   rosidl_generator_c/px4_msgs/msg/detail/trajectory_setpoint__struct.h \
   rosidl_generator_c/px4_msgs/msg/rosidl_generator_c__visibility_control.h \
   rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_setpoint__rosidl_typesupport_introspection_c.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/allocator.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/macros.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/sha256.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/types/rcutils_ret.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control_macros.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/action_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_initialization.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/primitives_sequence.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/service_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/string.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field_type__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/individual_type_description__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_description__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_source__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_hash.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/visibility_control.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/field_types.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/identifier.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/message_introspection.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/visibility_control.h \
+  /usr/include/alloca.h \
+  /usr/include/endian.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdlib.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+
+CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_waypoint__type_support.c.o: rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_waypoint__type_support.c \
+  rosidl_generator_c/px4_msgs/msg/detail/trajectory_waypoint__functions.h \
+  rosidl_generator_c/px4_msgs/msg/detail/trajectory_waypoint__struct.h \
+  rosidl_generator_c/px4_msgs/msg/rosidl_generator_c__visibility_control.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_waypoint__rosidl_typesupport_introspection_c.h \
   rosidl_typesupport_introspection_c/px4_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h \
   /opt/ros/jazzy/include/rcutils/rcutils/allocator.h \
   /opt/ros/jazzy/include/rcutils/rcutils/macros.h \
@@ -14186,6 +14510,178 @@ CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_i
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
 
+CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_trajectory_bezier__type_support.c.o: rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_trajectory_bezier__type_support.c \
+  rosidl_generator_c/px4_msgs/msg/detail/trajectory_bezier__functions.h \
+  rosidl_generator_c/px4_msgs/msg/detail/trajectory_bezier__struct.h \
+  rosidl_generator_c/px4_msgs/msg/detail/trajectory_bezier__type_support.h \
+  rosidl_generator_c/px4_msgs/msg/detail/vehicle_trajectory_bezier__functions.h \
+  rosidl_generator_c/px4_msgs/msg/detail/vehicle_trajectory_bezier__struct.h \
+  rosidl_generator_c/px4_msgs/msg/rosidl_generator_c__visibility_control.h \
+  rosidl_generator_c/px4_msgs/msg/trajectory_bezier.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_bezier__rosidl_typesupport_introspection_c.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_trajectory_bezier__rosidl_typesupport_introspection_c.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/allocator.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/macros.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/sha256.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/types/rcutils_ret.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control_macros.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/action_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_initialization.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/primitives_sequence.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/service_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/string.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field_type__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/individual_type_description__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_description__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_source__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_hash.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/visibility_control.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/field_types.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/identifier.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/message_introspection.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/visibility_control.h \
+  /usr/include/alloca.h \
+  /usr/include/endian.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdlib.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+
+CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_trajectory_waypoint__type_support.c.o: rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_trajectory_waypoint__type_support.c \
+  rosidl_generator_c/px4_msgs/msg/detail/trajectory_waypoint__functions.h \
+  rosidl_generator_c/px4_msgs/msg/detail/trajectory_waypoint__struct.h \
+  rosidl_generator_c/px4_msgs/msg/detail/trajectory_waypoint__type_support.h \
+  rosidl_generator_c/px4_msgs/msg/detail/vehicle_trajectory_waypoint__functions.h \
+  rosidl_generator_c/px4_msgs/msg/detail/vehicle_trajectory_waypoint__struct.h \
+  rosidl_generator_c/px4_msgs/msg/rosidl_generator_c__visibility_control.h \
+  rosidl_generator_c/px4_msgs/msg/trajectory_waypoint.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_waypoint__rosidl_typesupport_introspection_c.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_trajectory_waypoint__rosidl_typesupport_introspection_c.h \
+  rosidl_typesupport_introspection_c/px4_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/allocator.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/macros.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/sha256.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/types/rcutils_ret.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control.h \
+  /opt/ros/jazzy/include/rcutils/rcutils/visibility_control_macros.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/action_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_initialization.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/primitives_sequence.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/service_type_support_struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/string.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field_type__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/individual_type_description__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_description__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_source__struct.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_hash.h \
+  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/visibility_control.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/field_types.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/identifier.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/message_introspection.h \
+  /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/visibility_control.h \
+  /usr/include/alloca.h \
+  /usr/include/endian.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdlib.h \
+  /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h \
+  /usr/include/x86_64-linux-gnu/bits/byteswap.h \
+  /usr/include/x86_64-linux-gnu/bits/endian.h \
+  /usr/include/x86_64-linux-gnu/bits/endianness.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn-common.h \
+  /usr/include/x86_64-linux-gnu/bits/floatn.h \
+  /usr/include/x86_64-linux-gnu/bits/libc-header-start.h \
+  /usr/include/x86_64-linux-gnu/bits/long-double.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h \
+  /usr/include/x86_64-linux-gnu/bits/pthreadtypes.h \
+  /usr/include/x86_64-linux-gnu/bits/select.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-intn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-least.h \
+  /usr/include/x86_64-linux-gnu/bits/stdint-uintn.h \
+  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_mutex.h \
+  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/x86_64-linux-gnu/bits/thread-shared-types.h \
+  /usr/include/x86_64-linux-gnu/bits/time64.h \
+  /usr/include/x86_64-linux-gnu/bits/timesize.h \
+  /usr/include/x86_64-linux-gnu/bits/types.h \
+  /usr/include/x86_64-linux-gnu/bits/types/__sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clock_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/clockid_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/sigset_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timespec.h \
+  /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h \
+  /usr/include/x86_64-linux-gnu/bits/types/time_t.h \
+  /usr/include/x86_64-linux-gnu/bits/types/timer_t.h \
+  /usr/include/x86_64-linux-gnu/bits/typesizes.h \
+  /usr/include/x86_64-linux-gnu/bits/uintn-identity.h \
+  /usr/include/x86_64-linux-gnu/bits/waitflags.h \
+  /usr/include/x86_64-linux-gnu/bits/waitstatus.h \
+  /usr/include/x86_64-linux-gnu/bits/wchar.h \
+  /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+  /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+  /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+  /usr/include/x86_64-linux-gnu/sys/select.h \
+  /usr/include/x86_64-linux-gnu/sys/types.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stddef.h \
+  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h
+
 CMakeFiles/px4_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vtol_vehicle_status__type_support.c.o: rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vtol_vehicle_status__type_support.c \
   rosidl_generator_c/px4_msgs/msg/detail/vtol_vehicle_status__functions.h \
   rosidl_generator_c/px4_msgs/msg/detail/vtol_vehicle_status__struct.h \
@@ -14450,6 +14946,10 @@ rosidl_generator_c/px4_msgs/msg/detail/vtol_vehicle_status__functions.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vtol_vehicle_status__type_support.c:
 
+rosidl_generator_c/px4_msgs/msg/detail/trajectory_waypoint__type_support.h:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_trajectory_waypoint__type_support.c:
+
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_torque_setpoint__rosidl_typesupport_introspection_c.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_torque_setpoint__type_support.c:
@@ -14472,11 +14972,15 @@ rosidl_generator_c/px4_msgs/msg/detail/vehicle_optical_flow_vel__struct.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_optical_flow_vel__type_support.c:
 
+rosidl_generator_c/px4_msgs/msg/trajectory_waypoint.h:
+
 rosidl_generator_c/px4_msgs/msg/detail/vehicle_optical_flow__struct.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_odometry__rosidl_typesupport_introspection_c.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_odometry__type_support.c:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_trajectory_bezier__rosidl_typesupport_introspection_c.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/vehicle_magnetometer__functions.h:
 
@@ -14582,11 +15086,19 @@ rosidl_generator_c/px4_msgs/msg/detail/transponder_report__functions.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/transponder_report__type_support.c:
 
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_waypoint__rosidl_typesupport_introspection_c.h:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_waypoint__type_support.c:
+
 rosidl_generator_c/px4_msgs/msg/detail/vehicle_control_mode__struct.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_setpoint__rosidl_typesupport_introspection_c.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/trajectory_setpoint__functions.h:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_bezier__rosidl_typesupport_introspection_c.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/trajectory_bezier__functions.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/timesync_status__struct.h:
 
@@ -14627,6 +15139,8 @@ rosidl_generator_c/px4_msgs/msg/detail/system_power__struct.h:
 rosidl_generator_c/px4_msgs/msg/detail/system_power__functions.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/sensors_status_imu__rosidl_typesupport_introspection_c.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/trajectory_bezier__struct.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/sensors_status_imu__functions.h:
 
@@ -14732,15 +15246,11 @@ rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_attitude_setpoint
 
 rosidl_generator_c/px4_msgs/msg/detail/rpm__functions.h:
 
-rosidl_generator_c/px4_msgs/msg/detail/event__functions.h:
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/system_power__type_support.c:
 
-rosidl_generator_c/px4_msgs/msg/detail/actuator_servos_trim__struct.h:
+rosidl_generator_c/px4_msgs/msg/detail/rc_parameter_map__functions.h:
 
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/landing_target_pose__type_support.c:
-
-rosidl_generator_c/px4_msgs/msg/detail/vehicle_land_detected__struct.h:
-
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/estimator_status_flags__rosidl_typesupport_introspection_c.h:
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/rc_channels__rosidl_typesupport_introspection_c.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/estimator_status_flags__struct.h:
 
@@ -14750,9 +15260,9 @@ rosidl_typesupport_introspection_c/px4_msgs/msg/detail/estimator_sensor_bias__ty
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/orb_test_large__type_support.c:
 
-rosidl_generator_c/px4_msgs/msg/detail/estimator_selector_status__struct.h:
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_trajectory_bezier__type_support.c:
 
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/position_setpoint_triplet__type_support.c:
+rosidl_generator_c/px4_msgs/msg/detail/estimator_selector_status__struct.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/navigator_mission_item__type_support.c:
 
@@ -14784,6 +15294,8 @@ rosidl_generator_c/px4_msgs/msg/detail/estimator_bias__struct.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/estimator_innovations__struct.h:
 
+rosidl_generator_c/px4_msgs/msg/detail/trajectory_waypoint__struct.h:
+
 rosidl_generator_c/px4_msgs/msg/detail/mavlink_tunnel__struct.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/estimator_bias__type_support.c:
@@ -14800,13 +15312,13 @@ rosidl_generator_c/px4_msgs/msg/detail/orb_test__functions.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/estimator_aid_source1d__struct.h:
 
-rosidl_generator_c/px4_msgs/msg/detail/distance_sensor__functions.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/time_t.h:
+rosidl_generator_c/px4_msgs/msg/detail/rc_channels__struct.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/esc_status__rosidl_typesupport_introspection_c.h:
 
-rosidl_generator_c/px4_msgs/msg/detail/rc_channels__struct.h:
+rosidl_generator_c/px4_msgs/msg/detail/distance_sensor__functions.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/time_t.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/esc_status__struct.h:
 
@@ -14874,12 +15386,6 @@ rosidl_generator_c/px4_msgs/msg/detail/mavlink_log__struct.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/debug_value__functions.h:
 
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/cpuload__rosidl_typesupport_introspection_c.h:
-
-rosidl_generator_c/px4_msgs/msg/detail/actuator_servos_trim__functions.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
-
 rosidl_generator_c/px4_msgs/msg/detail/orb_test_medium__functions.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/debug_key_value__rosidl_typesupport_introspection_c.h:
@@ -14889,18 +15395,6 @@ rosidl_generator_c/px4_msgs/msg/detail/camera_status__struct.h:
 /usr/include/x86_64-linux-gnu/bits/waitflags.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/debug_key_value__struct.h:
-
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/timesync_status__rosidl_typesupport_introspection_c.h:
-
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/debug_array__rosidl_typesupport_introspection_c.h:
-
-rosidl_generator_c/px4_msgs/msg/detail/debug_key_value__functions.h:
-
-rosidl_generator_c/px4_msgs/msg/detail/cellular_status__functions.h:
-
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_optical_flow__rosidl_typesupport_introspection_c.h:
-
-rosidl_generator_c/px4_msgs/msg/detail/mission__functions.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/estimator_bias3d__rosidl_typesupport_introspection_c.h:
 
@@ -14919,6 +15413,18 @@ rosidl_generator_c/px4_msgs/msg/detail/estimator_bias3d__struct.h:
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/control_allocator_status__type_support.c:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/estimator_event_flags__type_support.c:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/timesync_status__rosidl_typesupport_introspection_c.h:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/debug_array__rosidl_typesupport_introspection_c.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/debug_key_value__functions.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/cellular_status__functions.h:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_optical_flow__rosidl_typesupport_introspection_c.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/mission__functions.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/estimator_bias__functions.h:
 
@@ -15004,9 +15510,13 @@ rosidl_generator_c/px4_msgs/msg/detail/normalized_unsigned_setpoint__functions.h
 
 /usr/include/stdint.h:
 
+rosidl_generator_c/px4_msgs/msg/detail/vehicle_trajectory_bezier__struct.h:
+
 rosidl_generator_c/px4_msgs/msg/detail/estimator_sensor_bias__functions.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/timer_t.h:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/collision_report__rosidl_typesupport_introspection_c.h:
 
 /usr/include/features-time64.h:
 
@@ -15046,6 +15556,8 @@ rosidl_generator_c/px4_msgs/msg/detail/uavcan_parameter_request__functions.h:
 
 /usr/include/x86_64-linux-gnu/bits/struct_mutex.h:
 
+rosidl_generator_c/px4_msgs/msg/detail/collision_report__struct.h:
+
 /usr/include/stdlib.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/actuator_servos__struct.h:
@@ -15070,11 +15582,13 @@ rosidl_typesupport_introspection_c/px4_msgs/msg/detail/airspeed_validated__type_
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/normalized_unsigned_setpoint__rosidl_typesupport_introspection_c.h:
 
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/position_setpoint_triplet__type_support.c:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/npfg_status__type_support.c:
+
 /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_source__struct.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/estimator_aid_source2d__type_support.c:
-
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/rc_channels__rosidl_typesupport_introspection_c.h:
 
 /usr/include/x86_64-linux-gnu/bits/timesize.h:
 
@@ -15087,6 +15601,8 @@ rosidl_typesupport_introspection_c/px4_msgs/msg/detail/power_button_state__type_
 rosidl_generator_c/px4_msgs/msg/detail/airspeed_validated__struct.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/estimator_event_flags__rosidl_typesupport_introspection_c.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/vehicle_trajectory_bezier__functions.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/uavcan_parameter_value__rosidl_typesupport_introspection_c.h:
 
@@ -15186,6 +15702,12 @@ rosidl_typesupport_introspection_c/px4_msgs/msg/detail/generator_status__rosidl_
 
 /usr/include/x86_64-linux-gnu/bits/uintn-identity.h:
 
+rosidl_generator_c/px4_msgs/msg/detail/ulog_stream__functions.h:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/rpm__type_support.c:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/logger_status__rosidl_typesupport_introspection_c.h:
+
 /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/individual_type_description__struct.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/gimbal_controls__type_support.c:
@@ -15230,6 +15752,8 @@ rosidl_generator_c/px4_msgs/msg/detail/gimbal_controls__struct.h:
 
 /opt/ros/jazzy/include/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c/message_introspection.h:
 
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/trajectory_bezier__type_support.c:
+
 rosidl_generator_c/px4_msgs/msg/detail/ekf2_timestamps__functions.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/debug_vect__struct.h:
@@ -15271,6 +15795,8 @@ rosidl_generator_c/px4_msgs/msg/detail/radio_status__struct.h:
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/airspeed_validated__rosidl_typesupport_introspection_c.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/battery_status__type_support.c:
+
+rosidl_generator_c/px4_msgs/msg/detail/vehicle_trajectory_waypoint__struct.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/airspeed__functions.h:
 
@@ -15336,8 +15862,6 @@ rosidl_typesupport_introspection_c/px4_msgs/msg/detail/sensor_selection__type_su
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/mavlink_tunnel__rosidl_typesupport_introspection_c.h:
 
-rosidl_generator_c/px4_msgs/msg/detail/event__struct.h:
-
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/follow_target_status__rosidl_typesupport_introspection_c.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/position_controller_status__functions.h:
@@ -15378,17 +15902,29 @@ rosidl_generator_c/px4_msgs/msg/detail/position_controller_landing_status__struc
 
 rosidl_generator_c/px4_msgs/msg/detail/autotune_attitude_control_status__struct.h:
 
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/rc_parameter_map__type_support.c:
+
+/usr/include/x86_64-linux-gnu/bits/libc-header-start.h:
+
 rosidl_generator_c/px4_msgs/msg/detail/vehicle_optical_flow_vel__functions.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/airspeed__struct.h:
 
-/usr/include/x86_64-linux-gnu/bits/libc-header-start.h:
-
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/rc_parameter_map__type_support.c:
-
 rosidl_generator_c/px4_msgs/msg/detail/estimator_aid_source3d__functions.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/actuator_servos__rosidl_typesupport_introspection_c.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/actuator_servos_trim__struct.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/actuator_servos_trim__functions.h:
+
+/usr/include/x86_64-linux-gnu/bits/types/clock_t.h:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/cpuload__rosidl_typesupport_introspection_c.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/event__functions.h:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/landing_target_pose__type_support.c:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/debug_value__type_support.c:
 
@@ -15405,8 +15941,6 @@ rosidl_generator_c/px4_msgs/msg/detail/gimbal_device_attitude_status__functions.
 rosidl_generator_c/px4_msgs/msg/detail/camera_capture__functions.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/adc_report__type_support.c:
-
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/event__type_support.c:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/sensor_gyro_fifo__rosidl_typesupport_introspection_c.h:
 
@@ -15430,6 +15964,8 @@ rosidl_typesupport_introspection_c/px4_msgs/msg/detail/airspeed_wind__rosidl_typ
 
 rosidl_generator_c/px4_msgs/msg/detail/distance_sensor__struct.h:
 
+rosidl_generator_c/px4_msgs/msg/detail/trajectory_bezier__type_support.h:
+
 rosidl_generator_c/px4_msgs/msg/detail/mode_completed__functions.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/debug_vect__functions.h:
@@ -15438,15 +15974,21 @@ rosidl_typesupport_introspection_c/px4_msgs/msg/detail/tune_control__type_suppor
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/landing_gear__type_support.c:
 
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/system_power__type_support.c:
+rosidl_generator_c/px4_msgs/msg/detail/vehicle_land_detected__struct.h:
 
-rosidl_generator_c/px4_msgs/msg/detail/rc_parameter_map__functions.h:
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/estimator_status_flags__rosidl_typesupport_introspection_c.h:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/event__type_support.c:
+
+rosidl_generator_c/px4_msgs/msg/detail/event__struct.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/event__rosidl_typesupport_introspection_c.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/failsafe_flags__struct.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/launch_detection_status__functions.h:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/vehicle_trajectory_waypoint__rosidl_typesupport_introspection_c.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/failure_detector_status__type_support.c:
 
@@ -15474,7 +16016,11 @@ rosidl_typesupport_introspection_c/px4_msgs/msg/detail/follow_target__rosidl_typ
 
 rosidl_generator_c/px4_msgs/msg/detail/follow_target_estimator__functions.h:
 
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/npfg_status__rosidl_typesupport_introspection_c.h:
+
 rosidl_generator_c/px4_msgs/msg/detail/follow_target_estimator__struct.h:
+
+rosidl_generator_c/px4_msgs/msg/trajectory_bezier.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/health_report__functions.h:
 
@@ -15497,6 +16043,12 @@ rosidl_typesupport_introspection_c/px4_msgs/msg/detail/button_event__type_suppor
 rosidl_generator_c/px4_msgs/msg/detail/follow_target_status__struct.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/generator_status__type_support.c:
+
+rosidl_generator_c/px4_msgs/msg/detail/sensor_hygrometer__functions.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/rc_parameter_map__struct.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/generator_status__functions.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/battery_status__struct.h:
 
@@ -15542,7 +16094,13 @@ rosidl_typesupport_introspection_c/px4_msgs/msg/detail/health_report__type_suppo
 
 rosidl_generator_c/px4_msgs/msg/detail/pwm_input__functions.h:
 
+rosidl_generator_c/px4_msgs/msg/detail/trajectory_waypoint__functions.h:
+
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/gimbal_device_set_attitude__rosidl_typesupport_introspection_c.h:
+
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/rc_parameter_map__rosidl_typesupport_introspection_c.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/parameter_update__struct.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/vehicle_thrust_setpoint__functions.h:
 
@@ -15565,10 +16123,6 @@ rosidl_generator_c/px4_msgs/msg/detail/failure_detector_status__struct.h:
 rosidl_generator_c/px4_msgs/msg/detail/gimbal_manager_set_manual_control__functions.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/gimbal_manager_set_manual_control__struct.h:
-
-rosidl_generator_c/px4_msgs/msg/detail/parameter_update__struct.h:
-
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/rc_parameter_map__rosidl_typesupport_introspection_c.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/task_stack_info__functions.h:
 
@@ -15722,6 +16276,8 @@ rosidl_typesupport_introspection_c/px4_msgs/msg/detail/landing_target_pose__rosi
 
 rosidl_generator_c/px4_msgs/msg/detail/ping__struct.h:
 
+rosidl_typesupport_introspection_c/px4_msgs/msg/detail/collision_report__type_support.c:
+
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/launch_detection_status__rosidl_typesupport_introspection_c.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/led_control__functions.h:
@@ -15858,11 +16414,13 @@ rosidl_typesupport_introspection_c/px4_msgs/msg/detail/sensor_baro__rosidl_types
 
 rosidl_generator_c/px4_msgs/msg/detail/qshell_req__functions.h:
 
-rosidl_generator_c/px4_msgs/msg/detail/ulog_stream__functions.h:
+rosidl_generator_c/px4_msgs/msg/detail/npfg_status__functions.h:
 
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/logger_status__rosidl_typesupport_introspection_c.h:
+rosidl_generator_c/px4_msgs/msg/detail/npfg_status__struct.h:
 
-rosidl_typesupport_introspection_c/px4_msgs/msg/detail/rpm__type_support.c:
+/usr/include/x86_64-linux-gnu/gnu/stubs.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/orb_test_large__struct.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/obstacle_distance__functions.h:
 
@@ -15880,13 +16438,13 @@ rosidl_generator_c/px4_msgs/msg/detail/offboard_control_mode__struct.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/onboard_computer_status__functions.h:
 
+rosidl_generator_c/px4_msgs/msg/detail/rc_channels__functions.h:
+
+rosidl_generator_c/px4_msgs/msg/detail/onboard_computer_status__struct.h:
+
 rosidl_generator_c/px4_msgs/msg/detail/sensors_status_imu__struct.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/orb_test_large__functions.h:
-
-/usr/include/x86_64-linux-gnu/gnu/stubs.h:
-
-rosidl_generator_c/px4_msgs/msg/detail/orb_test_large__struct.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/estimator_gps_status__struct.h:
 
@@ -15966,6 +16524,8 @@ rosidl_generator_c/px4_msgs/msg/detail/pps_capture__struct.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/pwm_input__type_support.c:
 
+rosidl_generator_c/px4_msgs/msg/detail/vehicle_trajectory_waypoint__functions.h:
+
 rosidl_generator_c/px4_msgs/msg/detail/sensor_mag__struct.h:
 
 rosidl_generator_c/px4_msgs/msg/detail/pwm_input__struct.h:
@@ -15988,6 +16548,8 @@ rosidl_generator_c/px4_msgs/msg/detail/vehicle_local_position_setpoint__function
 
 rosidl_generator_c/px4_msgs/msg/detail/qshell_retval__functions.h:
 
+rosidl_generator_c/px4_msgs/msg/detail/collision_report__functions.h:
+
 rosidl_generator_c/px4_msgs/msg/detail/radio_status__functions.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/rate_ctrl_status__type_support.c:
@@ -16003,13 +16565,3 @@ rosidl_generator_c/px4_msgs/msg/detail/rate_ctrl_status__struct.h:
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/manual_control_setpoint__rosidl_typesupport_introspection_c.h:
 
 rosidl_typesupport_introspection_c/px4_msgs/msg/detail/rc_channels__type_support.c:
-
-rosidl_generator_c/px4_msgs/msg/detail/onboard_computer_status__struct.h:
-
-rosidl_generator_c/px4_msgs/msg/detail/rc_channels__functions.h:
-
-rosidl_generator_c/px4_msgs/msg/detail/sensor_hygrometer__functions.h:
-
-rosidl_generator_c/px4_msgs/msg/detail/generator_status__functions.h:
-
-rosidl_generator_c/px4_msgs/msg/detail/rc_parameter_map__struct.h:

@@ -468,19 +468,19 @@ void quadrotor_nmpc_acados_setup_nlp_in(quadrotor_nmpc_solver_capsule* capsule, 
 
    double* W_0 = calloc(NY0*NY0, sizeof(double));
     // change only the non-zero elements:
-    W_0[0+(NY0) * 0] = 135;
-    W_0[1+(NY0) * 1] = 110;
+    W_0[0+(NY0) * 0] = 20;
+    W_0[1+(NY0) * 1] = 20;
     W_0[2+(NY0) * 2] = 100;
-    W_0[3+(NY0) * 3] = 3;
-    W_0[4+(NY0) * 4] = 2;
+    W_0[3+(NY0) * 3] = 15;
+    W_0[4+(NY0) * 4] = 15;
     W_0[5+(NY0) * 5] = 17;
-    W_0[6+(NY0) * 6] = 0.5;
-    W_0[7+(NY0) * 7] = 0.5;
-    W_0[8+(NY0) * 8] = 0.5;
+    W_0[6+(NY0) * 6] = 5;
+    W_0[7+(NY0) * 7] = 5;
+    W_0[8+(NY0) * 8] = 1;
     W_0[9+(NY0) * 9] = 1.2;
-    W_0[10+(NY0) * 10] = 6.3;
-    W_0[11+(NY0) * 11] = 6.3;
-    W_0[12+(NY0) * 12] = 1.3;
+    W_0[10+(NY0) * 10] = 15;
+    W_0[11+(NY0) * 11] = 15;
+    W_0[12+(NY0) * 12] = 5;
     ocp_nlp_cost_model_set(nlp_config, nlp_dims, nlp_in, 0, "W", W_0);
     free(W_0);
     double* Vx_0 = calloc(NY0*NX, sizeof(double));
@@ -514,19 +514,19 @@ void quadrotor_nmpc_acados_setup_nlp_in(quadrotor_nmpc_solver_capsule* capsule, 
     free(yref);
     double* W = calloc(NY*NY, sizeof(double));
     // change only the non-zero elements:
-    W[0+(NY) * 0] = 135;
-    W[1+(NY) * 1] = 110;
+    W[0+(NY) * 0] = 20;
+    W[1+(NY) * 1] = 20;
     W[2+(NY) * 2] = 100;
-    W[3+(NY) * 3] = 3;
-    W[4+(NY) * 4] = 2;
+    W[3+(NY) * 3] = 15;
+    W[4+(NY) * 4] = 15;
     W[5+(NY) * 5] = 17;
-    W[6+(NY) * 6] = 0.5;
-    W[7+(NY) * 7] = 0.5;
-    W[8+(NY) * 8] = 0.5;
+    W[6+(NY) * 6] = 5;
+    W[7+(NY) * 7] = 5;
+    W[8+(NY) * 8] = 1;
     W[9+(NY) * 9] = 1.2;
-    W[10+(NY) * 10] = 6.3;
-    W[11+(NY) * 11] = 6.3;
-    W[12+(NY) * 12] = 1.3;
+    W[10+(NY) * 10] = 15;
+    W[11+(NY) * 11] = 15;
+    W[12+(NY) * 12] = 5;
 
     for (int i = 1; i < N; i++)
     {
@@ -570,15 +570,15 @@ void quadrotor_nmpc_acados_setup_nlp_in(quadrotor_nmpc_solver_capsule* capsule, 
 
     double* W_e = calloc(NYN*NYN, sizeof(double));
     // change only the non-zero elements:
-    W_e[0+(NYN) * 0] = 270;
-    W_e[1+(NYN) * 1] = 220;
+    W_e[0+(NYN) * 0] = 40;
+    W_e[1+(NYN) * 1] = 40;
     W_e[2+(NYN) * 2] = 200;
-    W_e[3+(NYN) * 3] = 6;
-    W_e[4+(NYN) * 4] = 4;
+    W_e[3+(NYN) * 3] = 30;
+    W_e[4+(NYN) * 4] = 30;
     W_e[5+(NYN) * 5] = 34;
-    W_e[6+(NYN) * 6] = 1;
-    W_e[7+(NYN) * 7] = 1;
-    W_e[8+(NYN) * 8] = 1;
+    W_e[6+(NYN) * 6] = 10;
+    W_e[7+(NYN) * 7] = 10;
+    W_e[8+(NYN) * 8] = 2;
     ocp_nlp_cost_model_set(nlp_config, nlp_dims, nlp_in, N, "W", W_e);
     free(W_e);
     double* Vx_e = calloc(NYN*NX, sizeof(double));
@@ -661,13 +661,14 @@ void quadrotor_nmpc_acados_setup_nlp_in(quadrotor_nmpc_solver_capsule* capsule, 
     double* lubu = calloc(2*NBU, sizeof(double));
     double* lbu = lubu;
     double* ubu = lubu + NBU;
+    lbu[0] = 2.8028571428571434;
     ubu[0] = 28.028571428571432;
-    lbu[1] = -0.2;
-    ubu[1] = 0.2;
-    lbu[2] = -0.2;
-    ubu[2] = 0.2;
-    lbu[3] = -0.2;
-    ubu[3] = 0.2;
+    lbu[1] = -0.05;
+    ubu[1] = 0.05;
+    lbu[2] = -0.05;
+    ubu[2] = 0.05;
+    lbu[3] = -0.05;
+    ubu[3] = 0.05;
 
     for (int i = 0; i < N; i++)
     {

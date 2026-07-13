@@ -154,21 +154,6 @@ def _launch_setup(context, *args, **kwargs):
         condition=IfCondition(LaunchConfiguration('start_vrpn')),
     )
 
-    transform_node = Node(
-        package='trajectory_generator',
-        executable='xingying_transform_node',
-        name='xingying_transform_node',
-        output='screen',
-        parameters=[{
-            'xingying_pose_topic': pose_topic,
-            'xingying_twist_topic': twist_topic,
-            'estimate_velocity_from_pose': True,
-            'publish_mavros_vision_pose': True,
-            'publish_mavros_mocap_pose': True,
-            'publish_mavros_vision_speed': True,
-        }],
-    )
-
     recorder = ExecuteProcess(
         cmd=[
             'ros2',
@@ -178,14 +163,6 @@ def _launch_setup(context, *args, **kwargs):
             bag_path,
             pose_topic,
             twist_topic,
-            '/xingying/pose_ned',
-            '/xingying/vel_ned',
-            '/real_trajectory',
-            '/real_vel',
-            '/mavros/vision_pose/pose',
-            '/mavros/mocap/pose',
-            '/mavros/vision_speed/speed_twist_cov',
-            '/fmu/in/vehicle_visual_odometry',
         ],
         output='screen',
         condition=IfCondition(LaunchConfiguration('record')),
@@ -193,7 +170,6 @@ def _launch_setup(context, *args, **kwargs):
 
     return [
         vrpn_client,
-        transform_node,
         recorder,
         LogInfo(msg=f'Xingying bag path: {bag_path}'),
         LogInfo(msg=f'VRPN server: {server}:{port}'),

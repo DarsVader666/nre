@@ -1,0 +1,1 @@
+/home/d1c/ros2_ws/src/trajectory_generator/scripts/plot_3d_trajectory.py

@@ -1,4 +1,5 @@
 #include "trajectory_generator/model_predictive_control.h"
+#include <chrono>
 #include <iostream>
 
 using namespace Eigen;
@@ -195,9 +196,18 @@ void MPCController::computeControl(
         N_, "yref", yref_e);
 
     // 求解
-    auto t_start = node_->get_clock()->now();
+    const auto t_start = std::chrono::steady_clock::now();
     int status = quadrotor_nmpc_acados_solve(acados_capsule_);
-    double solve_time_ms = (node_->get_clock()->now() - t_start).seconds() * 1000.0;
+    const double solve_time_ms = std::chrono::duration<double, std::milli>(
+        std::chrono::steady_clock::now() - t_start).count();
+
+    if (status != 0) {
+        thrust_output = mass_ * g_;
+        angular_vel_output.setZero();
+        RCLCPP_WARN(node_->get_logger(), "Solver status: %d, using hover fallback", status);
+        return;
+    }
+
     // 获取最优控制
     double u_opt[4];
     ocp_nlp_out_get(
@@ -226,9 +236,5 @@ void MPCController::computeControl(
                    angular_vel_output(0), angular_vel_output(1), angular_vel_output(2));
         RCLCPP_INFO(node_->get_logger(), "  Errors: Pos=%.3f m, Vel=%.3f m/s",
                    pos_err.norm(), vel_err.norm());
-    }
-    //1
-    if (status != 0) {
-        RCLCPP_WARN(node_->get_logger(), "Solver status: %d", status);
     }
 }

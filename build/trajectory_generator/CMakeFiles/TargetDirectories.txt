@@ -1,9 +1,9 @@
 /home/d1c/ros2_ws/build/trajectory_generator/CMakeFiles/uninstall.dir
 /home/d1c/ros2_ws/build/trajectory_generator/CMakeFiles/trajectory_generator_uninstall.dir
-/home/d1c/ros2_ws/build/trajectory_generator/CMakeFiles/offboard_node.dir
-/home/d1c/ros2_ws/build/trajectory_generator/CMakeFiles/xingying_transform_node.dir
-/home/d1c/ros2_ws/build/trajectory_generator/CMakeFiles/mpc_probe_node.dir
-/home/d1c/ros2_ws/build/trajectory_generator/CMakeFiles/mpc_axis_sitl_node.dir
+/home/d1c/ros2_ws/build/trajectory_generator/CMakeFiles/xingying_receiver.dir
+/home/d1c/ros2_ws/build/trajectory_generator/CMakeFiles/nmpc_node_core.dir
+/home/d1c/ros2_ws/build/trajectory_generator/CMakeFiles/nmpc_real_node.dir
+/home/d1c/ros2_ws/build/trajectory_generator/CMakeFiles/nmpc_gazebo_node.dir
 /home/d1c/ros2_ws/build/trajectory_generator/CMakeFiles/flight_tui_node.dir
 /home/d1c/ros2_ws/build/trajectory_generator/CMakeFiles/test.dir
 /home/d1c/ros2_ws/build/trajectory_generator/CMakeFiles/edit_cache.dir

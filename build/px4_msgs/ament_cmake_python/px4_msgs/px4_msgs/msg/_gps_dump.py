@@ -30,9 +30,7 @@ class Metaclass_GpsDump(type):
     _TYPE_SUPPORT = None
 
     __constants = {
-        'INSTANCE_MAIN': 0,
-        'INSTANCE_SECONDARY': 1,
-        'ORB_QUEUE_LENGTH': 16,
+        'ORB_QUEUE_LENGTH': 8,
     }
 
     @classmethod
@@ -61,20 +59,8 @@ class Metaclass_GpsDump(type):
         # the message class under "Data and other attributes defined here:"
         # as well as populate each message instance
         return {
-            'INSTANCE_MAIN': cls.__constants['INSTANCE_MAIN'],
-            'INSTANCE_SECONDARY': cls.__constants['INSTANCE_SECONDARY'],
             'ORB_QUEUE_LENGTH': cls.__constants['ORB_QUEUE_LENGTH'],
         }
-
-    @property
-    def INSTANCE_MAIN(self):
-        """Message constant 'INSTANCE_MAIN'."""
-        return Metaclass_GpsDump.__constants['INSTANCE_MAIN']
-
-    @property
-    def INSTANCE_SECONDARY(self):
-        """Message constant 'INSTANCE_SECONDARY'."""
-        return Metaclass_GpsDump.__constants['INSTANCE_SECONDARY']
 
     @property
     def ORB_QUEUE_LENGTH(self):
@@ -87,15 +73,12 @@ class GpsDump(metaclass=Metaclass_GpsDump):
     Message class 'GpsDump'.
 
     Constants:
-      INSTANCE_MAIN
-      INSTANCE_SECONDARY
       ORB_QUEUE_LENGTH
     """
 
     __slots__ = [
         '_timestamp',
         '_instance',
-        '_device_id',
         '_len',
         '_data',
         '_check_fields',
@@ -104,7 +87,6 @@ class GpsDump(metaclass=Metaclass_GpsDump):
     _fields_and_field_types = {
         'timestamp': 'uint64',
         'instance': 'uint8',
-        'device_id': 'uint32',
         'len': 'uint8',
         'data': 'uint8[79]',
     }
@@ -114,7 +96,6 @@ class GpsDump(metaclass=Metaclass_GpsDump):
     SLOT_TYPES = (
         rosidl_parser.definition.BasicType('uint64'),  # noqa: E501
         rosidl_parser.definition.BasicType('uint8'),  # noqa: E501
-        rosidl_parser.definition.BasicType('uint32'),  # noqa: E501
         rosidl_parser.definition.BasicType('uint8'),  # noqa: E501
         rosidl_parser.definition.Array(rosidl_parser.definition.BasicType('uint8'), 79),  # noqa: E501
     )
@@ -130,7 +111,6 @@ class GpsDump(metaclass=Metaclass_GpsDump):
                 ', '.join(sorted(k for k in kwargs.keys() if '_' + k not in self.__slots__))
         self.timestamp = kwargs.get('timestamp', int())
         self.instance = kwargs.get('instance', int())
-        self.device_id = kwargs.get('device_id', int())
         self.len = kwargs.get('len', int())
         if 'data' not in kwargs:
             self.data = numpy.zeros(79, dtype=numpy.uint8)
@@ -170,8 +150,6 @@ class GpsDump(metaclass=Metaclass_GpsDump):
         if self.timestamp != other.timestamp:
             return False
         if self.instance != other.instance:
-            return False
-        if self.device_id != other.device_id:
             return False
         if self.len != other.len:
             return False
@@ -213,21 +191,6 @@ class GpsDump(metaclass=Metaclass_GpsDump):
             assert value >= 0 and value < 256, \
                 "The 'instance' field must be an unsigned integer in [0, 255]"
         self._instance = value
-
-    @builtins.property
-    def device_id(self):
-        """Message field 'device_id'."""
-        return self._device_id
-
-    @device_id.setter
-    def device_id(self, value):
-        if self._check_fields:
-            assert \
-                isinstance(value, int), \
-                "The 'device_id' field must be of type 'int'"
-            assert value >= 0 and value < 4294967296, \
-                "The 'device_id' field must be an unsigned integer in [0, 4294967295]"
-        self._device_id = value
 
     @builtins.property  # noqa: A003
     def len(self):  # noqa: A003

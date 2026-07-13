@@ -29,7 +29,6 @@ class Metaclass_VehicleCommand(type):
     _TYPE_SUPPORT = None
 
     __constants = {
-        'MESSAGE_VERSION': 0,
         'VEHICLE_CMD_CUSTOM_0': 0,
         'VEHICLE_CMD_CUSTOM_1': 1,
         'VEHICLE_CMD_CUSTOM_2': 2,
@@ -42,7 +41,6 @@ class Metaclass_VehicleCommand(type):
         'VEHICLE_CMD_NAV_TAKEOFF': 22,
         'VEHICLE_CMD_NAV_PRECLAND': 23,
         'VEHICLE_CMD_DO_ORBIT': 34,
-        'VEHICLE_CMD_DO_FIGUREEIGHT': 35,
         'VEHICLE_CMD_NAV_ROI': 80,
         'VEHICLE_CMD_NAV_PATHPLANNING': 81,
         'VEHICLE_CMD_NAV_VTOL_TAKEOFF': 84,
@@ -86,7 +84,6 @@ class Metaclass_VehicleCommand(type):
         'VEHICLE_CMD_DO_MOTOR_TEST': 209,
         'VEHICLE_CMD_DO_INVERTED_FLIGHT': 210,
         'VEHICLE_CMD_DO_GRIPPER': 211,
-        'VEHICLE_CMD_DO_AUTOTUNE_ENABLE': 212,
         'VEHICLE_CMD_DO_SET_CAM_TRIGG_INTERVAL': 214,
         'VEHICLE_CMD_DO_MOUNT_CONTROL_QUAT': 220,
         'VEHICLE_CMD_DO_GUIDED_MASTER': 221,
@@ -99,7 +96,6 @@ class Metaclass_VehicleCommand(type):
         'VEHICLE_CMD_PREFLIGHT_STORAGE': 245,
         'VEHICLE_CMD_PREFLIGHT_REBOOT_SHUTDOWN': 246,
         'VEHICLE_CMD_OBLIQUE_SURVEY': 260,
-        'VEHICLE_CMD_DO_SET_STANDARD_MODE': 262,
         'VEHICLE_CMD_GIMBAL_DEVICE_INFORMATION': 283,
         'VEHICLE_CMD_MISSION_START': 300,
         'VEHICLE_CMD_ACTUATOR_TEST': 310,
@@ -109,11 +105,9 @@ class Metaclass_VehicleCommand(type):
         'VEHICLE_CMD_INJECT_FAILURE': 420,
         'VEHICLE_CMD_START_RX_PAIR': 500,
         'VEHICLE_CMD_REQUEST_MESSAGE': 512,
-        'VEHICLE_CMD_REQUEST_CAMERA_INFORMATION': 521,
         'VEHICLE_CMD_SET_CAMERA_MODE': 530,
         'VEHICLE_CMD_SET_CAMERA_ZOOM': 531,
         'VEHICLE_CMD_SET_CAMERA_FOCUS': 532,
-        'VEHICLE_CMD_EXTERNAL_ATTITUDE_ESTIMATE': 620,
         'VEHICLE_CMD_DO_GIMBAL_MANAGER_PITCHYAW': 1000,
         'VEHICLE_CMD_DO_GIMBAL_MANAGER_CONFIGURE': 1001,
         'VEHICLE_CMD_IMAGE_START_CAPTURE': 2000,
@@ -124,17 +118,13 @@ class Metaclass_VehicleCommand(type):
         'VEHICLE_CMD_LOGGING_STOP': 2511,
         'VEHICLE_CMD_CONTROL_HIGH_LATENCY': 2600,
         'VEHICLE_CMD_DO_VTOL_TRANSITION': 3000,
-        'VEHICLE_CMD_DO_SET_SAFETY_SWITCH_STATE': 5300,
         'VEHICLE_CMD_ARM_AUTHORIZATION_REQUEST': 3001,
         'VEHICLE_CMD_PAYLOAD_PREPARE_DEPLOY': 30001,
         'VEHICLE_CMD_PAYLOAD_CONTROL_DEPLOY': 30002,
         'VEHICLE_CMD_FIXED_MAG_CAL_YAW': 42006,
         'VEHICLE_CMD_DO_WINCH': 42600,
-        'VEHICLE_CMD_EXTERNAL_POSITION_ESTIMATE': 43003,
-        'VEHICLE_CMD_EXTERNAL_WIND_ESTIMATE': 43004,
         'VEHICLE_CMD_PX4_INTERNAL_START': 65537,
         'VEHICLE_CMD_SET_GPS_GLOBAL_ORIGIN': 100000,
-        'VEHICLE_CMD_SET_NAV_STATE': 100001,
         'VEHICLE_MOUNT_MODE_RETRACT': 0,
         'VEHICLE_MOUNT_MODE_NEUTRAL': 1,
         'VEHICLE_MOUNT_MODE_MAVLINK_TARGETING': 2,
@@ -177,20 +167,11 @@ class Metaclass_VehicleCommand(type):
         'SPEED_TYPE_GROUNDSPEED': 1,
         'SPEED_TYPE_CLIMB_SPEED': 2,
         'SPEED_TYPE_DESCEND_SPEED': 3,
-        'ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TO_CIRCLE_CENTER': 0,
-        'ORBIT_YAW_BEHAVIOUR_HOLD_INITIAL_HEADING': 1,
-        'ORBIT_YAW_BEHAVIOUR_UNCONTROLLED': 2,
-        'ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TANGENT_TO_CIRCLE': 3,
-        'ORBIT_YAW_BEHAVIOUR_RC_CONTROLLED': 4,
-        'ORBIT_YAW_BEHAVIOUR_UNCHANGED': 5,
         'ARMING_ACTION_DISARM': 0,
         'ARMING_ACTION_ARM': 1,
         'GRIPPER_ACTION_RELEASE': 0,
         'GRIPPER_ACTION_GRAB': 1,
-        'SAFETY_OFF': 0,
-        'SAFETY_ON': 1,
         'ORB_QUEUE_LENGTH': 8,
-        'COMPONENT_MODE_EXECUTOR_START': 1000,
     }
 
     @classmethod
@@ -219,7 +200,6 @@ class Metaclass_VehicleCommand(type):
         # the message class under "Data and other attributes defined here:"
         # as well as populate each message instance
         return {
-            'MESSAGE_VERSION': cls.__constants['MESSAGE_VERSION'],
             'VEHICLE_CMD_CUSTOM_0': cls.__constants['VEHICLE_CMD_CUSTOM_0'],
             'VEHICLE_CMD_CUSTOM_1': cls.__constants['VEHICLE_CMD_CUSTOM_1'],
             'VEHICLE_CMD_CUSTOM_2': cls.__constants['VEHICLE_CMD_CUSTOM_2'],
@@ -232,7 +212,6 @@ class Metaclass_VehicleCommand(type):
             'VEHICLE_CMD_NAV_TAKEOFF': cls.__constants['VEHICLE_CMD_NAV_TAKEOFF'],
             'VEHICLE_CMD_NAV_PRECLAND': cls.__constants['VEHICLE_CMD_NAV_PRECLAND'],
             'VEHICLE_CMD_DO_ORBIT': cls.__constants['VEHICLE_CMD_DO_ORBIT'],
-            'VEHICLE_CMD_DO_FIGUREEIGHT': cls.__constants['VEHICLE_CMD_DO_FIGUREEIGHT'],
             'VEHICLE_CMD_NAV_ROI': cls.__constants['VEHICLE_CMD_NAV_ROI'],
             'VEHICLE_CMD_NAV_PATHPLANNING': cls.__constants['VEHICLE_CMD_NAV_PATHPLANNING'],
             'VEHICLE_CMD_NAV_VTOL_TAKEOFF': cls.__constants['VEHICLE_CMD_NAV_VTOL_TAKEOFF'],
@@ -276,7 +255,6 @@ class Metaclass_VehicleCommand(type):
             'VEHICLE_CMD_DO_MOTOR_TEST': cls.__constants['VEHICLE_CMD_DO_MOTOR_TEST'],
             'VEHICLE_CMD_DO_INVERTED_FLIGHT': cls.__constants['VEHICLE_CMD_DO_INVERTED_FLIGHT'],
             'VEHICLE_CMD_DO_GRIPPER': cls.__constants['VEHICLE_CMD_DO_GRIPPER'],
-            'VEHICLE_CMD_DO_AUTOTUNE_ENABLE': cls.__constants['VEHICLE_CMD_DO_AUTOTUNE_ENABLE'],
             'VEHICLE_CMD_DO_SET_CAM_TRIGG_INTERVAL': cls.__constants['VEHICLE_CMD_DO_SET_CAM_TRIGG_INTERVAL'],
             'VEHICLE_CMD_DO_MOUNT_CONTROL_QUAT': cls.__constants['VEHICLE_CMD_DO_MOUNT_CONTROL_QUAT'],
             'VEHICLE_CMD_DO_GUIDED_MASTER': cls.__constants['VEHICLE_CMD_DO_GUIDED_MASTER'],
@@ -289,7 +267,6 @@ class Metaclass_VehicleCommand(type):
             'VEHICLE_CMD_PREFLIGHT_STORAGE': cls.__constants['VEHICLE_CMD_PREFLIGHT_STORAGE'],
             'VEHICLE_CMD_PREFLIGHT_REBOOT_SHUTDOWN': cls.__constants['VEHICLE_CMD_PREFLIGHT_REBOOT_SHUTDOWN'],
             'VEHICLE_CMD_OBLIQUE_SURVEY': cls.__constants['VEHICLE_CMD_OBLIQUE_SURVEY'],
-            'VEHICLE_CMD_DO_SET_STANDARD_MODE': cls.__constants['VEHICLE_CMD_DO_SET_STANDARD_MODE'],
             'VEHICLE_CMD_GIMBAL_DEVICE_INFORMATION': cls.__constants['VEHICLE_CMD_GIMBAL_DEVICE_INFORMATION'],
             'VEHICLE_CMD_MISSION_START': cls.__constants['VEHICLE_CMD_MISSION_START'],
             'VEHICLE_CMD_ACTUATOR_TEST': cls.__constants['VEHICLE_CMD_ACTUATOR_TEST'],
@@ -299,11 +276,9 @@ class Metaclass_VehicleCommand(type):
             'VEHICLE_CMD_INJECT_FAILURE': cls.__constants['VEHICLE_CMD_INJECT_FAILURE'],
             'VEHICLE_CMD_START_RX_PAIR': cls.__constants['VEHICLE_CMD_START_RX_PAIR'],
             'VEHICLE_CMD_REQUEST_MESSAGE': cls.__constants['VEHICLE_CMD_REQUEST_MESSAGE'],
-            'VEHICLE_CMD_REQUEST_CAMERA_INFORMATION': cls.__constants['VEHICLE_CMD_REQUEST_CAMERA_INFORMATION'],
             'VEHICLE_CMD_SET_CAMERA_MODE': cls.__constants['VEHICLE_CMD_SET_CAMERA_MODE'],
             'VEHICLE_CMD_SET_CAMERA_ZOOM': cls.__constants['VEHICLE_CMD_SET_CAMERA_ZOOM'],
             'VEHICLE_CMD_SET_CAMERA_FOCUS': cls.__constants['VEHICLE_CMD_SET_CAMERA_FOCUS'],
-            'VEHICLE_CMD_EXTERNAL_ATTITUDE_ESTIMATE': cls.__constants['VEHICLE_CMD_EXTERNAL_ATTITUDE_ESTIMATE'],
             'VEHICLE_CMD_DO_GIMBAL_MANAGER_PITCHYAW': cls.__constants['VEHICLE_CMD_DO_GIMBAL_MANAGER_PITCHYAW'],
             'VEHICLE_CMD_DO_GIMBAL_MANAGER_CONFIGURE': cls.__constants['VEHICLE_CMD_DO_GIMBAL_MANAGER_CONFIGURE'],
             'VEHICLE_CMD_IMAGE_START_CAPTURE': cls.__constants['VEHICLE_CMD_IMAGE_START_CAPTURE'],
@@ -314,17 +289,13 @@ class Metaclass_VehicleCommand(type):
             'VEHICLE_CMD_LOGGING_STOP': cls.__constants['VEHICLE_CMD_LOGGING_STOP'],
             'VEHICLE_CMD_CONTROL_HIGH_LATENCY': cls.__constants['VEHICLE_CMD_CONTROL_HIGH_LATENCY'],
             'VEHICLE_CMD_DO_VTOL_TRANSITION': cls.__constants['VEHICLE_CMD_DO_VTOL_TRANSITION'],
-            'VEHICLE_CMD_DO_SET_SAFETY_SWITCH_STATE': cls.__constants['VEHICLE_CMD_DO_SET_SAFETY_SWITCH_STATE'],
             'VEHICLE_CMD_ARM_AUTHORIZATION_REQUEST': cls.__constants['VEHICLE_CMD_ARM_AUTHORIZATION_REQUEST'],
             'VEHICLE_CMD_PAYLOAD_PREPARE_DEPLOY': cls.__constants['VEHICLE_CMD_PAYLOAD_PREPARE_DEPLOY'],
             'VEHICLE_CMD_PAYLOAD_CONTROL_DEPLOY': cls.__constants['VEHICLE_CMD_PAYLOAD_CONTROL_DEPLOY'],
             'VEHICLE_CMD_FIXED_MAG_CAL_YAW': cls.__constants['VEHICLE_CMD_FIXED_MAG_CAL_YAW'],
             'VEHICLE_CMD_DO_WINCH': cls.__constants['VEHICLE_CMD_DO_WINCH'],
-            'VEHICLE_CMD_EXTERNAL_POSITION_ESTIMATE': cls.__constants['VEHICLE_CMD_EXTERNAL_POSITION_ESTIMATE'],
-            'VEHICLE_CMD_EXTERNAL_WIND_ESTIMATE': cls.__constants['VEHICLE_CMD_EXTERNAL_WIND_ESTIMATE'],
             'VEHICLE_CMD_PX4_INTERNAL_START': cls.__constants['VEHICLE_CMD_PX4_INTERNAL_START'],
             'VEHICLE_CMD_SET_GPS_GLOBAL_ORIGIN': cls.__constants['VEHICLE_CMD_SET_GPS_GLOBAL_ORIGIN'],
-            'VEHICLE_CMD_SET_NAV_STATE': cls.__constants['VEHICLE_CMD_SET_NAV_STATE'],
             'VEHICLE_MOUNT_MODE_RETRACT': cls.__constants['VEHICLE_MOUNT_MODE_RETRACT'],
             'VEHICLE_MOUNT_MODE_NEUTRAL': cls.__constants['VEHICLE_MOUNT_MODE_NEUTRAL'],
             'VEHICLE_MOUNT_MODE_MAVLINK_TARGETING': cls.__constants['VEHICLE_MOUNT_MODE_MAVLINK_TARGETING'],
@@ -367,26 +338,12 @@ class Metaclass_VehicleCommand(type):
             'SPEED_TYPE_GROUNDSPEED': cls.__constants['SPEED_TYPE_GROUNDSPEED'],
             'SPEED_TYPE_CLIMB_SPEED': cls.__constants['SPEED_TYPE_CLIMB_SPEED'],
             'SPEED_TYPE_DESCEND_SPEED': cls.__constants['SPEED_TYPE_DESCEND_SPEED'],
-            'ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TO_CIRCLE_CENTER': cls.__constants['ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TO_CIRCLE_CENTER'],
-            'ORBIT_YAW_BEHAVIOUR_HOLD_INITIAL_HEADING': cls.__constants['ORBIT_YAW_BEHAVIOUR_HOLD_INITIAL_HEADING'],
-            'ORBIT_YAW_BEHAVIOUR_UNCONTROLLED': cls.__constants['ORBIT_YAW_BEHAVIOUR_UNCONTROLLED'],
-            'ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TANGENT_TO_CIRCLE': cls.__constants['ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TANGENT_TO_CIRCLE'],
-            'ORBIT_YAW_BEHAVIOUR_RC_CONTROLLED': cls.__constants['ORBIT_YAW_BEHAVIOUR_RC_CONTROLLED'],
-            'ORBIT_YAW_BEHAVIOUR_UNCHANGED': cls.__constants['ORBIT_YAW_BEHAVIOUR_UNCHANGED'],
             'ARMING_ACTION_DISARM': cls.__constants['ARMING_ACTION_DISARM'],
             'ARMING_ACTION_ARM': cls.__constants['ARMING_ACTION_ARM'],
             'GRIPPER_ACTION_RELEASE': cls.__constants['GRIPPER_ACTION_RELEASE'],
             'GRIPPER_ACTION_GRAB': cls.__constants['GRIPPER_ACTION_GRAB'],
-            'SAFETY_OFF': cls.__constants['SAFETY_OFF'],
-            'SAFETY_ON': cls.__constants['SAFETY_ON'],
             'ORB_QUEUE_LENGTH': cls.__constants['ORB_QUEUE_LENGTH'],
-            'COMPONENT_MODE_EXECUTOR_START': cls.__constants['COMPONENT_MODE_EXECUTOR_START'],
         }
-
-    @property
-    def MESSAGE_VERSION(self):
-        """Message constant 'MESSAGE_VERSION'."""
-        return Metaclass_VehicleCommand.__constants['MESSAGE_VERSION']
 
     @property
     def VEHICLE_CMD_CUSTOM_0(self):
@@ -447,11 +404,6 @@ class Metaclass_VehicleCommand(type):
     def VEHICLE_CMD_DO_ORBIT(self):
         """Message constant 'VEHICLE_CMD_DO_ORBIT'."""
         return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_DO_ORBIT']
-
-    @property
-    def VEHICLE_CMD_DO_FIGUREEIGHT(self):
-        """Message constant 'VEHICLE_CMD_DO_FIGUREEIGHT'."""
-        return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_DO_FIGUREEIGHT']
 
     @property
     def VEHICLE_CMD_NAV_ROI(self):
@@ -669,11 +621,6 @@ class Metaclass_VehicleCommand(type):
         return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_DO_GRIPPER']
 
     @property
-    def VEHICLE_CMD_DO_AUTOTUNE_ENABLE(self):
-        """Message constant 'VEHICLE_CMD_DO_AUTOTUNE_ENABLE'."""
-        return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_DO_AUTOTUNE_ENABLE']
-
-    @property
     def VEHICLE_CMD_DO_SET_CAM_TRIGG_INTERVAL(self):
         """Message constant 'VEHICLE_CMD_DO_SET_CAM_TRIGG_INTERVAL'."""
         return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_DO_SET_CAM_TRIGG_INTERVAL']
@@ -734,11 +681,6 @@ class Metaclass_VehicleCommand(type):
         return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_OBLIQUE_SURVEY']
 
     @property
-    def VEHICLE_CMD_DO_SET_STANDARD_MODE(self):
-        """Message constant 'VEHICLE_CMD_DO_SET_STANDARD_MODE'."""
-        return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_DO_SET_STANDARD_MODE']
-
-    @property
     def VEHICLE_CMD_GIMBAL_DEVICE_INFORMATION(self):
         """Message constant 'VEHICLE_CMD_GIMBAL_DEVICE_INFORMATION'."""
         return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_GIMBAL_DEVICE_INFORMATION']
@@ -784,11 +726,6 @@ class Metaclass_VehicleCommand(type):
         return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_REQUEST_MESSAGE']
 
     @property
-    def VEHICLE_CMD_REQUEST_CAMERA_INFORMATION(self):
-        """Message constant 'VEHICLE_CMD_REQUEST_CAMERA_INFORMATION'."""
-        return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_REQUEST_CAMERA_INFORMATION']
-
-    @property
     def VEHICLE_CMD_SET_CAMERA_MODE(self):
         """Message constant 'VEHICLE_CMD_SET_CAMERA_MODE'."""
         return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_SET_CAMERA_MODE']
@@ -802,11 +739,6 @@ class Metaclass_VehicleCommand(type):
     def VEHICLE_CMD_SET_CAMERA_FOCUS(self):
         """Message constant 'VEHICLE_CMD_SET_CAMERA_FOCUS'."""
         return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_SET_CAMERA_FOCUS']
-
-    @property
-    def VEHICLE_CMD_EXTERNAL_ATTITUDE_ESTIMATE(self):
-        """Message constant 'VEHICLE_CMD_EXTERNAL_ATTITUDE_ESTIMATE'."""
-        return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_EXTERNAL_ATTITUDE_ESTIMATE']
 
     @property
     def VEHICLE_CMD_DO_GIMBAL_MANAGER_PITCHYAW(self):
@@ -859,11 +791,6 @@ class Metaclass_VehicleCommand(type):
         return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_DO_VTOL_TRANSITION']
 
     @property
-    def VEHICLE_CMD_DO_SET_SAFETY_SWITCH_STATE(self):
-        """Message constant 'VEHICLE_CMD_DO_SET_SAFETY_SWITCH_STATE'."""
-        return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_DO_SET_SAFETY_SWITCH_STATE']
-
-    @property
     def VEHICLE_CMD_ARM_AUTHORIZATION_REQUEST(self):
         """Message constant 'VEHICLE_CMD_ARM_AUTHORIZATION_REQUEST'."""
         return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_ARM_AUTHORIZATION_REQUEST']
@@ -889,16 +816,6 @@ class Metaclass_VehicleCommand(type):
         return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_DO_WINCH']
 
     @property
-    def VEHICLE_CMD_EXTERNAL_POSITION_ESTIMATE(self):
-        """Message constant 'VEHICLE_CMD_EXTERNAL_POSITION_ESTIMATE'."""
-        return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_EXTERNAL_POSITION_ESTIMATE']
-
-    @property
-    def VEHICLE_CMD_EXTERNAL_WIND_ESTIMATE(self):
-        """Message constant 'VEHICLE_CMD_EXTERNAL_WIND_ESTIMATE'."""
-        return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_EXTERNAL_WIND_ESTIMATE']
-
-    @property
     def VEHICLE_CMD_PX4_INTERNAL_START(self):
         """Message constant 'VEHICLE_CMD_PX4_INTERNAL_START'."""
         return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_PX4_INTERNAL_START']
@@ -907,11 +824,6 @@ class Metaclass_VehicleCommand(type):
     def VEHICLE_CMD_SET_GPS_GLOBAL_ORIGIN(self):
         """Message constant 'VEHICLE_CMD_SET_GPS_GLOBAL_ORIGIN'."""
         return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_SET_GPS_GLOBAL_ORIGIN']
-
-    @property
-    def VEHICLE_CMD_SET_NAV_STATE(self):
-        """Message constant 'VEHICLE_CMD_SET_NAV_STATE'."""
-        return Metaclass_VehicleCommand.__constants['VEHICLE_CMD_SET_NAV_STATE']
 
     @property
     def VEHICLE_MOUNT_MODE_RETRACT(self):
@@ -1124,36 +1036,6 @@ class Metaclass_VehicleCommand(type):
         return Metaclass_VehicleCommand.__constants['SPEED_TYPE_DESCEND_SPEED']
 
     @property
-    def ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TO_CIRCLE_CENTER(self):
-        """Message constant 'ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TO_CIRCLE_CENTER'."""
-        return Metaclass_VehicleCommand.__constants['ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TO_CIRCLE_CENTER']
-
-    @property
-    def ORBIT_YAW_BEHAVIOUR_HOLD_INITIAL_HEADING(self):
-        """Message constant 'ORBIT_YAW_BEHAVIOUR_HOLD_INITIAL_HEADING'."""
-        return Metaclass_VehicleCommand.__constants['ORBIT_YAW_BEHAVIOUR_HOLD_INITIAL_HEADING']
-
-    @property
-    def ORBIT_YAW_BEHAVIOUR_UNCONTROLLED(self):
-        """Message constant 'ORBIT_YAW_BEHAVIOUR_UNCONTROLLED'."""
-        return Metaclass_VehicleCommand.__constants['ORBIT_YAW_BEHAVIOUR_UNCONTROLLED']
-
-    @property
-    def ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TANGENT_TO_CIRCLE(self):
-        """Message constant 'ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TANGENT_TO_CIRCLE'."""
-        return Metaclass_VehicleCommand.__constants['ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TANGENT_TO_CIRCLE']
-
-    @property
-    def ORBIT_YAW_BEHAVIOUR_RC_CONTROLLED(self):
-        """Message constant 'ORBIT_YAW_BEHAVIOUR_RC_CONTROLLED'."""
-        return Metaclass_VehicleCommand.__constants['ORBIT_YAW_BEHAVIOUR_RC_CONTROLLED']
-
-    @property
-    def ORBIT_YAW_BEHAVIOUR_UNCHANGED(self):
-        """Message constant 'ORBIT_YAW_BEHAVIOUR_UNCHANGED'."""
-        return Metaclass_VehicleCommand.__constants['ORBIT_YAW_BEHAVIOUR_UNCHANGED']
-
-    @property
     def ARMING_ACTION_DISARM(self):
         """Message constant 'ARMING_ACTION_DISARM'."""
         return Metaclass_VehicleCommand.__constants['ARMING_ACTION_DISARM']
@@ -1174,24 +1056,9 @@ class Metaclass_VehicleCommand(type):
         return Metaclass_VehicleCommand.__constants['GRIPPER_ACTION_GRAB']
 
     @property
-    def SAFETY_OFF(self):
-        """Message constant 'SAFETY_OFF'."""
-        return Metaclass_VehicleCommand.__constants['SAFETY_OFF']
-
-    @property
-    def SAFETY_ON(self):
-        """Message constant 'SAFETY_ON'."""
-        return Metaclass_VehicleCommand.__constants['SAFETY_ON']
-
-    @property
     def ORB_QUEUE_LENGTH(self):
         """Message constant 'ORB_QUEUE_LENGTH'."""
         return Metaclass_VehicleCommand.__constants['ORB_QUEUE_LENGTH']
-
-    @property
-    def COMPONENT_MODE_EXECUTOR_START(self):
-        """Message constant 'COMPONENT_MODE_EXECUTOR_START'."""
-        return Metaclass_VehicleCommand.__constants['COMPONENT_MODE_EXECUTOR_START']
 
 
 class VehicleCommand(metaclass=Metaclass_VehicleCommand):
@@ -1199,7 +1066,6 @@ class VehicleCommand(metaclass=Metaclass_VehicleCommand):
     Message class 'VehicleCommand'.
 
     Constants:
-      MESSAGE_VERSION
       VEHICLE_CMD_CUSTOM_0
       VEHICLE_CMD_CUSTOM_1
       VEHICLE_CMD_CUSTOM_2
@@ -1212,7 +1078,6 @@ class VehicleCommand(metaclass=Metaclass_VehicleCommand):
       VEHICLE_CMD_NAV_TAKEOFF
       VEHICLE_CMD_NAV_PRECLAND
       VEHICLE_CMD_DO_ORBIT
-      VEHICLE_CMD_DO_FIGUREEIGHT
       VEHICLE_CMD_NAV_ROI
       VEHICLE_CMD_NAV_PATHPLANNING
       VEHICLE_CMD_NAV_VTOL_TAKEOFF
@@ -1256,7 +1121,6 @@ class VehicleCommand(metaclass=Metaclass_VehicleCommand):
       VEHICLE_CMD_DO_MOTOR_TEST
       VEHICLE_CMD_DO_INVERTED_FLIGHT
       VEHICLE_CMD_DO_GRIPPER
-      VEHICLE_CMD_DO_AUTOTUNE_ENABLE
       VEHICLE_CMD_DO_SET_CAM_TRIGG_INTERVAL
       VEHICLE_CMD_DO_MOUNT_CONTROL_QUAT
       VEHICLE_CMD_DO_GUIDED_MASTER
@@ -1269,7 +1133,6 @@ class VehicleCommand(metaclass=Metaclass_VehicleCommand):
       VEHICLE_CMD_PREFLIGHT_STORAGE
       VEHICLE_CMD_PREFLIGHT_REBOOT_SHUTDOWN
       VEHICLE_CMD_OBLIQUE_SURVEY
-      VEHICLE_CMD_DO_SET_STANDARD_MODE
       VEHICLE_CMD_GIMBAL_DEVICE_INFORMATION
       VEHICLE_CMD_MISSION_START
       VEHICLE_CMD_ACTUATOR_TEST
@@ -1279,11 +1142,9 @@ class VehicleCommand(metaclass=Metaclass_VehicleCommand):
       VEHICLE_CMD_INJECT_FAILURE
       VEHICLE_CMD_START_RX_PAIR
       VEHICLE_CMD_REQUEST_MESSAGE
-      VEHICLE_CMD_REQUEST_CAMERA_INFORMATION
       VEHICLE_CMD_SET_CAMERA_MODE
       VEHICLE_CMD_SET_CAMERA_ZOOM
       VEHICLE_CMD_SET_CAMERA_FOCUS
-      VEHICLE_CMD_EXTERNAL_ATTITUDE_ESTIMATE
       VEHICLE_CMD_DO_GIMBAL_MANAGER_PITCHYAW
       VEHICLE_CMD_DO_GIMBAL_MANAGER_CONFIGURE
       VEHICLE_CMD_IMAGE_START_CAPTURE
@@ -1294,17 +1155,13 @@ class VehicleCommand(metaclass=Metaclass_VehicleCommand):
       VEHICLE_CMD_LOGGING_STOP
       VEHICLE_CMD_CONTROL_HIGH_LATENCY
       VEHICLE_CMD_DO_VTOL_TRANSITION
-      VEHICLE_CMD_DO_SET_SAFETY_SWITCH_STATE
       VEHICLE_CMD_ARM_AUTHORIZATION_REQUEST
       VEHICLE_CMD_PAYLOAD_PREPARE_DEPLOY
       VEHICLE_CMD_PAYLOAD_CONTROL_DEPLOY
       VEHICLE_CMD_FIXED_MAG_CAL_YAW
       VEHICLE_CMD_DO_WINCH
-      VEHICLE_CMD_EXTERNAL_POSITION_ESTIMATE
-      VEHICLE_CMD_EXTERNAL_WIND_ESTIMATE
       VEHICLE_CMD_PX4_INTERNAL_START
       VEHICLE_CMD_SET_GPS_GLOBAL_ORIGIN
-      VEHICLE_CMD_SET_NAV_STATE
       VEHICLE_MOUNT_MODE_RETRACT
       VEHICLE_MOUNT_MODE_NEUTRAL
       VEHICLE_MOUNT_MODE_MAVLINK_TARGETING
@@ -1347,20 +1204,11 @@ class VehicleCommand(metaclass=Metaclass_VehicleCommand):
       SPEED_TYPE_GROUNDSPEED
       SPEED_TYPE_CLIMB_SPEED
       SPEED_TYPE_DESCEND_SPEED
-      ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TO_CIRCLE_CENTER
-      ORBIT_YAW_BEHAVIOUR_HOLD_INITIAL_HEADING
-      ORBIT_YAW_BEHAVIOUR_UNCONTROLLED
-      ORBIT_YAW_BEHAVIOUR_HOLD_FRONT_TANGENT_TO_CIRCLE
-      ORBIT_YAW_BEHAVIOUR_RC_CONTROLLED
-      ORBIT_YAW_BEHAVIOUR_UNCHANGED
       ARMING_ACTION_DISARM
       ARMING_ACTION_ARM
       GRIPPER_ACTION_RELEASE
       GRIPPER_ACTION_GRAB
-      SAFETY_OFF
-      SAFETY_ON
       ORB_QUEUE_LENGTH
-      COMPONENT_MODE_EXECUTOR_START
     """
 
     __slots__ = [
@@ -1395,7 +1243,7 @@ class VehicleCommand(metaclass=Metaclass_VehicleCommand):
         'target_system': 'uint8',
         'target_component': 'uint8',
         'source_system': 'uint8',
-        'source_component': 'uint16',
+        'source_component': 'uint8',
         'confirmation': 'uint8',
         'from_external': 'boolean',
     }
@@ -1415,7 +1263,7 @@ class VehicleCommand(metaclass=Metaclass_VehicleCommand):
         rosidl_parser.definition.BasicType('uint8'),  # noqa: E501
         rosidl_parser.definition.BasicType('uint8'),  # noqa: E501
         rosidl_parser.definition.BasicType('uint8'),  # noqa: E501
-        rosidl_parser.definition.BasicType('uint16'),  # noqa: E501
+        rosidl_parser.definition.BasicType('uint8'),  # noqa: E501
         rosidl_parser.definition.BasicType('uint8'),  # noqa: E501
         rosidl_parser.definition.BasicType('boolean'),  # noqa: E501
     )
@@ -1703,8 +1551,8 @@ class VehicleCommand(metaclass=Metaclass_VehicleCommand):
             assert \
                 isinstance(value, int), \
                 "The 'source_component' field must be of type 'int'"
-            assert value >= 0 and value < 65536, \
-                "The 'source_component' field must be an unsigned integer in [0, 65535]"
+            assert value >= 0 and value < 256, \
+                "The 'source_component' field must be an unsigned integer in [0, 255]"
         self._source_component = value
 
     @builtins.property

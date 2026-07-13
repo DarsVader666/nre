@@ -229,46 +229,20 @@ def _launch_setup(context, *args, **kwargs):
             '/mavros/local_position/odom',
             xingying_pose_topic,
             xingying_twist_topic,
-            '/xingying/pose_ned',
-            '/xingying/vel_ned',
-            '/mavros/vision_pose/pose',
-            '/mavros/mocap/pose',
-            '/mavros/vision_speed/speed_twist_cov',
         ],
         output='screen',
         condition=IfCondition(LaunchConfiguration('record')),
     )
 
-    xingying_transform_node = Node(
+    controller_node = Node(
         package='trajectory_generator',
-        executable='xingying_transform_node',
-        name='xingying_transform_node',
-        output='screen',
-        parameters=[{
-            'xingying_pose_topic': xingying_pose_topic,
-            'xingying_twist_topic': xingying_twist_topic,
-            'estimate_velocity_from_pose': True,
-            'publish_visual_odometry': True,
-            'publish_mavros_vision_pose': True,
-            'publish_mavros_mocap_pose': True,
-            'publish_mavros_vision_speed': True,
-        }],
-    )
-
-    offboard_node = Node(
-        package='trajectory_generator',
-        executable='offboard_node',
-        name='offboard_control',
+        executable='nmpc_real_node',
         output='screen',
         parameters=[
             LaunchConfiguration('waypoints_file'),
             {
-                'use_xingying': True,
-                'require_xingying': True,
                 'xingying_pose_topic': xingying_pose_topic,
                 'xingying_twist_topic': xingying_twist_topic,
-                'xingying_timeout_s': 0.5,
-                'xingying_estimate_velocity_from_pose': True,
             },
         ],
     )
@@ -277,8 +251,7 @@ def _launch_setup(context, *args, **kwargs):
         mavros_launch,
         vrpn_client,
         px4_sitl,
-        xingying_transform_node,
-        offboard_node,
+        controller_node,
         rosbag_record,
         LogInfo(msg=f'ROS2 Bag will be saved as: {bag_name}'),
         LogInfo(msg=f'Xingying VRPN server: {xingying_server}:{xingying_port}'),

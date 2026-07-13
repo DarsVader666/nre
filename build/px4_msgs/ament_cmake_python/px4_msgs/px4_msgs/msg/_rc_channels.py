@@ -61,8 +61,6 @@ class Metaclass_RcChannels(type):
         'FUNCTION_FLTBTN_SLOT_5': 25,
         'FUNCTION_FLTBTN_SLOT_6': 26,
         'FUNCTION_ENGAGE_MAIN_MOTOR': 27,
-        'FUNCTION_PAYLOAD_POWER': 28,
-        'FUNCTION_TERMINATION': 29,
         'FUNCTION_FLTBTN_SLOT_COUNT': 6,
     }
 
@@ -120,8 +118,6 @@ class Metaclass_RcChannels(type):
             'FUNCTION_FLTBTN_SLOT_5': cls.__constants['FUNCTION_FLTBTN_SLOT_5'],
             'FUNCTION_FLTBTN_SLOT_6': cls.__constants['FUNCTION_FLTBTN_SLOT_6'],
             'FUNCTION_ENGAGE_MAIN_MOTOR': cls.__constants['FUNCTION_ENGAGE_MAIN_MOTOR'],
-            'FUNCTION_PAYLOAD_POWER': cls.__constants['FUNCTION_PAYLOAD_POWER'],
-            'FUNCTION_TERMINATION': cls.__constants['FUNCTION_TERMINATION'],
             'FUNCTION_FLTBTN_SLOT_COUNT': cls.__constants['FUNCTION_FLTBTN_SLOT_COUNT'],
         }
 
@@ -266,16 +262,6 @@ class Metaclass_RcChannels(type):
         return Metaclass_RcChannels.__constants['FUNCTION_ENGAGE_MAIN_MOTOR']
 
     @property
-    def FUNCTION_PAYLOAD_POWER(self):
-        """Message constant 'FUNCTION_PAYLOAD_POWER'."""
-        return Metaclass_RcChannels.__constants['FUNCTION_PAYLOAD_POWER']
-
-    @property
-    def FUNCTION_TERMINATION(self):
-        """Message constant 'FUNCTION_TERMINATION'."""
-        return Metaclass_RcChannels.__constants['FUNCTION_TERMINATION']
-
-    @property
     def FUNCTION_FLTBTN_SLOT_COUNT(self):
         """Message constant 'FUNCTION_FLTBTN_SLOT_COUNT'."""
         return Metaclass_RcChannels.__constants['FUNCTION_FLTBTN_SLOT_COUNT']
@@ -314,8 +300,6 @@ class RcChannels(metaclass=Metaclass_RcChannels):
       FUNCTION_FLTBTN_SLOT_5
       FUNCTION_FLTBTN_SLOT_6
       FUNCTION_ENGAGE_MAIN_MOTOR
-      FUNCTION_PAYLOAD_POWER
-      FUNCTION_TERMINATION
       FUNCTION_FLTBTN_SLOT_COUNT
     """
 
@@ -336,7 +320,7 @@ class RcChannels(metaclass=Metaclass_RcChannels):
         'timestamp_last_valid': 'uint64',
         'channels': 'float[18]',
         'channel_count': 'uint8',
-        'function': 'int8[30]',
+        'function': 'int8[28]',
         'rssi': 'uint8',
         'signal_lost': 'boolean',
         'frame_drop_count': 'uint32',
@@ -349,7 +333,7 @@ class RcChannels(metaclass=Metaclass_RcChannels):
         rosidl_parser.definition.BasicType('uint64'),  # noqa: E501
         rosidl_parser.definition.Array(rosidl_parser.definition.BasicType('float'), 18),  # noqa: E501
         rosidl_parser.definition.BasicType('uint8'),  # noqa: E501
-        rosidl_parser.definition.Array(rosidl_parser.definition.BasicType('int8'), 30),  # noqa: E501
+        rosidl_parser.definition.Array(rosidl_parser.definition.BasicType('int8'), 28),  # noqa: E501
         rosidl_parser.definition.BasicType('uint8'),  # noqa: E501
         rosidl_parser.definition.BasicType('boolean'),  # noqa: E501
         rosidl_parser.definition.BasicType('uint32'),  # noqa: E501
@@ -372,7 +356,7 @@ class RcChannels(metaclass=Metaclass_RcChannels):
             self.channels = kwargs.get('channels')
         self.channel_count = kwargs.get('channel_count', int())
         if 'function' not in kwargs:
-            self.function = numpy.zeros(30, dtype=numpy.int8)
+            self.function = numpy.zeros(28, dtype=numpy.int8)
         else:
             self.function = kwargs.get('function')
         self.rssi = kwargs.get('rssi', int())
@@ -519,8 +503,8 @@ class RcChannels(metaclass=Metaclass_RcChannels):
             if isinstance(value, numpy.ndarray):
                 assert value.dtype == numpy.int8, \
                     "The 'function' numpy.ndarray() must have the dtype of 'numpy.int8'"
-                assert value.size == 30, \
-                    "The 'function' numpy.ndarray() must have a size of 30"
+                assert value.size == 28, \
+                    "The 'function' numpy.ndarray() must have a size of 28"
                 self._function = value
                 return
             from collections.abc import Sequence
@@ -533,10 +517,10 @@ class RcChannels(metaclass=Metaclass_RcChannels):
                   isinstance(value, UserList)) and
                  not isinstance(value, str) and
                  not isinstance(value, UserString) and
-                 len(value) == 30 and
+                 len(value) == 28 and
                  all(isinstance(v, int) for v in value) and
                  all(val >= -128 and val < 128 for val in value)), \
-                "The 'function' field must be a set or sequence with length 30 and each value of type 'int' and each integer in [-128, 127]"
+                "The 'function' field must be a set or sequence with length 28 and each value of type 'int' and each integer in [-128, 127]"
         self._function = numpy.array(value, dtype=numpy.int8)
 
     @builtins.property

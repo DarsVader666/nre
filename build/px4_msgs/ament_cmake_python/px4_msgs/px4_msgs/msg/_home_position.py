@@ -29,7 +29,6 @@ class Metaclass_HomePosition(type):
     _TYPE_SUPPORT = None
 
     __constants = {
-        'MESSAGE_VERSION': 1,
     }
 
     @classmethod
@@ -58,22 +57,11 @@ class Metaclass_HomePosition(type):
         # the message class under "Data and other attributes defined here:"
         # as well as populate each message instance
         return {
-            'MESSAGE_VERSION': cls.__constants['MESSAGE_VERSION'],
         }
-
-    @property
-    def MESSAGE_VERSION(self):
-        """Message constant 'MESSAGE_VERSION'."""
-        return Metaclass_HomePosition.__constants['MESSAGE_VERSION']
 
 
 class HomePosition(metaclass=Metaclass_HomePosition):
-    """
-    Message class 'HomePosition'.
-
-    Constants:
-      MESSAGE_VERSION
-    """
+    """Message class 'HomePosition'."""
 
     __slots__ = [
         '_timestamp',
@@ -83,14 +71,11 @@ class HomePosition(metaclass=Metaclass_HomePosition):
         '_x',
         '_y',
         '_z',
-        '_roll',
-        '_pitch',
         '_yaw',
         '_valid_alt',
         '_valid_hpos',
         '_valid_lpos',
         '_manual_home',
-        '_update_count',
         '_check_fields',
     ]
 
@@ -102,14 +87,11 @@ class HomePosition(metaclass=Metaclass_HomePosition):
         'x': 'float',
         'y': 'float',
         'z': 'float',
-        'roll': 'float',
-        'pitch': 'float',
         'yaw': 'float',
         'valid_alt': 'boolean',
         'valid_hpos': 'boolean',
         'valid_lpos': 'boolean',
         'manual_home': 'boolean',
-        'update_count': 'uint32',
     }
 
     # This attribute is used to store an rosidl_parser.definition variable
@@ -123,13 +105,10 @@ class HomePosition(metaclass=Metaclass_HomePosition):
         rosidl_parser.definition.BasicType('float'),  # noqa: E501
         rosidl_parser.definition.BasicType('float'),  # noqa: E501
         rosidl_parser.definition.BasicType('float'),  # noqa: E501
-        rosidl_parser.definition.BasicType('float'),  # noqa: E501
-        rosidl_parser.definition.BasicType('float'),  # noqa: E501
         rosidl_parser.definition.BasicType('boolean'),  # noqa: E501
         rosidl_parser.definition.BasicType('boolean'),  # noqa: E501
         rosidl_parser.definition.BasicType('boolean'),  # noqa: E501
         rosidl_parser.definition.BasicType('boolean'),  # noqa: E501
-        rosidl_parser.definition.BasicType('uint32'),  # noqa: E501
     )
 
     def __init__(self, **kwargs):
@@ -148,14 +127,11 @@ class HomePosition(metaclass=Metaclass_HomePosition):
         self.x = kwargs.get('x', float())
         self.y = kwargs.get('y', float())
         self.z = kwargs.get('z', float())
-        self.roll = kwargs.get('roll', float())
-        self.pitch = kwargs.get('pitch', float())
         self.yaw = kwargs.get('yaw', float())
         self.valid_alt = kwargs.get('valid_alt', bool())
         self.valid_hpos = kwargs.get('valid_hpos', bool())
         self.valid_lpos = kwargs.get('valid_lpos', bool())
         self.manual_home = kwargs.get('manual_home', bool())
-        self.update_count = kwargs.get('update_count', int())
 
     def __repr__(self):
         typename = self.__class__.__module__.split('.')
@@ -201,10 +177,6 @@ class HomePosition(metaclass=Metaclass_HomePosition):
             return False
         if self.z != other.z:
             return False
-        if self.roll != other.roll:
-            return False
-        if self.pitch != other.pitch:
-            return False
         if self.yaw != other.yaw:
             return False
         if self.valid_alt != other.valid_alt:
@@ -214,8 +186,6 @@ class HomePosition(metaclass=Metaclass_HomePosition):
         if self.valid_lpos != other.valid_lpos:
             return False
         if self.manual_home != other.manual_home:
-            return False
-        if self.update_count != other.update_count:
             return False
         return True
 
@@ -330,36 +300,6 @@ class HomePosition(metaclass=Metaclass_HomePosition):
         self._z = value
 
     @builtins.property
-    def roll(self):
-        """Message field 'roll'."""
-        return self._roll
-
-    @roll.setter
-    def roll(self, value):
-        if self._check_fields:
-            assert \
-                isinstance(value, float), \
-                "The 'roll' field must be of type 'float'"
-            assert not (value < -3.402823466e+38 or value > 3.402823466e+38) or math.isinf(value), \
-                "The 'roll' field must be a float in [-3.402823466e+38, 3.402823466e+38]"
-        self._roll = value
-
-    @builtins.property
-    def pitch(self):
-        """Message field 'pitch'."""
-        return self._pitch
-
-    @pitch.setter
-    def pitch(self, value):
-        if self._check_fields:
-            assert \
-                isinstance(value, float), \
-                "The 'pitch' field must be of type 'float'"
-            assert not (value < -3.402823466e+38 or value > 3.402823466e+38) or math.isinf(value), \
-                "The 'pitch' field must be a float in [-3.402823466e+38, 3.402823466e+38]"
-        self._pitch = value
-
-    @builtins.property
     def yaw(self):
         """Message field 'yaw'."""
         return self._yaw
@@ -425,18 +365,3 @@ class HomePosition(metaclass=Metaclass_HomePosition):
                 isinstance(value, bool), \
                 "The 'manual_home' field must be of type 'bool'"
         self._manual_home = value
-
-    @builtins.property
-    def update_count(self):
-        """Message field 'update_count'."""
-        return self._update_count
-
-    @update_count.setter
-    def update_count(self, value):
-        if self._check_fields:
-            assert \
-                isinstance(value, int), \
-                "The 'update_count' field must be of type 'int'"
-            assert value >= 0 and value < 4294967296, \
-                "The 'update_count' field must be an unsigned integer in [0, 4294967295]"
-        self._update_count = value

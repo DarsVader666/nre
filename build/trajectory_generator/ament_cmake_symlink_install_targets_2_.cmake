@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/d1c/ros2_ws/build/trajectory_generator/nmpc_real_node" "/home/d1c/ros2_ws/build/trajectory_generator/nmpc_gazebo_node" "TARGETS" "nmpc_real_node" "nmpc_gazebo_node" "DESTINATION" "lib/trajectory_generator")

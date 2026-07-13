@@ -1,101 +1,71 @@
 # Orin Xingying Flight Runbook
 
-This note collects the commands used to copy the latest host-side code to the
-Orin, build it, launch the Xingying/VRPN feedback pipeline, and echo the key
-topics.
+This note covers the current real-flight path:
 
-Assumptions:
-
-- Host workspace: `/home/d1c/ros2_ws`
-- Orin workspace: `/home/d1c/ros2_ws`
-- Orin SSH alias: `orin`
-- Orin user/IP fallback: `d1c@192.168.1.118`
-- Xingying VRPN server: `192.168.1.106:3883`
-- Rigid body name: `yeshouxianbei`
-- Host ROS: Jazzy
-- Orin ROS: Humble
-
-## 1. Copy Files From Host To Orin
-
-Run on the host computer, not inside SSH.
-
-Required for flight:
-
-```bash
-cd /home/d1c/ros2_ws
-
-rsync -avR \
-  src/trajectory_generator/src/control.cpp \
-  src/trajectory_generator/include/trajectory_generator/control.h \
-  src/trajectory_generator/launch/planner.launch.py \
-  orin:/home/d1c/ros2_ws/
+```text
+VRPN pose/twist -> XingyingReceiver -> ENU state -> NmpcNode -> MAVROS attitude target
 ```
 
-If the `orin` alias does not work:
+Coordinate conversion is performed internally by `XingyingReceiver`. There is
+no intermediate `/xingying/pose_ned` topic or standalone transform node.
 
-```bash
-rsync -avR \
-  src/trajectory_generator/src/control.cpp \
-  src/trajectory_generator/include/trajectory_generator/control.h \
-  src/trajectory_generator/launch/planner.launch.py \
-  d1c@192.168.1.118:/home/d1c/ros2_ws/
-```
+## 1. Copy Current Flight Files To Orin
 
-Optional test/recording utilities:
+Run on the host:
 
 ```bash
 cd /home/d1c/ros2_ws
 
 rsync -avR \
   src/trajectory_generator/CMakeLists.txt \
-  src/trajectory_generator/src/xingying_transform_node.cpp \
-  src/trajectory_generator/launch/xingying_bag.launch.py \
-  src/trajectory_generator/scripts/plot_xingying_bag.py \
+  src/trajectory_generator/package.xml \
+  src/trajectory_generator/src/main_real.cpp \
+  src/trajectory_generator/src/nmpc_node.cpp \
+  src/trajectory_generator/src/communication_module.cpp \
+  src/trajectory_generator/src/xingying_receiver.cpp \
+  src/trajectory_generator/src/coordinate_transform.cpp \
+  src/trajectory_generator/src/model_predictive_control.cpp \
+  src/trajectory_generator/src/planner.cpp \
+  src/trajectory_generator/src/trajectory_generator.cpp \
+  src/trajectory_generator/include/trajectory_generator/ \
+  src/trajectory_generator/c_generated_code/ \
+  src/trajectory_generator/config/config.yaml \
+  src/trajectory_generator/launch/planner.launch.py \
+  src/trajectory_generator/launch/mavros_px4_no_home.launch.xml \
   orin:/home/d1c/ros2_ws/
 ```
 
-## 2. Build On Orin
+If the `orin` SSH alias is unavailable, replace `orin:` with
+`d1c@192.168.1.118:`.
 
-Run on the Orin.
+## 2. Build On Orin
 
 ```bash
 ssh orin
 cd ~/ros2_ws
 source /opt/ros/humble/setup.bash
-colcon build --packages-select trajectory_generator
+colcon build --packages-select trajectory_generator --symlink-install
 source install/setup.bash
 ```
 
-If `offboard_node` reports missing acados libraries, set:
+If acados libraries are not found:
 
 ```bash
-export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
-```
-
-Check dynamic libraries:
-
-```bash
-ldd ~/ros2_ws/install/trajectory_generator/lib/trajectory_generator/offboard_node \
+export LD_LIBRARY_PATH="$HOME/acados/lib:/usr/local/lib:$LD_LIBRARY_PATH"
+ldd ~/ros2_ws/install/trajectory_generator/lib/trajectory_generator/nmpc_real_node \
   | grep -E 'not found|acados|blasfeo|hpipm'
 ```
 
-Expected output should resolve libraries, for example:
+## 3. Start Real-Flight Stack
 
-```text
-libacados.so => /usr/local/lib/libacados.so
-libhpipm.so => /usr/local/lib/libhpipm.so
-libblasfeo.so.0 => /usr/local/lib/libblasfeo.so.0
-```
-
-## 3. Launch On Orin
-
-Run on the Orin.
+The launch file starts MAVROS, the VRPN client, and `nmpc_real_node`. OFFBOARD
+mode remains controlled by the external transmitter.
 
 ```bash
 cd ~/ros2_ws
 source /opt/ros/humble/setup.bash
 source install/setup.bash
-export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH="$HOME/acados/lib:/usr/local/lib:$LD_LIBRARY_PATH"
 
 ros2 launch trajectory_generator planner.launch.py \
   xingying_server:=192.168.1.106 \
@@ -104,113 +74,46 @@ ros2 launch trajectory_generator planner.launch.py \
   use_sitl:=false
 ```
 
-The launch should print lines like:
+The default rigid body is `yeshouxianbei`. Before OFFBOARD, the controller
+continuously publishes a setpoint that holds the first received position.
+The planned trajectory clock starts when MAVROS reports `OFFBOARD`.
 
-```text
-Xingying VRPN server: 192.168.1.106:3883
-Xingying pose topic: /vrpn_mocap/yeshouxianbei/pose
-Control node initialized (strict Xingying state feedback)
-PX4 local position / attitude feedback is disabled
-```
+## 4. Preflight Checks
 
-Do not fly unless `/offboard_control`, `/xingying/pose_ned`, and
-`/real_trajectory` are visible.
+Verify the nodes and raw Xingying inputs:
 
 ```bash
-ros2 node list | grep offboard
-ros2 topic list | grep -E 'xingying|real|vrpn|fmu'
+ros2 node list | grep -E 'nmpc|offboard_control|vrpn|mavros'
+ros2 topic hz /vrpn_mocap/yeshouxianbei/pose
+ros2 topic hz /vrpn_mocap/yeshouxianbei/twist
+ros2 topic echo --once /vrpn_mocap/yeshouxianbei/pose
+ros2 topic echo --once /vrpn_mocap/yeshouxianbei/twist
+ros2 topic echo --once /mavros/state
+ros2 topic echo --once /mavros/setpoint_raw/attitude
 ```
 
-## 4. Echo Raw Xingying VRPN Topics
+Do not enter OFFBOARD unless pose and twist are updating continuously, MAVROS
+is connected, the pose quaternion is valid, and the attitude setpoint topic is
+being published.
 
-Run on the Orin, or on the host if the host is directly connected to the
-Xingying VRPN server.
+The converted ENU state is deliberately internal and therefore cannot be
+echoed as a separate ROS topic. Use the raw VRPN topics for input checks and a
+debug publisher or rosbag instrumentation when converted-state inspection is
+needed.
 
-```bash
-source /opt/ros/humble/setup.bash
-source ~/ros2_ws/install/setup.bash
-```
+## 5. Record A Flight Bag
 
-Raw Xingying position:
+Recording is enabled by default in `planner.launch.py`. Disable it with
+`record:=false`. Bags are written under `/home/d1c/ros2_ws/logs`.
 
-```bash
-ros2 topic echo /vrpn_mocap/yeshouxianbei/pose --field pose.position
-```
+The configured bag includes the raw VRPN pose/twist, MAVROS odometry and
+attitude setpoints, plus any available NMPC diagnostic topics.
 
-Raw Xingying quaternion:
+## 6. Start Only The VRPN Client
 
-```bash
-ros2 topic echo /vrpn_mocap/yeshouxianbei/pose --field pose.orientation
-```
-
-Raw full pose:
+Use this when checking Xingying without starting the controller:
 
 ```bash
-ros2 topic echo /vrpn_mocap/yeshouxianbei/pose
-```
-
-If ROS cannot determine the type:
-
-```bash
-ros2 topic echo /vrpn_mocap/yeshouxianbei/pose \
-  geometry_msgs/msg/PoseStamped \
-  --field pose.orientation
-```
-
-## 5. Echo Converted Topics
-
-PX4 NED position:
-
-```bash
-ros2 topic echo /xingying/pose_ned --field pose.position
-```
-
-PX4 NED quaternion:
-
-```bash
-ros2 topic echo /xingying/pose_ned --field pose.orientation
-```
-
-PX4 NED full pose:
-
-```bash
-ros2 topic echo /xingying/pose_ned --field pose
-```
-
-ROS ENU/map position:
-
-```bash
-ros2 topic echo /real_trajectory --field pose.position
-```
-
-ROS ENU/map quaternion:
-
-```bash
-ros2 topic echo /real_trajectory --field pose.orientation
-```
-
-Slow echo, once every 0.5 seconds:
-
-```bash
-while true; do
-  printf '[%s] /xingying/pose_ned.pose\n' "$(date +%H:%M:%S)"
-  ros2 topic echo --once /xingying/pose_ned --field pose
-  sleep 0.5
-done
-```
-
-## 6. Start Only VRPN Client
-
-Use this when you only want raw Xingying data and do not want to start
-`offboard_node`.
-
-On Orin:
-
-```bash
-cd ~/ros2_ws
-source /opt/ros/humble/setup.bash
-source install/setup.bash
-
 ros2 run vrpn_mocap client_node \
   --ros-args \
   -r __ns:=/vrpn_mocap \
@@ -222,33 +125,9 @@ ros2 run vrpn_mocap client_node \
   -p use_vrpn_timestamps:=false
 ```
 
-On host with Jazzy:
+Alternatively, use the recording launch:
 
 ```bash
-cd /home/d1c/ros2_ws
-source /opt/ros/jazzy/setup.bash
-source install/setup.bash
-
-ros2 run vrpn_mocap client_node \
-  --ros-args \
-  -r __ns:=/vrpn_mocap \
-  -p server:=192.168.1.106 \
-  -p port:=3883 \
-  -p frame_id:=world \
-  -p update_freq:=100.0 \
-  -p refresh_freq:=1.0 \
-  -p use_vrpn_timestamps:=false
-```
-
-## 7. Optional Transform-Only Launch
-
-Use this to test the Xingying conversion without starting offboard control.
-
-```bash
-cd ~/ros2_ws
-source /opt/ros/humble/setup.bash
-source install/setup.bash
-
 ros2 launch trajectory_generator xingying_bag.launch.py \
   xingying_server:=192.168.1.106 \
   xingying_port:=3883 \
@@ -256,89 +135,27 @@ ros2 launch trajectory_generator xingying_bag.launch.py \
   record:=false
 ```
 
-Then echo:
+## 7. Common Checks
+
+No raw Xingying data:
 
 ```bash
-ros2 topic echo /xingying/pose_ned --field pose.position
-ros2 topic echo /xingying/pose_ned --field pose.orientation
-ros2 topic echo /real_trajectory --field pose.position
+ros2 node list | grep vrpn
+ros2 topic list | grep vrpn_mocap
+ss -tn | grep 3883
 ```
 
-## 8. XRCE Agent Checks
-
-PX4 must communicate with ROS 2 through XRCE Agent for `/fmu/*` topics.
-
-Check if an agent is running:
+No MAVROS data:
 
 ```bash
-ss -lunp | grep 8888
-ps -ef | grep -i xrce | grep -v grep
+ros2 node list | grep mavros
+ros2 topic echo --once /mavros/state
 ```
 
-Start manually if needed:
+Controller exits because an acados library is missing:
 
 ```bash
-micro-xrce-dds-agent udp4 -p 8888
-```
-
-Or snap path:
-
-```bash
-/snap/bin/micro-xrce-dds-agent udp4 -p 8888
-```
-
-If launch prints `bind error | port: 8888, errno: 98`, another agent is already
-using the port. Check `/fmu` topics:
-
-```bash
-ros2 topic list | grep /fmu
-```
-
-## 9. Common Problems
-
-No `/xingying/pose_ned`:
-
-```bash
-ros2 node list | grep offboard
-ros2 topic list | grep -E 'vrpn|xingying|real'
-```
-
-If `/vrpn_mocap/yeshouxianbei/pose` exists but `/xingying/pose_ned` does not,
-`offboard_node` is not running or has exited.
-
-`offboard_node` exits with `libacados.so` missing:
-
-```bash
-export LD_LIBRARY_PATH=/usr/local/lib:$LD_LIBRARY_PATH
-ldd ~/ros2_ws/install/trajectory_generator/lib/trajectory_generator/offboard_node \
+export LD_LIBRARY_PATH="$HOME/acados/lib:/usr/local/lib:$LD_LIBRARY_PATH"
+ldd ~/ros2_ws/install/trajectory_generator/lib/trajectory_generator/nmpc_real_node \
   | grep -E 'not found|acados|blasfeo|hpipm'
 ```
-
-Launch waits forever with `Still waiting...`:
-
-```bash
-ros2 topic list | grep /fmu
-ros2 topic echo --once /fmu/out/timesync_status
-```
-
-If no `/fmu/out/timesync_status` exists, PX4 and XRCE Agent are not connected.
-
-Need to SSH to Orin:
-
-```bash
-ssh orin
-```
-
-Fallback:
-
-```bash
-ssh d1c@192.168.1.118
-```
-
-If SSH host key changed:
-
-```bash
-ssh-keygen -R 192.168.1.118
-ssh d1c@192.168.1.118
-```
-
